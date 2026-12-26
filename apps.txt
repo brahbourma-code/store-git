@@ -78,3 +78,28 @@ https://github.com/koreader/koreader
 https://github.com/espeak-ng/espeak-ng
 https://github.com/chidiwilliams/buzz
 https://github.com/subtitleedit/subtitleedit
+
+# --- استنساخ أصوات طبيعية ---
+https://github.com/jamiepine/voicebox
+
+# --- مونتاج فيديو ---
+https://github.com/mltframework/shotcut
+https://github.com/OpenShot/openshot-qt
+https://github.com/devhyper/open-video-editor
+https://github.com/ozmartian/vidcutter
+
+# --- أدوات للمطورين ---
+https://github.com/desktop/desktop
+https://github.com/usebruno/bruno
+https://github.com/dbeaver/dbeaver
+https://github.com/sqlitebrowser/sqlitebrowser
+https://github.com/containers/podman-desktop
+https://github.com/Eugeny/tabby
+https://github.com/microsoft/terminal
+https://github.com/neovim/neovim
+https://github.com/zed-industries/zed
+https://github.com/WinMerge/winmerge
+https://github.com/yt-dlp/yt-dlp
+https://github.com/godotengine/godot
+https://github.com/4ian/GDevelop
+https://github.com/arduino/arduino-ide

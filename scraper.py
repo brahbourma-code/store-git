@@ -29,6 +29,11 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+try:
+    from descriptions import DESCRIPTIONS_AR
+except ImportError:  # descriptions.py absent : repli sur la description GitHub
+    DESCRIPTIONS_AR = {}
+
 API_ROOT = "https://api.github.com"
 USER_AGENT = "StoreGit/1.0 (+https://github.com)"
 
@@ -187,6 +192,16 @@ KNOWN_NAMES = {
     "pocketpal-ai": "PocketPal AI",
     "espeak-ng": "eSpeak NG",
     "subtitleedit": "Subtitle Edit",
+    "openshot-qt": "OpenShot",
+    "open-video-editor": "Open Video Editor",
+    "vidcutter": "VidCutter",
+    "desktop/desktop": "GitHub Desktop",
+    "sqlitebrowser": "DB Browser for SQLite",
+    "podman-desktop": "Podman Desktop",
+    "microsoft/terminal": "Windows Terminal",
+    "winmerge": "WinMerge",
+    "gdevelop": "GDevelop",
+    "arduino-ide": "Arduino IDE",
 }
 
 
@@ -222,6 +237,7 @@ def collect_app(client: GitHubClient, owner: str, repo: str) -> dict | None:
         "repo_name": data["name"],
         "full_name": data["full_name"],
         "description": data.get("description") or "",
+        "description_ar": DESCRIPTIONS_AR.get(data["full_name"].lower()),
         "url": data["html_url"],
         "homepage": data.get("homepage") or None,
         "icon": owner_info.get("avatar_url"),

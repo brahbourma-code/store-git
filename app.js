@@ -14,7 +14,16 @@ const PLATFORMS = [
 ];
 const PLATFORM_LABELS = Object.fromEntries(PLATFORMS.map((p) => [p.id, p.label]));
 
-const state = { apps: [], query: "", platform: "all", sort: "stars" };
+const state = {
+  apps: [], query: "", platform: "all", sort: "stars",
+  lang: localStorage.getItem("storegit-lang") || "ar",
+};
+
+function descriptionFor(app) {
+  return state.lang === "ar" && app.description_ar
+    ? app.description_ar
+    : (app.description || "");
+}
 
 const grid = document.getElementById("grid");
 const emptyState = document.getElementById("empty");
@@ -107,7 +116,7 @@ function visibleApps() {
     if (state.platform !== "all" && !app.platforms?.includes(state.platform)) return false;
     if (!query) return true;
     const haystack = normalize([
-      app.name, app.full_name, app.author, app.description,
+      app.name, app.full_name, app.author, app.description, app.description_ar,
       app.language, ...(app.topics || []),
     ].join(" "));
     return query.split(/\s+/).every((word) => haystack.includes(word));
@@ -137,7 +146,7 @@ function cardHtml(app, index) {
         </p>
       </div>
     </div>
-    <p class="text-sm text-slate-300 clamp-3 flex-1">${escapeHtml(app.description || "Aucune description fournie par le projet.")}</p>
+    <p dir="auto" class="text-sm text-slate-300 clamp-3 flex-1">${escapeHtml(descriptionFor(app) || "Aucune description fournie par le projet.")}</p>
     <div class="flex flex-wrap gap-1.5">${platformBadges(app)}</div>
     <div class="flex items-center justify-between pt-1">
       <span class="text-xs text-slate-500">${escapeHtml(app.license || "Licence non précisée")}</span>
@@ -218,7 +227,7 @@ function detailHtml(app) {
       </div>
     </div>
 
-    <p class="mt-6 text-slate-200 leading-relaxed">${escapeHtml(app.description || "Aucune description fournie par le projet.")}</p>
+    <p dir="auto" class="mt-6 text-slate-200 leading-relaxed">${escapeHtml(descriptionFor(app) || "Aucune description fournie par le projet.")}</p>
     ${topics ? `<div class="flex flex-wrap gap-1.5 mt-4">${topics}</div>` : ""}
 
     <dl class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 text-sm">
@@ -336,5 +345,20 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !overlay.classList.contains("hidden")) closeDetail();
 });
 window.addEventListener("hashchange", syncDetailWithHash);
+
+function setLang(lang) {
+  state.lang = lang;
+  localStorage.setItem("storegit-lang", lang);
+  document.querySelectorAll("[data-lang]").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+    btn.setAttribute("aria-pressed", btn.dataset.lang === lang);
+  });
+  renderGrid();
+}
+
+document.querySelectorAll("[data-lang]").forEach((btn) => {
+  btn.addEventListener("click", () => setLang(btn.dataset.lang));
+});
+setLang(state.lang);
 
 loadCatalogue();
