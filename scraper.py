@@ -170,11 +170,21 @@ KNOWN_NAMES = {
     "vscodium": "VSCodium",
     "7zip": "7-Zip",
     "keepassdx": "KeePassDX",
+    "rustdesk": "RustDesk",
+    "sharex": "ShareX",
+    "git": "Git for Windows",
+    "libretube": "LibreTube",
+    "element-x-android": "Element X",
+    "simplex-chat": "SimpleX",
+    # Nom complet quand le nom du dépôt seul est ambigu (ex. « android ») :
+    "nextcloud/android": "Nextcloud",
 }
 
 
-def pretty_name(repo_name: str) -> str:
+def pretty_name(repo_name: str, full_name: str = "") -> str:
     """« obs-studio » -> « OBS Studio », sans écraser les noms déjà stylisés."""
+    if full_name.lower() in KNOWN_NAMES:
+        return KNOWN_NAMES[full_name.lower()]
     if repo_name.lower() in KNOWN_NAMES:
         return KNOWN_NAMES[repo_name.lower()]
     if any(char.isupper() for char in repo_name):
@@ -199,7 +209,7 @@ def collect_app(client: GitHubClient, owner: str, repo: str) -> dict | None:
 
     return {
         "id": data["full_name"],
-        "name": pretty_name(data["name"]),
+        "name": pretty_name(data["name"], data["full_name"]),
         "repo_name": data["name"],
         "full_name": data["full_name"],
         "description": data.get("description") or "",

@@ -41,3 +41,16 @@ https://github.com/ip7z/7zip
 https://github.com/Kunzisoft/KeePassDX
 https://github.com/beemdevelopment/Aegis
 https://github.com/logseq/logseq
+
+# --- Ajouts Android / Windows (2e série) ---
+https://github.com/rustdesk/rustdesk
+https://github.com/KRTirtho/spotube
+https://github.com/ShareX/ShareX
+https://github.com/pbatard/rufus
+https://github.com/git-for-windows/git
+https://github.com/kovidgoyal/calibre
+https://github.com/ImranR98/Obtainium
+https://github.com/libre-tube/LibreTube
+https://github.com/nextcloud/android
+https://github.com/element-hq/element-x-android
+https://github.com/simplex-chat/simplex-chat
