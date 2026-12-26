@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-26T18:21:42.103061Z",
-  "count": 34,
+  "generated_at": "2026-12-26T18:25:04.513897Z",
+  "count": 50,
   "apps": [
+    {
+      "id": "ollama/ollama",
+      "name": "Ollama",
+      "repo_name": "ollama",
+      "full_name": "ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "url": "https://github.com/ollama/ollama",
+      "homepage": "https://ollama.com",
+      "icon": "https://avatars.githubusercontent.com/u/151674099?v=4",
+      "author": "ollama",
+      "author_url": "https://github.com/ollama",
+      "stars": 191500,
+      "forks": 19909,
+      "watchers": 1109,
+      "open_issues": 5375,
+      "language": "Go",
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2023-06-26T19:39:32Z",
+      "updated_at": "2026-12-26T18:07:30Z",
+      "pushed_at": "2026-12-26T18:13:51Z",
+      "archived": false,
+      "latest_version": "v0.40.26",
+      "release_name": "v0.40.26",
+      "release_date": "2026-12-24T04:43:37Z",
+      "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "release_notes": "## What's Changed\r\n\r\n* More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855)\r\n* Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855)\r\n* Faster streaming of long responses through the OpenAI-compatible Responses API (#20733)\r\n* `/v1/chat/completions` no longer returns an error when an earlier tool call has empty arguments (#20595)\r\n* Fixed the macOS install script failing to launch Ollama on some systems (#16640)\r\n* Clearer docs on cloud model authentication (#20763)\r\n\r\n## New Contributors\r\n* @BeauDevCode made their first contribution in https://github.com/ollama/ollama/pull/16640\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.25...v0.40.26",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "OllamaSetup.exe",
+            "url": "https://github.com/ollama/ollama/releases/download/v0.40.26/OllamaSetup.exe",
+            "size": 2109369192,
+            "download_count": 404759,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-24T22:08:44Z"
+          }
+        ]
+      }
+    },
     {
       "id": "microsoft/PowerToys",
       "name": "PowerToys",
@@ -53,7 +113,7 @@
             "name": "PowerToysSetup-0.103.3551.0-arm64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe",
             "size": 309326536,
-            "download_count": 6878,
+            "download_count": 6882,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:34Z"
           },
@@ -95,7 +155,7 @@
       "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
       "author": "rustdesk",
       "author_url": "https://github.com/rustdesk",
-      "stars": 137725,
+      "stars": 137726,
       "forks": 22785,
       "watchers": 712,
       "open_issues": 287,
@@ -124,7 +184,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2020-09-28T15:36:08Z",
-      "updated_at": "2026-12-26T18:14:24Z",
+      "updated_at": "2026-12-26T18:23:04Z",
       "pushed_at": "2026-12-26T17:56:34Z",
       "archived": false,
       "latest_version": "1.5.5",
@@ -166,7 +226,7 @@
             "name": "rustdesk-1.5.5-x86_64-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-signed.apk",
             "size": 28860590,
-            "download_count": 3801,
+            "download_count": 3803,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:18:29Z"
           }
@@ -176,7 +236,7 @@
             "name": "rustdesk-1.5.5-aarch64.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe",
             "size": 24368152,
-            "download_count": 29094,
+            "download_count": 29099,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:44Z"
           },
@@ -184,7 +244,7 @@
             "name": "rustdesk-1.5.5-aarch64.msi",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi",
             "size": 24977408,
-            "download_count": 12998,
+            "download_count": 13000,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           },
@@ -274,7 +334,7 @@
             "name": "LocalSend-1.19.1-android-google-play.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk",
             "size": 129141027,
-            "download_count": 14538,
+            "download_count": 14543,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T20:55:33Z"
           },
@@ -282,7 +342,7 @@
             "name": "LocalSend-1.19.1-android-x64.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk",
             "size": 49180014,
-            "download_count": 4624,
+            "download_count": 4625,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:36:03Z"
           }
@@ -328,7 +388,7 @@
       "author_url": "https://github.com/obsproject",
       "stars": 81749,
       "forks": 11733,
-      "watchers": 1636,
+      "watchers": 1637,
       "open_issues": 1222,
       "language": "C",
       "topics": [
@@ -347,7 +407,7 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2013-10-01T02:40:31Z",
-      "updated_at": "2026-12-26T18:18:06Z",
+      "updated_at": "2026-12-26T18:21:32Z",
       "pushed_at": "2026-12-24T23:48:12Z",
       "archived": false,
       "latest_version": "33.0.3",
@@ -437,9 +497,149 @@
             "name": "JoplinPortable.exe",
             "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe",
             "size": 368708224,
-            "download_count": 2716,
+            "download_count": 2718,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:28Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "upscayl/upscayl",
+      "name": "Upscayl",
+      "repo_name": "upscayl",
+      "full_name": "upscayl/upscayl",
+      "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+      "url": "https://github.com/upscayl/upscayl",
+      "homepage": "https://upscayl.org",
+      "icon": "https://avatars.githubusercontent.com/u/112148288?v=4",
+      "author": "upscayl",
+      "author_url": "https://github.com/upscayl",
+      "stars": 54976,
+      "forks": 2941,
+      "watchers": 231,
+      "open_issues": 68,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "electron",
+        "esrgan",
+        "gigapixel",
+        "gigapixel-images",
+        "image",
+        "image-upscaling",
+        "topaz",
+        "upscale",
+        "upscalerimage",
+        "upscayl"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2022-07-30T17:19:20Z",
+      "updated_at": "2026-12-26T17:57:17Z",
+      "pushed_at": "2026-12-25T04:45:37Z",
+      "archived": false,
+      "latest_version": "v2.15.0",
+      "release_name": "2.15 New Year Update",
+      "release_date": "2024-12-25T13:44:34Z",
+      "release_url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0",
+      "release_notes": "# 🎉 Upscayl v2.15 New Year Update! 🥳 \r\n<img src=\"https://github.com/user-attachments/assets/2a9adee4-0a7b-452e-9279-1763cebf89f2\" width=\"400px\" />      \r\n\r\nI'm a chill kinda guy\r\n\r\n> [!IMPORTANT]\r\n> If you downloaded or updated Upscayl a few hours ago, and the new 'High Fidelity' model is not working, please download v2.15.0 again for your device below. The issue has been fixed and the build has been updated again, sorry for the inconvenience.\r\n\r\n## 🚨 What's Changed \r\n* A new updated interface for the 500th time! 💅🏻\r\n* Upscayl now supports multiple languages! SAY WHAT!? 🤯\r\n* Introducing an all new model - High Fidelity! 🎉\r\n* English, Russian, Japanese, French, Spanish, Portuguese, Vietnamese, Indonesian and Chinese translations have been added 🤗 !\r\n* Added an all new Lens Viewer! Programming it almost made me insane (NO CLICKBAIT) 🥰\r\n* You can now paste and upscayl clipboard images! 📋 Thanks to @abhishek-gaonkar 🙏\r\n* Added a new onboarding dialog that allows you to configure Upscayl before using 👶🏻\r\n* Upscayl now shows you stats like total images upscaled, average upscayl time, etc. in the right sidebar 😉\r\n* Refactored the whole codebase for the 1324215041th time 😮‍💨\r\n* Updated the Right sidebar (More Options) drawer UI because I can 🙃\r\n* Added TTA Mode, it's too complicated, please brave/google/bing it 😀\r\n* Added System Info section in Settings Tab and Logs 👌\r\n* Updated AI models selection with example images and descriptions for people who love things simple 😎\r\n* Added 256+ character length alert for Windows users ([please switch to Linux](https://zorin.com/os)) 😇\r\n*  Added support for JFIF format, don't know who needs it but still... 🃏\r\n* Added the option to disable auto-updates check. Please stop bothering me about it now 😀👍🏻\r\n* Added the option for Mac App Store users to email Upscayl Support directly with logs and all details pre-filled 😉\r\n* Added the option to help Upscayl with stats like GPU models, DAU, etc. We don't collect any personal data 😇\r\n* Added a short tutorial video in the onboarding screen 💁🏻‍♂️\r\n* Added language switcher in onboarding dialog 🈶\r\n* Fixed Error Screen for client side issues 🫥\r\n* **Did all of this hard work, just for the one reading this** ☺️\r\n\r\n## 🤵 **Special changes**\r\n* I won't tell 😀\r\n\r\n## 📢 Announcement from the Upscayl Office (umm, actually, we don't have an office 😀)\r\nGitHub has deprecated Big Sur images. So now we're using MacOS 13 for our Mac builds. If you find any issues, please let us know if it doesn't work on Big Sur anymore.\r\n\r\n## 🫶 Shoutout\r\n* Thanks to @aaronliu0130  as always for taking care of everything here!\r\n* Thanks to @abhishek-gaonkar for fixing code and adding new features !\r\n* Thanks to you all for using this app, thank you for accepting our small offering 🙏 \r\n\r\n## 😎 Sigma Contributors\r\n* @dabucz made their first contribution in https://github.com/upscayl/upscayl/pull/858\r\n* @JRufer made their first contribution in https://github.com/upscayl/upscayl/pull/891\r\n* @loudenvier made their first contribution in https://github.com/upscayl/upscayl/pull/983\r\n* @VaibhavWakde52 made their first contribution in https://github.com/upscayl/upscayl/pull/1014\r\n* @CongLeSolutionX made their first contribution in https://github.com/upscayl/upscayl/pull/1068\r\n* @horus68 made their first contribution in https://github.com/upscayl/upscayl/pull/1074\r\n* @yandearta made their first contribution in https://github.com/upscayl/upscayl/pull/1078\r\n* @raniaamina reviewed the #1078 PR.\r\n\r\n**Full Changelog**: https://github.com/upscayl/upscayl/compare/v2.11.5...v2.15.1\r\n\r\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "upscayl-2.15.0-win.exe",
+            "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe",
+            "size": 260912662,
+            "download_count": 12137714,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2025-01-17T17:22:48Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CherryHQ/cherry-studio",
+      "name": "Cherry Studio",
+      "repo_name": "cherry-studio",
+      "full_name": "CherryHQ/cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "homepage": "https://cherryai.com",
+      "icon": "https://avatars.githubusercontent.com/u/187777663?v=4",
+      "author": "CherryHQ",
+      "author_url": "https://github.com/CherryHQ",
+      "stars": 54830,
+      "forks": 5458,
+      "watchers": 207,
+      "open_issues": 4120,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "agent-workspace",
+        "ai-assistant",
+        "ai-automation",
+        "ai-chat",
+        "ai-workspace",
+        "browser-use",
+        "computer-use",
+        "llm-client",
+        "local-ai",
+        "mcp",
+        "mcp-client",
+        "workflow-automation"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2024-05-24T01:56:26Z",
+      "updated_at": "2026-12-26T17:37:01Z",
+      "pushed_at": "2026-12-26T18:23:55Z",
+      "archived": false,
+      "latest_version": "v2.2.12",
+      "release_name": "v2.2.12",
+      "release_date": "2026-12-25T12:48:44Z",
+      "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12",
+      "release_notes": "## Downloads (v2.2.12)\n\n| Platform | Architecture | Download |\n| --- | --- | --- |\n| Windows | x64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-portable.exe) |\n| Windows | arm64 | [Installer](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-setup.exe) · [Portable](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-portable.exe) |\n| macOS | Apple silicon (arm64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-arm64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-arm64.zip) |\n| macOS | Intel (x64) | [DMG](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-x64.dmg) · [ZIP](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-x64.zip) |\n| Linux | x64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.rpm) |\n| Linux | arm64 | [AppImage](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.AppImage) · [DEB](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.deb) · [RPM](https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.rpm) |\n\n<details>\n<summary>Release Notes</summary>\n\nCherry Studio 2.2.12 - Local Models, Agent Workspace and Interface Refinements\n\n✨ New Features\n- [Local Models] Run GGUF chat models locally with hardware-aware recommendations and NPU detection, resumable parallel downloads with mirror speed probing, and a redesigned Local Models library.\n- [Models] Providers appear as independent rows in Model Services even when they share a preset; reorder each row or add another instance from its menu.\n- [Models] Added Gemini Helium to the Gemini provider and Hunyuan 4.1 Flash to the OpenRouter catalog.\n- [Chat] Added a \"Show message header\" setting; with headers hidden in bubble style the assistant name shows in the conversation top bar, and merged imported replies gain copy and export actions.\n- [Chat] Live process groups default to a compact header with a one-line latest-step preview, with a Message Settings option to expand every live step, and completed multi-step turns collapse into a single Processed group.\n- [Agent] Agents can emit progress commentary and message phases (commentary, partial answer, final answer) with per-agent editable guidance and matching display, copy and auto-read.\n- [Agent] Pending cross-session deliveries queue above the composer, delivered messages show as a timeline marker, and session read/search jump cards stay in tool history with real titles.\n- [Agent] The tool timeline shows Write/Edit filenames, edit ranges and line counts, and batched web fetch rows show favicon and URL source chips.\n- [Agent] Added a create-project action to the Project section header.\n- [Agent] Locally installed agent CLIs can now be upgraded inside the app with native self-upgrade, npm/pnpm/bun support, and Homebrew guidance.\n- [Labs] Added an experimental Minimal mode with an Agent home, searchable conversation history and a compact launchpad; Efficiency mode stays the default.\n- [Avatar] The avatar picker now has separate Avatar, Emoji and Upload tabs, and Cherry IP avatars can use a custom color.\n- [Notifications] The notification center is now separate from OS delivery: completions no longer appear there but still sho",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Cherry-Studio-2.2.12-win-arm64-portable.exe",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-portable.exe",
+            "size": 299323064,
+            "download_count": 102,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-25T12:38:09Z"
+          },
+          {
+            "name": "Cherry-Studio-2.2.12-win-arm64-setup.exe",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-setup.exe",
+            "size": 299697576,
+            "download_count": 205,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-25T12:37:56Z"
+          },
+          {
+            "name": "Cherry-Studio-2.2.12-win-x64-portable.exe",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-portable.exe",
+            "size": 324353328,
+            "download_count": 1342,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-25T12:37:59Z"
+          },
+          {
+            "name": "Cherry-Studio-2.2.12-win-x64-setup.exe",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe",
+            "size": 324728208,
+            "download_count": 7207,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-25T12:37:57Z"
           }
         ]
       }
@@ -455,7 +655,7 @@
       "icon": "https://avatars.githubusercontent.com/u/263316120?v=4",
       "author": "team-spotube",
       "author_url": "https://github.com/team-spotube",
-      "stars": 51577,
+      "stars": 51576,
       "forks": 2488,
       "watchers": 288,
       "open_issues": 470,
@@ -480,7 +680,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2021-02-14T03:17:58Z",
-      "updated_at": "2026-12-26T18:19:28Z",
+      "updated_at": "2026-12-26T18:22:11Z",
       "pushed_at": "2026-12-25T18:01:00Z",
       "archived": false,
       "latest_version": "v6.3.0",
@@ -508,9 +708,200 @@
             "name": "Spotube-windows-x86_64-setup.exe",
             "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe",
             "size": 57511788,
-            "download_count": 1625,
+            "download_count": 1635,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-25T16:42:17Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "siyuan-note/siyuan",
+      "name": "SiYuan",
+      "repo_name": "siyuan",
+      "full_name": "siyuan-note/siyuan",
+      "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "homepage": "https://b3log.org/siyuan",
+      "icon": "https://avatars.githubusercontent.com/u/70468694?v=4",
+      "author": "siyuan-note",
+      "author_url": "https://github.com/siyuan-note",
+      "stars": 47851,
+      "forks": 3184,
+      "watchers": 175,
+      "open_issues": 7,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "mcp",
+        "mindmap",
+        "note-taking",
+        "self-hosted",
+        "siyuan",
+        "workspace"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2020-08-30T09:21:35Z",
+      "updated_at": "2026-12-26T18:09:57Z",
+      "pushed_at": "2026-12-26T17:40:55Z",
+      "archived": false,
+      "latest_version": "v3.9.1",
+      "release_name": "v3.9.1",
+      "release_date": "2026-12-24T16:55:38Z",
+      "release_url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1",
+      "release_notes": "## Overview\n\nWatch the release overview: [Bilibili](https://www.bilibili.com/video/BV1w6U2zGE8q/) · [Xiaohongshu](https://www.xiaohongshu.com/discovery/item/6b2b3574000000001b02a4fb?source=webshare&xhsshare=pc_web&xsec_token=YBRIft6L5ZuAbGOdoXs5b7EtdH4JNxOXZxR8Ys466p5rk=&xsec_source=pc_share) · [Douyin](https://v.douyin.com/WGWlGgw97H8/) · [WeChat Channels](https://weixin.qq.com/sph/AxJwJ2VXO) · [Zhihu](https://zhuanlan.zhihu.com/p/2119013917422900076) · [YouTube](https://youtu.be/1S_2qg3QMEc)\n\nThis release adds database charts, supports batch import of Anki packages from a folder, and makes multi-line flashcards easier to create and edit.\n\nIt also improves startup and sync performance and fixes repeated uploads during S3 sync across devices.\n\nPasting large numbers of blocks and loading large documents are now smoother, and you can change the current flashcard’s deck assignments without leaving review.\n\n## Changelogs\n\nThe following are the detailed changes in this version.\n\n### Enhancement\n\n* [Support creating charts from database data](https://github.com/siyuan-note/siyuan/issues/21873)\n* [Keep the pinned document section fixed at the top of the document panel](https://github.com/siyuan-note/siyuan/issues/22183)\n* [Lock all encrypted notebooks with a keyboard shortcut](https://github.com/siyuan-note/siyuan/issues/22181)\n* [Improve performance when pasting, browsing, and deleting large numbers of blocks](https://github.com/siyuan-note/siyuan/issues/22174)\n* [Support Swedish as an interface language](https://github.com/siyuan-note/siyuan/pull/22153)\n* [Support opening external app links when connected to a remote kernel](https://github.com/siyuan-note/siyuan/issues/22146)\n* [Improve repository error messages for sync and backup](https://github.com/siyuan-note/siyuan/issues/22141)\n* [Support creating and editing title-only callouts](https://github.com/siyuan-note/siyuan/issues/22140)\n* [Support changing the current flashcard’s deck assignments during review](https://github.com/siyuan-note/siyuan/issues/22135)\n* [Support folding and expanding callouts](https://github.com/siyuan-note/siyuan/issues/22134)\n* [Support batch importing Anki packages from a folder](https://github.com/siyuan-note/siyuan/issues/22115)\n* [Improve multi-line flashcard creation and editing](https://github.com/siyuan-note/siyuan/issues/22114)\n* [Improve deck creation and sidebar filters in Card Management](https://github.com/siyuan-note/siyuan/issues/22057)\n* [Improve the mobile flashcard review layout](https://github.com/siyuan-note/siyuan/issues/22016)\n* [Support filtering only top-level items in nested database views](https://github.com/siyuan-note/siyuan/issues/22110)\n* [Improve database sub-item display and creation](https://github.com/siyuan-note/siyuan/issues/22092)\n* [Improve startup and data sync performance](https://github.com/siyuan-note/siyuan/issues/22058)\n* [Improve startup sync retries when the workspace is busy](https://github.com/siyuan-note/siyuan/issues/22095)\n* [Improve encrypted notebook key recovery and error messages after synchronization](https://github.com/siyuan-note/siyuan/issues/22059)\n* [Improve the visual experience of the built-in themes](https://github.com/siyuan-note/siyuan/issues/22056)\n* [Support automatic interface language and text direction selection](https://github.com/siyuan-note/siyuan/pull/22117)\n* [Support an option to choose a workspace at startup in the desktop app](https://github.com/siyuan-note/siyuan/issues/22076)\n* [Improve the readability of long document tab titles](https://github.com/siyuan-note/siyuan/issues/22073)\n* [Improve the readability of long titles in the document panel](https://github.com/siyuan-note/siyuan/issues/22242)\n* [Hide floating dock panels when the pointer leaves the window](https://github.com/siyuan-note/siyuan/issues/22071)\n* [Support a separate font size for expanded backlinks and mentions](https://github.com/siyuan-note/siyuan/issues/22048)\n* [Support adding rows when pasting beyond t",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "siyuan-3.9.1.apk",
+            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1.apk",
+            "size": 130913571,
+            "download_count": 966,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-24T16:53:57Z"
+          }
+        ],
+        "windows": [
+          {
+            "name": "siyuan-3.9.1-win-arm64.exe",
+            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win-arm64.exe",
+            "size": 238585304,
+            "download_count": 312,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-24T16:51:24Z"
+          },
+          {
+            "name": "siyuan-3.9.1-win.exe",
+            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win.exe",
+            "size": 249340896,
+            "download_count": 10710,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-24T16:52:52Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jgm/pandoc",
+      "name": "Pandoc",
+      "repo_name": "pandoc",
+      "full_name": "jgm/pandoc",
+      "description": "Universal markup converter",
+      "url": "https://github.com/jgm/pandoc",
+      "homepage": "https://pandoc.org",
+      "icon": "https://avatars.githubusercontent.com/u/3044?v=4",
+      "author": "jgm",
+      "author_url": "https://github.com/jgm",
+      "stars": 47391,
+      "forks": 4088,
+      "watchers": 524,
+      "open_issues": 1079,
+      "language": "Haskell",
+      "topics": [
+        "commonmark",
+        "converter",
+        "document",
+        "haskell",
+        "markdown",
+        "markup",
+        "pandoc",
+        "presentation",
+        "publishing"
+      ],
+      "license": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "created_at": "2010-03-20T20:34:23Z",
+      "updated_at": "2026-12-26T18:03:37Z",
+      "pushed_at": "2026-12-26T15:47:30Z",
+      "archived": false,
+      "latest_version": "3.15",
+      "release_name": "pandoc 3.15",
+      "release_date": "2026-12-17T07:29:50Z",
+      "release_url": "https://github.com/jgm/pandoc/releases/tag/3.15",
+      "release_notes": "I'm pleased to announce the release of pandoc 3.15,\r\navailable in the usual places:\r\n\r\nBinary packages & changelog:\r\nhttps://github.com/jgm/pandoc/releases/tag/3.15\r\n\r\nSource & API documentation:\r\nhttp://hackage.haskell.org/package/pandoc-3.15\r\n\r\nThis is a big release, with many bug fixes, significant\r\nperformance optimizations, and two new features:\r\n\r\n- Metadata fields now preserve their order instead of\r\n  being alphabetized (a longstanding request).\r\n- A new PANDOC_USER_DATA_DIR environment variable\r\n  allows overriding of the default user data directory.\r\n\r\nAPI changes:\r\n\r\n- Text.Pandoc.Parsing exports `peekChar`.\r\n- Text.Pandoc.Logging: New NotRendered constructor for\r\n  LogMessage.\r\n\r\nWe have made many of pandoc's readers and writers significantly\r\nfaster, thanks especially to contributions from @lorenzo.\r\n\r\n<img width=\"909\" height=\"2872\" alt=\"benchmark-comparison\" src=\"https://github.com/user-attachments/assets/0192af26-5392-414d-bbaa-d24425bc0dc1\" />\r\n\r\n\r\nThanks to all who contributed, especially new contributors\r\nDaniel Scherzer, Jeff Lockhart, Laksh Agarwal, Lu Jing, Wei-Lun\r\nLi, Xingyu Zhong, and marwan2585.\r\n\r\n<details>\r\n  <summary>Click to expand changelog</summary>\r\n\r\n- Use latest pandoc-types, which uses an ordered map for metadata (#7891). This allows metadata fields to retain the order specified by the user. Previously, pandoc would put fields in alphabetical order rather than preserving the order of metadata fields in the source document.\r\n\r\n  The JSON reader and JSON filters use pandoc-types’ new `decodePandoc`, which preserves the order of metadata fields.\r\n\r\n  YAML metadata (metadata blocks, `--metadata-file`, references) is also read into a type whose mappings keep the order of the input; scalars are converted as before.\r\n\r\n  Lua filters preserve the order (via pandoc-lua-marshal).\r\n\r\n  Defaults files (both yaml and JSON) also now preserve the order of metadata fields. Some small and good side-effects of this change: duplicate keys in a JSON defaults file are now errors, trailing comma is accepted, and errors are reported in yamlet’s format.\r\n\r\n  Template contexts now keep metadata fields in order, so the YAML metadata block and MMD title block in Markdown output, and meta-json, follow the order of the source document rather than sorting fields alphabetically.\r\n\r\n  Lua: in order to preserve the order of template context fields, we now use `pushOrderedMap` and `peekOrderedMap` from pandoc-lua-marshal for Context values.\r\n\r\n- Support `PANDOC_USER_DATA_DIR` to set the default user data directory (#12046, Kolen Cheung). If `PANDOC_USER_DATA_DIR` is set, its value is used as the default user data directory instead of the XDG or legacy one. If it is set to the empty string, no user data directory is used. `--data-dir` still takes precedence.\r\n\r\n- Empty data directories are no longer searched for defaults files, so that `-d foo` does not pick up `./defaults/foo.yaml` (#12046, Kolen Cheung).\r\n\r\n- Fix `--epub-cover-image` with `--sandbox` (#12088). The command line option handler was setting the variable directly instead of setting `optEpubCoverImage`.\r\n\r\n- Use `optCitationAbbreviations` in handling `--citation-abbreviations`… instead of setting the metadata field directly.\r\n\r\n- Use `optTitlePrefix` in handling `--title-prefix`… instead of setting the variable directly.\r\n\r\n- Sandbox: use the outer clock (Jeff Lockhart). Get the current time (honoring `SOURCE_DATE_EPOCH`) and time zone and put them in pure state, where the sandboxed readers can access them.\r\n\r\n- HTML reader:\r\n\r\n  - Support zero rowspans (Lu Jing).\r\n  - Evaluate tags as they are parsed (José Lorenzo Rodríguez).\r\n  - Don’t copy the rest of the input for each raw HTML tag (#12218, José Lorenzo Rodríguez).\r\n\r\n- RTF reader:\r\n\r\n  - Avoid infinite loop on cyclic `\\sbasedon` chains (#12121).\r\n\r\n- Markdown reader:\r\n\r\n  - Specialize the Markdown reader to PandocIO (José Lorenzo Rodríguez).\r\n  - Skip block parsers that cannot match (José Lorenzo Rodríguez).\r",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "pandoc-3.15-windows-x86_64.msi",
+            "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.msi",
+            "size": 45932544,
+            "download_count": 71594,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-17T07:25:53Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "janhq/jan",
+      "name": "Jan",
+      "repo_name": "jan",
+      "full_name": "janhq/jan",
+      "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "url": "https://github.com/janhq/jan",
+      "homepage": "https://jan.ai/",
+      "icon": "https://avatars.githubusercontent.com/u/102363196?v=4",
+      "author": "janhq",
+      "author_url": "https://github.com/janhq",
+      "stars": 46908,
+      "forks": 3380,
+      "watchers": 233,
+      "open_issues": 657,
+      "language": "Rust",
+      "topics": [
+        "chatgpt",
+        "gpt",
+        "llamacpp",
+        "llm",
+        "localai",
+        "open-source",
+        "self-hosted",
+        "tauri"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2023-08-17T02:17:10Z",
+      "updated_at": "2026-12-26T17:52:35Z",
+      "pushed_at": "2026-11-23T07:01:13Z",
+      "archived": false,
+      "latest_version": "v0.8.8",
+      "release_name": "0.8.8",
+      "release_date": "2026-10-28T03:31:54Z",
+      "release_url": "https://github.com/janhq/jan/releases/tag/v0.8.8",
+      "release_notes": "## Jan v0.8.8: security fixes, llama.cpp 0.7.0, and Trusted Hosts for the local API\n\nA security update to v0.8.7. We recommend updating. Your data and settings carry over; a few behaviours change, listed under **What you might notice**.\n\n### Security\n\n- **Links in chat open in your browser.** Links in model replies, tool results, model cards and release notes now always open in your system browser, never inside Jan's window. Links that aren't web or email links are shown as plain text.\n- **The local API server checks where browser requests come from.** A web page can only call it if its origin is trusted: the same machine, Jan itself, or a host you list in **Trusted Hosts**. Requests without a browser origin (SDKs, scripts, curl, Claude Code) work as before.\n- **Server-side tool execution stays opt-in for every endpoint.** Requests to the local API run MCP tools only when **Settings > Local API Server** allows server-side tool execution.\n- **Paths are checked before Jan reads or writes them.** Thread and assistant ids, and the file operations extensions use, stay inside Jan's data folder.\n- **The Claude Code integration writes your shell profile safely.** Values are quoted, unusual variable names are refused, and Jan's lines are kept in one marked block that Reset removes completely without touching your own lines.\n- **The agent's file tools no longer follow a link out of their workspace**, and folders such as your home, credentials and startup folders can't be attached as writable.\n- **Windows: Jan runs system tools from the Windows system folder**, and sign-in links are opened without going through `cmd`.\n- **MCP sign-in only uses web addresses** (`http`/`https`) for its endpoints.\n\n### What you might notice\n\n- **Trusted Hosts for browser-based clients.** A web app on another machine (for example Open WebUI's direct connection) or a browser extension calling Jan's API needs its host added to **Settings > Local API Server > Trusted Hosts**. Entries can include a scheme, so `app://obsidian.md` works for Obsidian plugins (thanks to [@SnowingFox](https://github.com/SnowingFox), [#8608](https://github.com/janhq/jan/issues/8608)). Pages without a normal origin (local files, sandboxed frames) can be allowed by listing `file://` or `null`.\n- **The CORS switch now takes effect**, and it starts **on** after updating. In earlier versions it was shown but had no effect.\n- **Custom environment variables for Claude Code:** keys that change how programs are found (`PATH`, `PATHEXT`, `SystemRoot`, `ComSpec`, `LD_*`, `DYLD_*`, `JAN_*` and the GPU runtime paths Jan uses) are refused with a message. Other variables, including `NODE_OPTIONS`, save as before.\n- **Moving the data folder** to a system folder, your home folder itself or a drive root (for example `D:\\`) is refused; choose a folder such as `D:\\Jan`.\n- **MCP servers whose sign-in endpoints aren't web addresses** now show a sign-in error.\n\n### New\n\n**llama.cpp engine 0.7.0.**\n\nThe bundled engine moves from 0.5.0 to 0.7.0 (b11669). New per-model settings: an **MoE expert GPU cache** for mixture-of-experts models, **Probabilistic draft sampling** and **Draft batch size** for speculative decoding. They default to the engine's own defaults, so nothing changes unless you set them. Saved prompt caches from the previous engine are discarded once and rebuilt. ([#9399](https://github.com/janhq/jan/pull/9399))\n\n### Fixes\n\n**Local models failed to load on Windows when the user name had non-English characters** (for example Cyrillic). ([#9418](https://github.com/janhq/jan/pull/9418))\n\n**With an HTTP proxy configured, documents with \"Use embeddings\" failed**, because Jan's requests to its own engine went through the proxy. They now go direct; remote providers still use the proxy. ([#9353](https://github.com/janhq/jan/pull/9353))\n\n**An attachment was sent again on every turn**, adding a copy per message and defeating the prompt cache. It's now included once per request. Thanks to [@yaodong-shen](htt",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Jan_0.8.8_arm64-setup.exe",
+            "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_arm64-setup.exe",
+            "size": 335580368,
+            "download_count": 4623,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-10-27T02:23:05Z"
+          },
+          {
+            "name": "Jan_0.8.8_x64-setup.exe",
+            "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
+            "size": 571697752,
+            "download_count": 140829,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-10-27T03:21:44Z"
           }
         ]
       }
@@ -583,7 +974,7 @@
             "name": "Logseq-win-x64-2.0.4-nsis.exe",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe",
             "size": 156858056,
-            "download_count": 29273,
+            "download_count": 29279,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-04T14:50:28Z"
           }
@@ -773,7 +1164,7 @@
             "name": "NewPipe_v0.29.3_apksigner31.apk",
             "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3_apksigner31.apk",
             "size": 16980865,
-            "download_count": 9039,
+            "download_count": 9042,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-11-14T20:19:57Z"
           }
@@ -1022,11 +1413,93 @@
             "name": "td-setup-win-x86-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x86-7.5.4.exe",
             "size": 64741640,
-            "download_count": 2582,
+            "download_count": 2588,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:23:07Z"
           }
         ]
+      }
+    },
+    {
+      "id": "koreader/koreader",
+      "name": "KOReader",
+      "repo_name": "koreader",
+      "full_name": "koreader/koreader",
+      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+      "url": "https://github.com/koreader/koreader",
+      "homepage": "http://koreader.rocks/",
+      "icon": "https://avatars.githubusercontent.com/u/3957564?v=4",
+      "author": "koreader",
+      "author_url": "https://github.com/koreader",
+      "stars": 32060,
+      "forks": 2142,
+      "watchers": 347,
+      "open_issues": 1435,
+      "language": "Lua",
+      "topics": [
+        "cbz",
+        "djvu",
+        "djvu-reflow",
+        "ebook",
+        "ebook-reader",
+        "eink",
+        "epub",
+        "ereader",
+        "fb2",
+        "kindle",
+        "kobo",
+        "luajit",
+        "opds",
+        "pdf",
+        "pdf-reflow",
+        "pocketbook",
+        "reader",
+        "reflow",
+        "remarkable-tablet",
+        "ubuntu-touch"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2013-03-24T13:09:42Z",
+      "updated_at": "2026-12-26T18:17:10Z",
+      "pushed_at": "2026-12-26T17:20:30Z",
+      "archived": false,
+      "latest_version": "v2026.07.1",
+      "release_name": "KOReader 2026.07.1",
+      "release_date": "2026-08-01T11:10:30Z",
+      "release_url": "https://github.com/koreader/koreader/releases/tag/v2026.07.1",
+      "release_notes": "Minor bug fixes, mainly for some virtual artifacts in rounded corners (#15753).\r\n\r\n## What's Changed\r\n* Fix OPDS 2.0 http header (https://github.com/koreader/koreader/pull/15751) @hius07\r\n* bump base (https://github.com/koreader/koreader/pull/15746) @benoit-pierre\r\n* Maintain scroll offset for a kept open, multi-page QuickMenu (https://github.com/koreader/koreader/pull/15756) @asz3\r\n* luxl: keep attribute values that are not ASCII (https://github.com/koreader/koreader/pull/15758) @iav\r\n* Support tolino fw >=5.18 (https://github.com/koreader/koreader/pull/15759) @beedaddy\r\n* OPDS2.0: fix author (https://github.com/koreader/koreader/pull/15770) @hius07\r\n* Wallabag: skip archive dir in recursive scan (https://github.com/koreader/koreader/pull/15767) @liskin\r\n\r\n## New Contributors\r\n* @asz3 made their first contribution in https://github.com/koreader/koreader/pull/15756\r\n\r\n**Full Changelog**: https://github.com/koreader/koreader/compare/v2026.07...v2026.07.1",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "koreader-android-arm-v2026.07.1.apk",
+            "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm-v2026.07.1.apk",
+            "size": 29085335,
+            "download_count": 64043,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-08-01T11:07:29Z"
+          },
+          {
+            "name": "koreader-android-arm64-v2026.07.1.apk",
+            "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
+            "size": 30084751,
+            "download_count": 106423,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-08-01T11:07:23Z"
+          },
+          {
+            "name": "koreader-android-x86-v2026.07.1.apk",
+            "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-x86-v2026.07.1.apk",
+            "size": 30674543,
+            "download_count": 12594,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-08-01T11:07:35Z"
+          }
+        ],
+        "windows": []
       }
     },
     {
@@ -1080,7 +1553,7 @@
             "name": "KeePassXC-2.8.0-ARM64.msi",
             "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi",
             "size": 58859520,
-            "download_count": 22128,
+            "download_count": 22133,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-21T15:30:14Z"
           },
@@ -1359,7 +1832,7 @@
             "name": "BraveMonoarm64.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonoarm64.apk",
             "size": 368929112,
-            "download_count": 5496,
+            "download_count": 5498,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:03Z"
           },
@@ -1367,7 +1840,7 @@
             "name": "BraveMonox64.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonox64.apk",
             "size": 408709348,
-            "download_count": 2066,
+            "download_count": 2068,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:02Z"
           },
@@ -1375,7 +1848,7 @@
             "name": "BraveMonox86.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonox86.apk",
             "size": 312747841,
-            "download_count": 1254,
+            "download_count": 1256,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:07Z"
           }
@@ -1409,7 +1882,7 @@
             "name": "BraveBrowserStandaloneSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetupArm64.exe",
             "size": 177564512,
-            "download_count": 2216,
+            "download_count": 2219,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:05:49Z"
           },
@@ -1497,6 +1970,53 @@
       }
     },
     {
+      "id": "chidiwilliams/buzz",
+      "name": "Buzz",
+      "repo_name": "buzz",
+      "full_name": "chidiwilliams/buzz",
+      "description": "Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.",
+      "url": "https://github.com/chidiwilliams/buzz",
+      "homepage": "https://chidiwilliams.github.io/buzz",
+      "icon": "https://avatars.githubusercontent.com/u/17879672?v=4",
+      "author": "chidiwilliams",
+      "author_url": "https://github.com/chidiwilliams",
+      "stars": 23675,
+      "forks": 1788,
+      "watchers": 122,
+      "open_issues": 37,
+      "language": "Python",
+      "topics": [
+        "whisper"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2022-09-24T13:43:23Z",
+      "updated_at": "2026-12-26T17:18:58Z",
+      "pushed_at": "2026-12-23T10:03:24Z",
+      "archived": false,
+      "latest_version": "v1.4.5",
+      "release_name": "v1.4.5",
+      "release_date": "2026-08-23T08:28:36Z",
+      "release_url": "https://github.com/chidiwilliams/buzz/releases/tag/v1.4.5",
+      "release_notes": "- Adds a plugin system to extend buzz.\r\n- Huggingface (transformers) dependency update with support for more models.\r\n- Extra options for speaker identification\r\n- Bug fixes and minor improvements.\r\n- AppImage support for Linux\r\n\r\n\r\n---\r\n\r\nWindows, macOS and Linux AppImage installation files for the release are available on [SourceForge](https://sourceforge.net/projects/buzz-captions/files/)\r\n\r\nBuzz for Linux you can get on [Flathub](https://github.com/flathub/io.github.chidiwilliams.Buzz) and [Snap](https://snapcraft.io/buzz)   \r\n\r\n\r\n**Note for Windows**\r\n\r\nTo install Buzz from the releases section below, **download all three** Windows files (one `*.exe` and both `*.bin` files) and run the `*.exe`\r\nApp is not signed, you will get a warning when you install it. Select `More info` -> `Run anyway`.",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Buzz-1.4.5-windows.exe",
+            "url": "https://github.com/chidiwilliams/buzz/releases/download/v1.4.5/Buzz-1.4.5-windows.exe",
+            "size": 4392262,
+            "download_count": 129413,
+            "content_type": "application/x-msdos-program",
+            "updated_at": "2026-08-23T08:28:53Z"
+          }
+        ]
+      }
+    },
+    {
       "id": "ImranR98/Obtainium",
       "name": "Obtainium",
       "repo_name": "Obtainium",
@@ -1507,7 +2027,7 @@
       "icon": "https://avatars.githubusercontent.com/u/30463115?v=4",
       "author": "ImranR98",
       "author_url": "https://github.com/ImranR98",
-      "stars": 23112,
+      "stars": 23113,
       "forks": 791,
       "watchers": 137,
       "open_issues": 426,
@@ -1533,7 +2053,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2022-08-11T00:16:36Z",
-      "updated_at": "2026-12-26T18:14:50Z",
+      "updated_at": "2026-12-26T18:22:42Z",
       "pushed_at": "2026-12-23T19:05:21Z",
       "archived": false,
       "latest_version": "v1.7.6",
@@ -1811,7 +2331,7 @@
             "name": "Cryptomator-1.20.0-x64.msi",
             "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
             "size": 53571584,
-            "download_count": 16583,
+            "download_count": 16589,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-17T10:00:44Z"
           }
@@ -1870,9 +2390,54 @@
             "name": "MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
             "size": 120264376,
-            "download_count": 2155,
+            "download_count": 2156,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-03T11:03:02Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SubtitleEdit/subtitleedit",
+      "name": "Subtitle Edit",
+      "repo_name": "subtitleedit",
+      "full_name": "SubtitleEdit/subtitleedit",
+      "description": "the subtitle editor :)",
+      "url": "https://github.com/SubtitleEdit/subtitleedit",
+      "homepage": "http://www.nikse.dk/SubtitleEdit/Help",
+      "icon": "https://avatars.githubusercontent.com/u/3008853?v=4",
+      "author": "SubtitleEdit",
+      "author_url": "https://github.com/SubtitleEdit",
+      "stars": 15467,
+      "forks": 1457,
+      "watchers": 168,
+      "open_issues": 169,
+      "language": "C#",
+      "topics": [],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2014-02-03T08:17:41Z",
+      "updated_at": "2026-12-26T14:48:31Z",
+      "pushed_at": "2026-12-26T11:37:48Z",
+      "archived": false,
+      "latest_version": "v5.5.0",
+      "release_name": "Subtitle Edit v5.5.0",
+      "release_date": "2026-12-19T13:11:10Z",
+      "release_url": "https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0",
+      "release_notes": "**Build Configuration:** Release\r\n**Build Date:** 2026-12-19 13:10:46 UTC\r\n\r\n### Downloads\r\n- **Windows x64 installer (Inno Setup):** [SubtitleEdit-Windows-x64-Setup.exe](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-x64-Setup.exe)\r\n- **Windows x64:** [SubtitleEdit-Windows-x64.zip](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-x64.zip)\r\n- **Windows ARM64:** [SubtitleEdit-Windows-ARM64.zip](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-ARM64.zip)\r\n- **macOS ARM64 (Apple Silicon - M1/M2/M3/M4/M5 architecture):** [SubtitleEdit-macOS-ARM64.dmg](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-macOS-ARM64.dmg)\r\n- **macOS x64 (Intel 64-bit):** [SubtitleEdit-macOS-x64.dmg](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-macOS-x64.dmg)\r\n- **Linux x64 (tarball):** [SubtitleEdit-Linux-x64.tar.gz](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Linux-x64.tar.gz)\r\n- **Linux ARM64 (tarball, aarch64):** [SubtitleEdit-Linux-ARM64.tar.gz](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Linux-ARM64.tar.gz)\r\n- **Linux x64 (Flatpak):** [SubtitleEdit-linux-x64.flatpak](https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-linux-x64.flatpak)\r\n\r\n### Installation\r\n1. Read and fix requirements, please see [System Requirements](https://github.com/SubtitleEdit/subtitleedit#-system-requirements)\r\n2. Download the appropriate package for your platform\r\n3. Extract the archive (or use installer if available)\r\n4. Run the executable (on macOS, the app is signed and notarized by Apple - just drag it to Applications and open it).\r\n\r\n### Change Log\r\nSee the full [Change Log](https://raw.githubusercontent.com/SubtitleEdit/subtitleedit/refs/heads/main/change-log.txt) for details.\r\n\r\n[Discussion of SE v5.4.0](https://github.com/SubtitleEdit/subtitleedit/discussions/17462)\r\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "SubtitleEdit-Windows-x64-Setup.exe",
+            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-x64-Setup.exe",
+            "size": 62678607,
+            "download_count": 50718,
+            "content_type": "application/x-msdos-program",
+            "updated_at": "2026-12-19T13:10:55Z"
           }
         ]
       }
@@ -1974,7 +2539,7 @@
             "name": "aegis-v3.4.3.apk",
             "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
             "size": 6881897,
-            "download_count": 74272,
+            "download_count": 74273,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-09-06T10:31:12Z"
           }
@@ -1993,7 +2558,7 @@
       "icon": "https://avatars.githubusercontent.com/u/1561544?v=4",
       "author": "darktable-org",
       "author_url": "https://github.com/darktable-org",
-      "stars": 13843,
+      "stars": 13844,
       "forks": 1573,
       "watchers": 173,
       "open_issues": 650,
@@ -2002,7 +2567,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2012-03-21T21:53:04Z",
-      "updated_at": "2026-12-26T17:52:42Z",
+      "updated_at": "2026-12-26T18:21:40Z",
       "pushed_at": "2026-12-25T00:37:09Z",
       "archived": false,
       "latest_version": "release-5.8.0",
@@ -2028,7 +2593,7 @@
             "name": "darktable-5.8.0-woa64.exe",
             "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-woa64.exe",
             "size": 112021403,
-            "download_count": 2041,
+            "download_count": 2044,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:38Z"
           }
@@ -2083,6 +2648,123 @@
             "download_count": 156488,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-20T20:14:35Z"
+          }
+        ],
+        "windows": []
+      }
+    },
+    {
+      "id": "LostRuins/koboldcpp",
+      "name": "KoboldCpp",
+      "repo_name": "koboldcpp",
+      "full_name": "LostRuins/koboldcpp",
+      "description": "KoboldCpp - Run GGUF AI models locally with a KoboldAI UI. One File. Zero Install.",
+      "url": "https://github.com/LostRuins/koboldcpp",
+      "homepage": "https://koboldcpp.net",
+      "icon": "https://avatars.githubusercontent.com/u/39025047?v=4",
+      "author": "LostRuins",
+      "author_url": "https://github.com/LostRuins",
+      "stars": 12637,
+      "forks": 856,
+      "watchers": 112,
+      "open_issues": 570,
+      "language": "C++",
+      "topics": [
+        "gemma",
+        "ggml",
+        "gguf",
+        "koboldai",
+        "koboldcpp",
+        "language-model",
+        "llama",
+        "llamacpp",
+        "llm",
+        "mistral"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2023-03-16T02:07:02Z",
+      "updated_at": "2026-12-26T17:16:52Z",
+      "pushed_at": "2026-12-26T16:03:21Z",
+      "archived": false,
+      "latest_version": "v1.127.1",
+      "release_name": "koboldcpp-1.127.1",
+      "release_date": "2026-12-21T09:54:21Z",
+      "release_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1",
+      "release_notes": "# koboldcpp-1.127.1\r\n\r\n<img width=\"320\" height=\"480\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ca677643-02da-470f-8d7e-483155e6acb4\" />\r\n\r\n- **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/tree/main), and [Mistral NemoChonk Nano 95BA7B](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/main)\r\n- **NEW:** Added optional `.srt` transcription option (subtitle generation with timestamp) to whisper transcriptions.\r\n- **NEW:** Added support for [tiny-voca TTS](https://huggingface.co/koboldcpp/tts/resolve/main/audiocpp/tiny-voca-f32.gguf) (very fast lightweight TTS).\r\n- **NEW:** Added support for [Ace Music V1 Flash](https://huggingface.co/koboldcpp/music/resolve/main/ace-music-v1-flash/ace-music-v1-flash-q4_0.gguf) music generation. Load it as a `--musicllm`, then launch in musicui.\r\n- Added support for swapping custom engram files or other model shards (same as upstream flag `--ple`)\r\n- Further improvements for Qwen4 and Inkling2 mini.\r\n- Various parser and tool handling fixes for minicpm, ifm and k2, fixed assistant prefills, fixed GPT-OSS tool parsing\r\n- Multiple Ollama compatibility fixes by @Chorispora and @whoashish115 \r\n- Now downloads gguf models as `.tmp` files and renaming on download completion, preventing a silent failure if a download was interrupted causing a corrupted gguf (thanks @alialrikabi313)\r\n- Support reasoning effort correctly for Anthropic API (thanks @alialrikabi313)\r\n- Fixed a SSE streaming edge case (thanks @RealThanhNguyxn)\r\n- Minor sampling edge case fixes for `mirostat` and `TFS` (thanks @olivia3395) \r\n- `top_k` and `rep_pen` edge case sanitization by @sohailshk \r\n- Exclude SSSE3 instructions from failsafe build (thanks @glaziermag)\r\n- Old config file migration bugfix by @mme1t \r\n- Make SSE streaming start slightly faster by @hellomiku831\r\n- Remove global 32k token output clamp, thanks @henk717 \r\n- Further harden mcp.json file loading from downloading from untrusted sources (thanks @musicurgy)\r\n- Removed automated tool review in koboldcpp agent - `auto` mode is now fully deterministic. In auto mode, MCP tools, `shell` and `webfetch` always require confirmation, and all other tools will require confirmation outside the workdir while running automatically within the workdir.\r\n- KoboldCpp agent now alerts the AI if a tool call was truncated by length limits before it completed. \r\n- Fixed some crashes during warmup and exit.\r\n- Fixed multipart CR LF handling\r\n- **Refactor**: Major sd.cpp refactor (DGL support) - Upstream stable-diffusion.cpp had a major architectural refactor to use a new internal scripting language called dgl, which we are forced to adopt in order to maintain syncs. Some rarely used features might be broken as a result, and behavior might have changed. Please report any bugs found. Thanks @wbruna for executing the migration and sync.\r\n  - Known issues: SDXL Photomaker currently does not work. \r\n- **Refactor**: Upstream llama.cpp Vulkan has also had a big refactor - though koboldcpp still maintains compile-time shader generation. KoboldCpp now generates only 1 set of universal vulkan shaders, the correct ones will be selected at runtime. If you were using Vulkan OldPC, it should still work, but do report any new issues or bugs. Embedded glslc.exe and glslc-linux files have been updated to latest SDK versions.\r\n- Updated Kobold Lite, multiple fixes and improvements\r\n- Merged fixes, new model support, and improvements from upstream\r\n\r\nHotfix 1.127.1 - Fixed muse glimmer template, fixed a kokoro tts regression, added support for [audio.cpp ace step 1.5 turbo](https://huggingface.co/koboldcpp/music/resolve/main/ace-step-1.5-turbo/ace-step-1.5-turbo-q8_0.gguf), added custom ABC support for ace music v1 flash, improve tool displays in lite\r\n\r\nDownload and run the **koboldcpp.exe** (Windows) or **koboldcpp-linux-x64** (Linux), which is a one-file pyi",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "koboldcpp-nocuda.exe",
+            "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-nocuda.exe",
+            "size": 91535700,
+            "download_count": 3393,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-23T15:30:11Z"
+          },
+          {
+            "name": "koboldcpp-oldpc.exe",
+            "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-oldpc.exe",
+            "size": 584586961,
+            "download_count": 1365,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-23T15:31:05Z"
+          },
+          {
+            "name": "koboldcpp.exe",
+            "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp.exe",
+            "size": 693114647,
+            "download_count": 8846,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-23T15:32:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ghorbani/pocketpal-ai",
+      "name": "PocketPal AI",
+      "repo_name": "pocketpal-ai",
+      "full_name": "a-ghorbani/pocketpal-ai",
+      "description": "An app that brings language models directly to your phone.",
+      "url": "https://github.com/a-ghorbani/pocketpal-ai",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/11278140?v=4",
+      "author": "a-ghorbani",
+      "author_url": "https://github.com/a-ghorbani",
+      "stars": 10761,
+      "forks": 1370,
+      "watchers": 88,
+      "open_issues": 173,
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2024-08-25T08:14:11Z",
+      "updated_at": "2026-12-26T17:24:10Z",
+      "pushed_at": "2026-12-26T00:51:58Z",
+      "archived": false,
+      "latest_version": "v1.25.1",
+      "release_name": "Release v1.25.1",
+      "release_date": "2026-12-02T09:53:05Z",
+      "release_url": "https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1",
+      "release_notes": "## What's Changed\n* [Bug]: Hexagon models fail to load on Snapdragon 8 Gen 2 in 1.25.0 by @pocketpal-dev-team[bot] in https://github.com/a-ghorbani/pocketpal-ai/pull/1125\n\n\n**Full Changelog**: https://github.com/a-ghorbani/pocketpal-ai/compare/v1.25.0...v1.25.1",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "app-prod-release.apk",
+            "url": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.25.1/app-prod-release.apk",
+            "size": 304898776,
+            "download_count": 47458,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-02T09:53:20Z"
           }
         ],
         "windows": []
@@ -2160,6 +2842,51 @@
       }
     },
     {
+      "id": "pinokiocomputer/pinokio",
+      "name": "Pinokio",
+      "repo_name": "pinokio",
+      "full_name": "pinokiocomputer/pinokio",
+      "description": "AI Browser",
+      "url": "https://github.com/pinokiocomputer/pinokio",
+      "homepage": "https://pinokio.co",
+      "icon": "https://avatars.githubusercontent.com/u/139045726?v=4",
+      "author": "pinokiocomputer",
+      "author_url": "https://github.com/pinokiocomputer",
+      "stars": 8514,
+      "forks": 864,
+      "watchers": 113,
+      "open_issues": 481,
+      "language": "JavaScript",
+      "topics": [],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2023-07-09T10:02:41Z",
+      "updated_at": "2026-12-25T22:24:28Z",
+      "pushed_at": "2026-11-25T20:43:46Z",
+      "archived": false,
+      "latest_version": "v8.4.1",
+      "release_name": "v8.4.1",
+      "release_date": "2026-11-24T00:47:51Z",
+      "release_url": "https://github.com/pinokiocomputer/pinokio/releases/tag/v8.4.1",
+      "release_notes": "> **Linux users: assets rebuilt on 2026-11-25.** The original Linux builds (.deb / .rpm / .AppImage) crashed on launch on most distros with `version GLIBC_2.42 not found (required by pty.node)`. The Linux packages in this release were rebuilt and replaced in place; if you downloaded a Linux build before 2026-11-25 and it fails to start, download it again. macOS and Windows builds are unchanged. See #1136 / #1137.\n\n# Universal Bar\n\nOne bar to rule them all. Start typing to filter apps, enter any prompt to ask agents. In one bar.\n\n1. Search\n2. Ask\n\n\nhttps://github.com/user-attachments/assets/5a56faa3-7305-4786-8552-9ea595b513f3\n\n\n\n# Pinokio Release\n\n## Code Signing Policy\n\nFree code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).\n\n## Privacy Policy\n\nThis program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.\n\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Pinokio.exe",
+            "url": "https://github.com/pinokiocomputer/pinokio/releases/download/v8.4.1/Pinokio.exe",
+            "size": 156466920,
+            "download_count": 138667,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-24T00:00:23Z"
+          }
+        ]
+      }
+    },
+    {
       "id": "peazip/PeaZip",
       "name": "PeaZip",
       "repo_name": "PeaZip",
@@ -2216,7 +2943,7 @@
             "name": "peazip-11.5.0.WINDOWS.exe",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe",
             "size": 8717317,
-            "download_count": 13415,
+            "download_count": 13417,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T08:04:51Z"
           },
@@ -2292,12 +3019,163 @@
             "name": "KeePassDX-4.6.3-libre.apk",
             "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-libre.apk",
             "size": 16374273,
-            "download_count": 8016,
+            "download_count": 8022,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:43:11Z"
           }
         ],
         "windows": []
+      }
+    },
+    {
+      "id": "espeak-ng/espeak-ng",
+      "name": "eSpeak NG",
+      "repo_name": "espeak-ng",
+      "full_name": "espeak-ng/espeak-ng",
+      "description": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.",
+      "url": "https://github.com/espeak-ng/espeak-ng",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/16214005?v=4",
+      "author": "espeak-ng",
+      "author_url": "https://github.com/espeak-ng",
+      "stars": 7143,
+      "forks": 1393,
+      "watchers": 111,
+      "open_issues": 768,
+      "language": "C",
+      "topics": [
+        "android",
+        "espeak",
+        "espeak-ng",
+        "speech-synthesis",
+        "text-to-speech"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2015-12-08T20:42:42Z",
+      "updated_at": "2026-12-26T15:30:46Z",
+      "pushed_at": "2026-12-26T14:11:32Z",
+      "archived": false,
+      "latest_version": "1.52.0",
+      "release_name": "1.52",
+      "release_date": "2024-12-12T13:47:27Z",
+      "release_url": "https://github.com/espeak-ng/espeak-ng/releases/tag/1.52.0",
+      "release_notes": "## changes\r\n\r\n**attention!** this is the last release witch support the autoconf build system. use cmake to compile espeak-ng.\r\n\r\n\r\n*  added cmake build system  -- djphoenix\r\n*  Added stress marks to phoneme events -- Rotem Dan\r\n\r\n### bug fixes\r\n\r\n*  a meny fixes to core C code -- djphoenix\r\n\r\n### android\r\n\r\n*  Added directBoot support -- beqabeqa473\r\n*  Integrated ndk-build step into main gradle pipeline\r\n\r\nupdated languages:\r\n*  ba (Bashkir) -- Andiv06\r\n*  be (Belarusian) -- Andiv06, bespsm, Alaksiej Stankievič\r\n*  cmn (Mandarin) -- Cameron Wong\r\n*  en (English) -- Bill Dengler\r\n*  es (Spanish) -- Sukil Etxenike, Rmcpantoja, gregodejesus\r\n*  fa (Persian) -- MH\r\n*  gn (Guarani) -- Andiv06\r\n*  he (Hebrew) -- Omer I.S, Andiv06\r\n*  it (Italian) -- Christian Leo Mameli\r\n*  ja (Japanese) -- Karl Eick\r\n*  kl (Greenlandic) -- Andiv06\r\n*  ky (Kyrgyz) -- Andiv06, Valdis Vitolins\r\n*  lv (Latvian) -- Valdis Vitolins\r\n*  nog (Nogai) -- Andiv06, boracasli98\r\n*  qdb (Lang Belta) -- Andiv06\r\n*  qya (Quenya) -- Andiv06\r\n*  quc (K'iche') -- Andiv06\r\n*  ro (Romanian) -- Andiv06\r\n*  ru (Russian) -- Kirill-jjj, a11cf0\r\n*  shn (Shan Tay Yai) -- ronaldaug\r\n*  tk (Turkmen) -- Andiv06\r\n*  tr (Turkish) -- Gurbuzguven, Qchristensen\r\n*  uk (Ukrainian) -- Andrij Mizyk\r\n*  uz (Uzbek) -- Andiv06\r\n\r\nnew languages:\r\n*  en-Shaw (English, Shavian script) -- Luna Rose\r\n*  ti (Tigrinya) -- Biniam Gebremichael\r\n*  mto (Totontepec Mixe) -- Bill Dengler, Elizabeth Resendiz\r\n*  fo (Faroese) -- Andras Eliassen, iSolveIT ApS and Setur.fo/Ravnur\r\n*  kaa (Karakalpak) -- atabekm\r\n*  xex (Xextan) -- Filomena Rocca\r\n\r\n## New Contributors\r\n\r\n* @sukiletxe made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1167\r\n* @seanbudd made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1211\r\n* @ryandesign made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1003\r\n* @Dekedro made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1175\r\n* @kmamadoudram made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1178\r\n* @MH140000 made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1235\r\n* @TheQuinbox made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1254\r\n* @Gurbuzguven made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1260\r\n* @FelipeZanabria made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1292\r\n* @kirill-jjj made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1350\r\n* @djphoenix made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1262\r\n* @bkmgit made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1376\r\n* @hgneng made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1404\r\n* @fireneat made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1413\r\n* @beqabeqa473 made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1423\r\n* @bespsm made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1417\r\n* @PatrykMis made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1449\r\n* @AbdulSamadMalik made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1442\r\n* @andmizyk made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1480\r\n* @rmcpantoja made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1517\r\n* @Idorobots made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1696\r\n* @mueller-ma made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1720\r\n* @DimitryAndric made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1722\r\n* @Benjamin-Loison made their first contribution in https://github.com/espeak-ng/espeak-ng/pull/1783\r\n* @tuxpoldo made their first contribution in https://gi",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "espeak-1.52.0-signed.apk",
+            "url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk",
+            "size": 10446659,
+            "download_count": 37679,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2024-12-12T13:46:54Z"
+          }
+        ],
+        "windows": [
+          {
+            "name": "espeak-ng.msi",
+            "url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-ng.msi",
+            "size": 12765862,
+            "download_count": 375649,
+            "content_type": "application/octet-stream",
+            "updated_at": "2025-01-04T14:33:04Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Sigil-Ebook/Sigil",
+      "name": "Sigil",
+      "repo_name": "Sigil",
+      "full_name": "Sigil-Ebook/Sigil",
+      "description": "Sigil is a multi-platform EPUB ebook editor",
+      "url": "https://github.com/Sigil-Ebook/Sigil",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/12887734?v=4",
+      "author": "Sigil-Ebook",
+      "author_url": "https://github.com/Sigil-Ebook",
+      "stars": 7116,
+      "forks": 637,
+      "watchers": 243,
+      "open_issues": 3,
+      "language": "C++",
+      "topics": [],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2013-09-15T15:41:20Z",
+      "updated_at": "2026-12-26T05:33:32Z",
+      "pushed_at": "2026-12-25T18:01:58Z",
+      "archived": false,
+      "latest_version": "2.8.7",
+      "release_name": "Sigil-2.8.7",
+      "release_date": "2026-12-18T14:43:14Z",
+      "release_url": "https://github.com/Sigil-Ebook/Sigil/releases/tag/2.8.7",
+      "release_notes": "Sigil 2.8.7 is primarily a bugfix release.\r\n\r\n### New Features\r\n- update to the latest version of the Hunspell es dictionary (version 2.9)\r\n- allow the user to specify extra languages via an extra_languages.xml file in Sigil Prefs\r\n\r\n### Bug Fixes\r\n- force Linux builds of lexborcss to be builts only as static (Thank you sharkcz!)\r\n- greatly speed up Add Cover when working with thousands of files\r\n- fix css parser bug with comments now getting their own buffer to prevent issues inside selector parsing\r\n- fix and improve quickparser.py handling of entities (Thank you BeckyEbook!)\r\n- fix for our internal sigil_bs4 element.py to better handle numeric entities and not rule them out in ncx\r\n- fix for filenames with ampersand in validation plugins by urlencode and urldecode during plugin use\r\n- workaround lexbor css structure parser issues with a plus preceding a digit being simplified away\r\n- workaround lexbor css structure parser issue not directly recreating !important\r\n- make Change Reading Order dialog set MainWindow as its parent.\r\n- fix for sometimes lost index sort ordering during creation\r\n- prevent valid language codes from causing exceptions when editing Metadata\r\n- prevent crash from trying to replace non-image files using DropTarget or AddExisting\r\n- fix to actually use correct UTC time in the OPF (Thank you rinne1998)\r\n- speed up for Nav updates when removing files when no Landmarks are impacted (Thank you rinne1998)\r\n- fix the MetaData editor handing of meta alternate script properties that are missing their required xml:lang (Thank you rinne1998)\r\n- fix for TOC Window remembering its state across refreshes\r\n- auto fix xml header and doctype with no warnings if Mend On Open is enabled. (with fixes from BeckyEbook)\r\n\r\n\r\n__Notes:__\r\n\r\nThe Sigil Linux AppImage is built on Ubuntu Jammy (22.04) and is targeting glibc 2.35 and higher. Use ldd --version to see if your system at least has a shot at being able to use the AppImage. Don't forget to make sure the AppImage is executable after downloading. Trouble is not expected but be safe and backup your existing Sigil preferences (if you have any) before trying the AppImage.\r\n\r\nThe latest version of the Sigil User Guide can always be [downloaded from the Sigil website](https://sigil-ebook.com/sigil/guide), or from its own [GitHub repository](https://github.com/Sigil-Ebook/sigil-user-guide/releases/latest).\r\n\r\nPlease check the [Sigil website](https://sigil-ebook.com/sigil) for important Sigil support links, additional resource downloads, and platform-specific trouble-shooting tips/requirements.\r\n\r\nThe MacOS builds are signed AND notarized.\r\n\r\nPGP Fingerprint (for signed tags and source archives): `B5A5 6206 AB0F BC1A 24EF AB8A A166 D29A 8FCD AC63`\r\n\r\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Sigil-2.8.7-Windows-x64-Setup.exe",
+            "url": "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.7/Sigil-2.8.7-Windows-x64-Setup.exe",
+            "size": 150256944,
+            "download_count": 9914,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-18T15:10:06Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaiNNer-org/chaiNNer",
+      "name": "chaiNNer",
+      "repo_name": "chaiNNer",
+      "full_name": "chaiNNer-org/chaiNNer",
+      "description": "A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application.",
+      "url": "https://github.com/chaiNNer-org/chaiNNer",
+      "homepage": "https://chaiNNer.app",
+      "icon": "https://avatars.githubusercontent.com/u/111189700?v=4",
+      "author": "chaiNNer-org",
+      "author_url": "https://github.com/chaiNNer-org",
+      "stars": 6263,
+      "forks": 389,
+      "watchers": 69,
+      "open_issues": 305,
+      "language": "Python",
+      "topics": [],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2021-09-07T22:58:14Z",
+      "updated_at": "2026-12-26T09:18:29Z",
+      "pushed_at": "2026-11-13T00:06:22Z",
+      "archived": false,
+      "latest_version": "v0.26.1",
+      "release_name": "Alpha v0.26.1",
+      "release_date": "2026-10-27T19:17:24Z",
+      "release_url": "https://github.com/chaiNNer-org/chaiNNer/releases/tag/v0.26.1",
+      "release_notes": "## Bug Fixes\r\n\r\n- Fixed the window going blank when using the light theme. (#3352, #3353)\r\n- Fixed the window not appearing on Linux Wayland desktops, such as KDE Plasma on Nobara and CachyOS. (#3348, #3351)\r\n- Fixed an \"UNKNOWN: unknown error, watch\" error dialog on Windows. File watch errors are now logged instead. (#3357, #3358)\r\n\r\n**Full Changelog**: https://github.com/chaiNNer-org/chaiNNer/compare/v0.26.0...v0.26.1",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "chaiNNer-0.26.1-windows-setup.exe",
+            "url": "https://github.com/chaiNNer-org/chaiNNer/releases/download/v0.26.1/chaiNNer-0.26.1-windows-setup.exe",
+            "size": 157438976,
+            "download_count": 13167,
+            "content_type": "application/x-msdos-program",
+            "updated_at": "2026-10-27T19:15:41Z"
+          }
+        ]
       }
     },
     {
@@ -2349,7 +3227,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x64.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64.exe",
             "size": 156347542,
-            "download_count": 687738,
+            "download_count": 687749,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-19T21:37:10Z"
           },
@@ -2411,7 +3289,7 @@
             "name": "nextcloud-files-generic-350010190.apk",
             "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-generic-350010190.apk",
             "size": 108763479,
-            "download_count": 6954,
+            "download_count": 6955,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-16T13:51:56Z"
           },
@@ -2473,7 +3351,7 @@
             "name": "7z2606-arm.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe",
             "size": 1662427,
-            "download_count": 6333,
+            "download_count": 6334,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:33Z"
           },
@@ -2524,6 +3402,61 @@
             "download_count": 416198,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:06Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saga-soft/novelWriter",
+      "name": "novelWriter",
+      "repo_name": "novelWriter",
+      "full_name": "saga-soft/novelWriter",
+      "description": "novelWriter is an open source plain text editor designed for writing novels",
+      "url": "https://github.com/saga-soft/novelWriter",
+      "homepage": "https://novelwriter.io",
+      "icon": "https://avatars.githubusercontent.com/u/216394744?v=4",
+      "author": "saga-soft",
+      "author_url": "https://github.com/saga-soft",
+      "stars": 3296,
+      "forks": 237,
+      "watchers": 30,
+      "open_issues": 96,
+      "language": "Python",
+      "topics": [
+        "editor",
+        "linux",
+        "novels",
+        "pyqt6",
+        "python",
+        "qt6",
+        "text-editor",
+        "windows",
+        "writing"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2018-09-22T15:40:59Z",
+      "updated_at": "2026-12-25T11:36:09Z",
+      "pushed_at": "2026-12-22T10:16:49Z",
+      "archived": false,
+      "latest_version": "v26.3",
+      "release_name": "Version 2026.3",
+      "release_date": "2026-11-30T17:15:05Z",
+      "release_url": "https://github.com/saga-soft/novelWriter/releases/tag/v26.3",
+      "release_notes": "### Release Notes\r\n\r\nThe 2026.3 release is based on the features added in 2026.3 Beta 1 and RC 1.\r\n\r\nSee the website for complete [Release Notes](https://novelwriter.io/releases/release_26_3.html).\r\n\r\n### Detailed Changelog\r\n\r\n**Bugfixes**\r\n\r\n* Fixed a bug in the project tree where dragging an item downwards to a position before the last entry would drop it one position too far down. By @vkbo. Issue #3163. PR #3165.\r\n* Fixed a crash in the Project Search tool when entering an invalid regular expression. The search text is now shown in the error colour instead, as in the editor search. The editor is also no longer saved before a search unless its content has changed. By @vkbo. Issue #3168. PR #3169.\r\n* Fixed the size hint of the recent projects list on the Welcome dialog, which caused the project icons to be misplaced when resizing the dialog. By @vkbo. Issue #3157. PR #3161.\r\n\r\n**Features**\r\n\r\n* Added Gruvbox Light and Dark themes. By @sobjey9 and @HeyMyian. Issue #3124. PR #3160.\r\n\r\n**Improvements**\r\n\r\n* The Templates, Archive and Trash root folders no longer have a status icon, and any previously set icon is cleared. Documents created from a template now copy its status and importance, and the Placeholder Text tool remembers its settings between uses. By @vkbo. Issue #3170. PR #3173.\r\n\r\n**User Interface**\r\n\r\n* The default icon theme is now Fluent UI Regular, and the Fluent UI and Lucide icon themes have been updated to their latest versions. By @vkbo. Issue #3170. PR #3172.\r\n\r\n**Documentation**\r\n\r\n* The documentation has been updated with the changes for 2026.3, as well as some missing from 2026.2. Outdated sections have been revised, and all screenshots have been regenerated. By @vkbo. Issue #3159. PR #3171.\r\n\r\n**Internationalisation**\r\n\r\n* Added a Ukrainian translation. By @foresle. PR #3164.\r\n* The Norwegian, Japanese, German, French, Italian and Polish translations have been updated. Translations are contributed via [Crowdin](https://crowdin.com/project/novelwriter). PRs #3156 and #3174.\r\n\r\n**Code Maintenance**\r\n\r\n* Added a test that checks all translated strings contain the correct format placeholders, as a malformed translation can crash the application. By @vkbo. PR #3166.\r\n\r\n### Downloads\r\n\r\nDebian and Wheel packages are no longer added to the GitHub release. They can be downloaded from:\r\n\r\n* Debian/Ubuntu/Mint: https://broadcasts.cloudsmith.com/saga-soft/stable\r\n* Wheel: https://pypi.org/project/novelWriter",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "novelwriter-26.3-amd64-setup.exe",
+            "url": "https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-amd64-setup.exe",
+            "size": 101862880,
+            "download_count": 4138,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-30T17:14:45Z"
           }
         ]
       }
