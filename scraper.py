@@ -178,6 +178,15 @@ KNOWN_NAMES = {
     "simplex-chat": "SimpleX",
     # Nom complet quand le nom du dépôt seul est ambigu (ex. « android ») :
     "nextcloud/android": "Nextcloud",
+    "chainner": "chaiNNer",
+    "siyuan": "SiYuan",
+    "novelwriter": "novelWriter",
+    "koreader": "KOReader",
+    "koboldcpp": "KoboldCpp",
+    "cherry-studio": "Cherry Studio",
+    "pocketpal-ai": "PocketPal AI",
+    "espeak-ng": "eSpeak NG",
+    "subtitleedit": "Subtitle Edit",
 }
 
 

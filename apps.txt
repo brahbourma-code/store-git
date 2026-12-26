@@ -54,3 +54,27 @@ https://github.com/libre-tube/LibreTube
 https://github.com/nextcloud/android
 https://github.com/element-hq/element-x-android
 https://github.com/simplex-chat/simplex-chat
+
+# --- IA vidéo/image ---
+https://github.com/pinokiocomputer/pinokio
+https://github.com/upscayl/upscayl
+https://github.com/chaiNNer-org/chaiNNer
+
+# --- IA modèles de langage et histoires ---
+https://github.com/LostRuins/koboldcpp
+https://github.com/janhq/jan
+https://github.com/ollama/ollama
+https://github.com/CherryHQ/cherry-studio
+https://github.com/a-ghorbani/pocketpal-ai
+
+# --- Sites, ebooks et écriture ---
+https://github.com/siyuan-note/siyuan
+https://github.com/vkbo/novelWriter
+https://github.com/Sigil-Ebook/Sigil
+https://github.com/jgm/pandoc
+https://github.com/koreader/koreader
+
+# --- Synthèse et reconnaissance vocale ---
+https://github.com/espeak-ng/espeak-ng
+https://github.com/chidiwilliams/buzz
+https://github.com/subtitleedit/subtitleedit
