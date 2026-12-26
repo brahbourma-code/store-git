@@ -202,6 +202,8 @@ KNOWN_NAMES = {
     "winmerge": "WinMerge",
     "gdevelop": "GDevelop",
     "arduino-ide": "Arduino IDE",
+    "dbeaver": "DBeaver",
+    "yt-dlp": "yt-dlp",
 }
 
 
