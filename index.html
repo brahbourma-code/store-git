@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store Git — Applications open-source Android & Windows</title>
+  <meta name="description" content="Catalogue d'applications open-source importées depuis GitHub, pour Android et Windows." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2322c55e'/%3E%3Ctext x='50' y='68' font-size='52' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='white'%3EG%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: "#0b1220", panel: "#111a2e", line: "#1e2a44", accent: "#22c55e" },
+          fontFamily: { sans: ["Inter", "system-ui", "-apple-system", "Segoe UI", "sans-serif"] },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-ink text-slate-100 antialiased min-h-screen flex flex-col">
+
+  <!-- Barre supérieure -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-ink/80 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0" aria-label="Store Git — accueil">
+        <span class="w-10 h-10 rounded-xl bg-accent grid place-items-center font-extrabold text-white text-xl shadow-lg shadow-accent/30">G</span>
+        <span class="leading-tight">
+          <span class="block font-bold text-lg">Store Git</span>
+          <span class="block text-xs text-slate-400">Open-source, depuis GitHub</span>
+        </span>
+      </a>
+      <div class="flex-1"></div>
+      <span id="updated-at" class="hidden md:block text-xs text-slate-400"></span>
+      <a href="https://github.com" target="_blank" rel="noopener"
+         class="text-sm px-3 py-2 rounded-lg border border-line hover:border-accent hover:text-accent transition">GitHub ↗</a>
+    </div>
+  </header>
+
+  <!-- Hero + recherche -->
+  <section class="relative overflow-hidden">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-8 relative">
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight max-w-3xl">
+        Les meilleures applications <span class="text-accent">open-source</span>, pour Android et Windows.
+      </h1>
+      <p class="mt-4 text-slate-300 max-w-2xl">
+        Un catalogue inspiré de F-Droid, alimenté directement par les dépôts GitHub :
+        métadonnées, versions et téléchargements officiels pour Android et Windows.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <label class="relative flex-1">
+          <span class="sr-only">Rechercher une application</span>
+          <svg class="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+          <input id="search" type="search" autocomplete="off" placeholder="Rechercher une application, un auteur, un mot-clé…"
+                 class="w-full bg-panel border border-line rounded-2xl pl-12 pr-4 py-3.5 outline-none focus:border-accent focus:ring-2 focus:ring-accent/30 transition placeholder:text-slate-500" />
+        </label>
+        <label class="sm:w-56">
+          <span class="sr-only">Trier les applications</span>
+          <select id="sort" class="w-full bg-panel border border-line rounded-2xl px-4 py-3.5 outline-none focus:border-accent transition">
+            <option value="stars">★ Les plus populaires</option>
+            <option value="recent">Version la plus récente</option>
+            <option value="name">Nom (A → Z)</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Filtres par plateforme -->
+      <div id="filters" class="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filtrer par plateforme"></div>
+      <p id="result-count" class="mt-4 text-sm text-slate-400" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- Grille d'applications -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 pb-16">
+    <div id="grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+
+    <div id="empty" class="hidden text-center py-20">
+      <p class="text-xl font-semibold">Aucune application trouvée</p>
+      <p class="text-slate-400 mt-2">Essaie un autre mot-clé ou réinitialise les filtres.</p>
+      <button id="reset" class="mt-5 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:bg-green-400 transition">Tout afficher</button>
+    </div>
+
+    <div id="error" class="hidden text-center py-20">
+      <p class="text-xl font-semibold text-red-300">Catalogue introuvable</p>
+      <p class="text-slate-400 mt-2 max-w-xl mx-auto">
+        Le fichier <code class="text-slate-200">data/store.json</code> n'a pas pu être chargé.
+        Lance d'abord <code class="text-slate-200">python3 scraper.py</code>, puis sers le dossier
+        avec <code class="text-slate-200">python3 -m http.server 8000 --bind 0.0.0.0</code>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="border-t border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 text-sm text-slate-400 flex flex-col sm:flex-row gap-2 sm:items-center">
+      <span><strong class="text-slate-200">Store Git</strong> — catalogue généré automatiquement depuis l'API GitHub, toutes les 6 heures.</span>
+      <span class="sm:ml-auto">Les téléchargements pointent vers les Releases officielles des projets.</span>
+    </div>
+  </footer>
+
+  <!-- Vue détaillée -->
+  <div id="detail-overlay" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div id="detail-backdrop" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="absolute inset-x-0 bottom-0 top-10 sm:inset-8 lg:inset-x-auto lg:left-1/2 lg:-translate-x-1/2 lg:w-[min(880px,92vw)] bg-panel border border-line rounded-t-3xl sm:rounded-3xl overflow-hidden flex flex-col shadow-2xl">
+      <button id="detail-close" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-ink/70 border border-line grid place-items-center hover:border-accent hover:text-accent transition" aria-label="Fermer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div id="detail-content" class="overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

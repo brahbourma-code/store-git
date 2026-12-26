@@ -1,0 +1,43 @@
+# Store Git — une URL de dépôt GitHub par ligne.
+# Les lignes vides et celles commençant par # sont ignorées.
+# Ajoute simplement une URL, puis relance : python3 scraper.py
+
+# En pause : VLC ne publie pas ses binaires Android/Windows dans ses
+# Releases GitHub (périmètre actuel du catalogue). Décommenter pour réactiver.
+# https://github.com/videolan/vlc
+https://github.com/obsproject/obs-studio
+# En pause : même raison que VLC pour GIMP.
+# https://github.com/GNOME/gimp
+https://github.com/audacity/audacity
+# Thunderbird publie son application Android (ex-K-9 Mail) sur GitHub :
+https://github.com/thunderbird/thunderbird-android
+
+# --- Navigateur, messagerie, notes ---
+https://github.com/brave/brave-browser
+https://github.com/telegramdesktop/tdesktop
+https://github.com/laurent22/joplin
+
+# --- Sécurité et vie privée ---
+https://github.com/keepassxreboot/keepassxc
+https://github.com/cryptomator/cryptomator
+
+# --- Multimédia et création ---
+https://github.com/HandBrake/HandBrake
+https://github.com/musescore/MuseScore
+https://github.com/darktable-org/darktable
+https://github.com/TeamNewPipe/NewPipe
+
+# --- Utilitaires ---
+https://github.com/localsend/localsend
+https://github.com/qbittorrent/qBittorrent
+
+# --- Ajouts Android / Windows ---
+https://github.com/jellyfin/jellyfin-media-player
+https://github.com/peazip/PeaZip
+https://github.com/notepad-plus-plus/notepad-plus-plus
+https://github.com/VSCodium/vscodium
+https://github.com/microsoft/PowerToys
+https://github.com/ip7z/7zip
+https://github.com/Kunzisoft/KeePassDX
+https://github.com/beemdevelopment/Aegis
+https://github.com/logseq/logseq
