@@ -9,6 +9,7 @@ on:
     paths:
       - "apps.txt"
       - "scraper.py"
+      - "descriptions.py"
 
 permissions:
   contents: write
