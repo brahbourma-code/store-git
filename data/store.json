@@ -1,19 +1,90 @@
 {
-  "generated_at": "2026-12-26T18:25:04.513897Z",
-  "count": 50,
+  "generated_at": "2026-12-26T18:39:40.610860Z",
+  "count": 69,
   "apps": [
+    {
+      "id": "yt-dlp/yt-dlp",
+      "name": "Yt Dlp",
+      "repo_name": "yt-dlp",
+      "full_name": "yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
+      "description_ar": "تحميل الفيديوهات والصوتيات من يوتيوب ومئات المواقع.",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "homepage": "https://discord.gg/H5MNcFW63r",
+      "icon": "https://avatars.githubusercontent.com/u/79589310?v=4",
+      "author": "yt-dlp",
+      "author_url": "https://github.com/yt-dlp",
+      "stars": 218586,
+      "forks": 19400,
+      "watchers": 1033,
+      "open_issues": 2751,
+      "language": "Python",
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "license": "Unlicense",
+      "license_name": "The Unlicense",
+      "created_at": "2020-10-26T04:22:55Z",
+      "updated_at": "2026-12-26T18:28:22Z",
+      "pushed_at": "2026-12-22T19:44:16Z",
+      "archived": false,
+      "latest_version": "2026.12.12",
+      "release_name": "yt-dlp 2026.12.12",
+      "release_date": "2026-12-13T00:16:44Z",
+      "release_url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12",
+      "release_notes": "[![Installation](https://img.shields.io/badge/-Which%20file%20to%20download%3F-white.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp#installation \"Installation instructions\") [![Discord](https://img.shields.io/discord/807245652072857610?color=blue&labelColor=555555&label=&logo=discord&style=for-the-badge)](https://discord.gg/H5MNcFW63r \"Discord\") [![Donate](https://img.shields.io/badge/_-Donate-red.svg?logo=githubsponsors&labelColor=555555&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/Maintainers.md#maintainers \"Donate\") [![Documentation](https://img.shields.io/badge/-Docs-brightgreen.svg?style=for-the-badge&logo=GitBook&labelColor=555555)](https://github.com/yt-dlp/yt-dlp/tree/2026.12.12#readme \"Documentation\") [![Nightly](https://img.shields.io/badge/Nightly%20builds-purple.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest \"Nightly builds\") [![Master](https://img.shields.io/badge/Master%20builds-lightblue.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp-master-builds/releases/latest \"Master builds\")\n\n#### A description of the various files is in the [README](https://github.com/yt-dlp/yt-dlp#release-files)\n\nThe zipimport Unix executable and release tarball contain code licensed under ISC and MIT. The PyInstaller-bundled executables are subject to these and other licenses, all of which are compiled in [THIRD_PARTY_LICENSES.txt](https://github.com/yt-dlp/yt-dlp/blob/86991dfea6bcfd83eb25c29579026f60460aed13/THIRD_PARTY_LICENSES.txt)\n\n---\n\n<details><summary><h3>Changelog</h3></summary>\n\n\n#### Core changes\n- [Fix format filtering of numeric string values](https://github.com/yt-dlp/yt-dlp/commit/b8c5f6f879e0f03dd6a1e2306dd16f9a23bb9cc1) ([#18210](https://github.com/yt-dlp/yt-dlp/issues/18210)) by [bashonly](https://github.com/bashonly) (With fixes in [65bef5d](https://github.com/yt-dlp/yt-dlp/commit/65bef5dc8cfe1776c4d79da35e439dbdbb13a708))\n- **update**: [Use `YTDLP_UPDATER_TOKEN` env var for GitHub auth](https://github.com/yt-dlp/yt-dlp/commit/518fb6b14aceebb8c674a93946150ae71ff01b06) ([#18217](https://github.com/yt-dlp/yt-dlp/issues/18217)) by [bashonly](https://github.com/bashonly), [Shchvova](https://github.com/Shchvova)\n- **utils**\n    - [Fix `limit_length`](https://github.com/yt-dlp/yt-dlp/commit/1e7a39a4dfd62b749ff82694cd04f4787934a098) ([#18248](https://github.com/yt-dlp/yt-dlp/issues/18248)) by [bashonly](https://github.com/bashonly) (With fixes in [232f3b1](https://github.com/yt-dlp/yt-dlp/commit/232f3b1321b3b92f493940593e25cb40efa48f82) by [doe1080](https://github.com/doe1080))\n    - `random_user_agent`: [Bump version range 152-158 => 153-159](https://github.com/yt-dlp/yt-dlp/commit/457c0768e8961121df02f16e42b4aad80d99329f) ([#18242](https://github.com/yt-dlp/yt-dlp/issues/18242)) by [dlp-bot](https://github.com/dlp-bot)\n    - `update_url_query`: [Add `safe` parameter](https://github.com/yt-dlp/yt-dlp/commit/a5dca02d457af407d48f89827126348a9f3e8df7) ([#13362](https://github.com/yt-dlp/yt-dlp/issues/13362)) by [doe1080](https://github.com/doe1080)\n\n#### Extractor changes\n- **bilibili**: [Fix download errors](https://github.com/yt-dlp/yt-dlp/commit/3a5a0766257299e7f57e77881efc8650b6feef13) ([#18203](https://github.com/yt-dlp/yt-dlp/issues/18203)) by [lonble](https://github.com/lonble)\n- **canalalpha**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/55516e3b593d74ab6f4148a3e9c90889be588b89) ([#17578](https://github.com/yt-dlp/yt-dlp/issues/17578)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)\n- **nrl**: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/ab5a021e6a0b4cf6d63a69afff130349776220aa) ([#15869](https://github.com/yt-dlp/yt-dlp/issues/15869)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)\n- **patreon**: [Extract duration for more videos](https://github.com/yt-dlp/yt-dlp/commit/fbd130eeecd3aa9838c3861e13251b5274292b0f) ([#18201](https://github.com/yt-dlp/yt-dlp/iss",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "yt-dlp.exe",
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
+            "size": 23676803,
+            "download_count": 1293717,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-13T00:16:37Z"
+          },
+          {
+            "name": "yt-dlp_arm64.exe",
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_arm64.exe",
+            "size": 22899179,
+            "download_count": 8222,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-13T00:16:37Z"
+          },
+          {
+            "name": "yt-dlp_x86.exe",
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_x86.exe",
+            "size": 18644668,
+            "download_count": 73624,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-13T00:16:44Z"
+          }
+        ]
+      }
+    },
     {
       "id": "ollama/ollama",
       "name": "Ollama",
       "repo_name": "ollama",
       "full_name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "description_ar": "تشغيل النماذج اللغوية الكبيرة محلياً بسهولة، مثل لاما وميسترال.",
       "url": "https://github.com/ollama/ollama",
       "homepage": "https://ollama.com",
       "icon": "https://avatars.githubusercontent.com/u/151674099?v=4",
       "author": "ollama",
       "author_url": "https://github.com/ollama",
-      "stars": 191500,
+      "stars": 191502,
       "forks": 19909,
       "watchers": 1109,
       "open_issues": 5375,
@@ -37,7 +108,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2023-06-26T19:39:32Z",
-      "updated_at": "2026-12-26T18:07:30Z",
+      "updated_at": "2026-12-26T18:29:53Z",
       "pushed_at": "2026-12-26T18:13:51Z",
       "archived": false,
       "latest_version": "v0.40.26",
@@ -55,7 +126,7 @@
             "name": "OllamaSetup.exe",
             "url": "https://github.com/ollama/ollama/releases/download/v0.40.26/OllamaSetup.exe",
             "size": 2109369192,
-            "download_count": 404759,
+            "download_count": 406352,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-24T22:08:44Z"
           }
@@ -68,12 +139,13 @@
       "repo_name": "PowerToys",
       "full_name": "microsoft/PowerToys",
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "description_ar": "مجموعة أدوات رسمية من مايكروسوفت لتحسين إنتاجيتك على ويندوز.",
       "url": "https://github.com/microsoft/PowerToys",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "author": "microsoft",
       "author_url": "https://github.com/microsoft",
-      "stars": 143043,
+      "stars": 143044,
       "forks": 8795,
       "watchers": 1268,
       "open_issues": 6306,
@@ -95,7 +167,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2019-05-01T17:44:02Z",
-      "updated_at": "2026-12-26T18:13:37Z",
+      "updated_at": "2026-12-26T18:37:11Z",
       "pushed_at": "2026-12-26T16:57:08Z",
       "archived": false,
       "latest_version": "v0.103.3551",
@@ -113,7 +185,7 @@
             "name": "PowerToysSetup-0.103.3551.0-arm64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe",
             "size": 309326536,
-            "download_count": 6882,
+            "download_count": 6883,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:34Z"
           },
@@ -121,7 +193,7 @@
             "name": "PowerToysSetup-0.103.3551.0-x64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe",
             "size": 315738496,
-            "download_count": 412714,
+            "download_count": 413105,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:31Z"
           },
@@ -129,7 +201,7 @@
             "name": "PowerToysUserSetup-0.103.3551.0-arm64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe",
             "size": 309280656,
-            "download_count": 39242,
+            "download_count": 39277,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:30Z"
           },
@@ -137,7 +209,7 @@
             "name": "PowerToysUserSetup-0.103.3551.0-x64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
             "size": 315693640,
-            "download_count": 647342,
+            "download_count": 648145,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:31Z"
           }
@@ -150,14 +222,15 @@
       "repo_name": "rustdesk",
       "full_name": "rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "description_ar": "تحكم في حاسوبك عن بعد من أي جهاز، بديل حر لتيم فيور.",
       "url": "https://github.com/rustdesk/rustdesk",
       "homepage": "https://rustdesk.com",
       "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
       "author": "rustdesk",
       "author_url": "https://github.com/rustdesk",
-      "stars": 137726,
+      "stars": 137728,
       "forks": 22785,
-      "watchers": 712,
+      "watchers": 713,
       "open_issues": 287,
       "language": "Rust",
       "topics": [
@@ -184,7 +257,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2020-09-28T15:36:08Z",
-      "updated_at": "2026-12-26T18:23:04Z",
+      "updated_at": "2026-12-26T18:33:12Z",
       "pushed_at": "2026-12-26T17:56:34Z",
       "archived": false,
       "latest_version": "1.5.5",
@@ -202,7 +275,7 @@
             "name": "rustdesk-1.5.5-aarch64-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64-signed.apk",
             "size": 29335738,
-            "download_count": 165690,
+            "download_count": 165738,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:20:31Z"
           },
@@ -210,7 +283,7 @@
             "name": "rustdesk-1.5.5-armv7-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-signed.apk",
             "size": 27734210,
-            "download_count": 26235,
+            "download_count": 26254,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:20:00Z"
           },
@@ -218,7 +291,7 @@
             "name": "rustdesk-1.5.5-universal-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-universal-signed.apk",
             "size": 79135486,
-            "download_count": 173765,
+            "download_count": 173820,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:32:27Z"
           },
@@ -236,7 +309,7 @@
             "name": "rustdesk-1.5.5-aarch64.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe",
             "size": 24368152,
-            "download_count": 29099,
+            "download_count": 29108,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:44Z"
           },
@@ -244,7 +317,7 @@
             "name": "rustdesk-1.5.5-aarch64.msi",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi",
             "size": 24977408,
-            "download_count": 13000,
+            "download_count": 13003,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           },
@@ -252,7 +325,7 @@
             "name": "rustdesk-1.5.5-x86-sciter.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe",
             "size": 13773848,
-            "download_count": 78983,
+            "download_count": 79008,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:44Z"
           },
@@ -260,7 +333,7 @@
             "name": "rustdesk-1.5.5-x86_64.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
             "size": 26389016,
-            "download_count": 1648909,
+            "download_count": 1649407,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           },
@@ -268,11 +341,97 @@
             "name": "rustdesk-1.5.5-x86_64.msi",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi",
             "size": 26865664,
-            "download_count": 676622,
+            "download_count": 676833,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           }
         ]
+      }
+    },
+    {
+      "id": "godotengine/godot",
+      "name": "Godot",
+      "repo_name": "godot",
+      "full_name": "godotengine/godot",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "description_ar": "محرك صناعة ألعاب ثنائية وثلاثية الأبعاد مفتوح المصدر.",
+      "url": "https://github.com/godotengine/godot",
+      "homepage": "https://godotengine.org",
+      "icon": "https://avatars.githubusercontent.com/u/6318500?v=4",
+      "author": "godotengine",
+      "author_url": "https://github.com/godotengine",
+      "stars": 122886,
+      "forks": 28130,
+      "watchers": 1605,
+      "open_issues": 19354,
+      "language": "C++",
+      "topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine",
+        "multi-platform",
+        "open-source"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2014-01-04T16:05:36Z",
+      "updated_at": "2026-12-26T18:14:18Z",
+      "pushed_at": "2026-12-22T18:00:48Z",
+      "archived": false,
+      "latest_version": "4.8-stable",
+      "release_name": "4.8-stable",
+      "release_date": "2026-12-10T19:16:23Z",
+      "release_url": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
+      "release_notes": "**Godot 4.8** is a feature release improving upon the previous version in many aspects, such as usability and performance. Feature releases also contain new features, but preserve compatibility with previous releases.\n\nReport bugs on GitHub after checking that they haven't been reported:\n- https://github.com/godotengine/godot/issues\n\n----\n\n- [Release notes](https://godotengine.org/releases/4.8/)\n- [Complete changelog](https://godotengine.github.io/godot-interactive-changelog/#4.8)\n- [Curated changelog](https://github.com/godotengine/godot/blob/4.8-stable/CHANGELOG.md)\n\n----\n\n- **Download (GitHub):** Expand **Assets** below",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "Godot_v4.8-stable_android_debug.perfetto.apk",
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_debug.perfetto.apk",
+            "size": 124073360,
+            "download_count": 692,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-10T19:17:58Z"
+          },
+          {
+            "name": "Godot_v4.8-stable_android_editor.apk",
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
+            "size": 627086184,
+            "download_count": 10363,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-10T19:19:55Z"
+          },
+          {
+            "name": "Godot_v4.8-stable_android_editor_horizonos.apk",
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_horizonos.apk",
+            "size": 146228037,
+            "download_count": 2559,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-10T19:18:06Z"
+          },
+          {
+            "name": "Godot_v4.8-stable_android_editor_picoos.apk",
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_picoos.apk",
+            "size": 153656790,
+            "download_count": 2525,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-10T19:18:37Z"
+          },
+          {
+            "name": "Godot_v4.8-stable_android_release.perfetto.apk",
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_release.perfetto.apk",
+            "size": 105418905,
+            "download_count": 2482,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-10T19:18:15Z"
+          }
+        ],
+        "windows": []
       }
     },
     {
@@ -281,13 +440,14 @@
       "repo_name": "localsend",
       "full_name": "localsend/localsend",
       "description": "An open-source cross-platform alternative to AirDrop",
+      "description_ar": "إرسال الملفات بين أجهزتك عبر الواي فاي المحلي بدون إنترنت، بديل AirDrop.",
       "url": "https://github.com/localsend/localsend",
       "homepage": "https://localsend.org",
       "icon": "https://avatars.githubusercontent.com/u/120677616?v=4",
       "author": "localsend",
       "author_url": "https://github.com/localsend",
-      "stars": 106492,
-      "forks": 6266,
+      "stars": 106494,
+      "forks": 6267,
       "watchers": 426,
       "open_issues": 1209,
       "language": "Dart",
@@ -300,7 +460,7 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "created_at": "2022-12-16T00:46:07Z",
-      "updated_at": "2026-12-26T18:13:27Z",
+      "updated_at": "2026-12-26T18:37:01Z",
       "pushed_at": "2026-12-25T20:56:49Z",
       "archived": false,
       "latest_version": "v1.19.1",
@@ -318,7 +478,7 @@
             "name": "LocalSend-1.19.1-android-arm32v7.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk",
             "size": 39654267,
-            "download_count": 15186,
+            "download_count": 15196,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:35:57Z"
           },
@@ -326,7 +486,7 @@
             "name": "LocalSend-1.19.1-android-arm64v8.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
             "size": 46890169,
-            "download_count": 111731,
+            "download_count": 111768,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:36:00Z"
           },
@@ -334,7 +494,7 @@
             "name": "LocalSend-1.19.1-android-google-play.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk",
             "size": 129141027,
-            "download_count": 14543,
+            "download_count": 14546,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T20:55:33Z"
           },
@@ -342,7 +502,7 @@
             "name": "LocalSend-1.19.1-android-x64.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk",
             "size": 49180014,
-            "download_count": 4625,
+            "download_count": 4626,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:36:03Z"
           }
@@ -352,7 +512,7 @@
             "name": "LocalSend-1.19.1-windows-x86-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
             "size": 19942288,
-            "download_count": 287187,
+            "download_count": 287448,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:34Z"
           },
@@ -360,7 +520,7 @@
             "name": "LocalSend-CLI-1.19.1-windows-arm-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe",
             "size": 8377568,
-            "download_count": 1685,
+            "download_count": 1687,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:46Z"
           },
@@ -368,9 +528,188 @@
             "name": "LocalSend-CLI-1.19.1-windows-x86-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-x86-64.exe",
             "size": 9809640,
-            "download_count": 6414,
+            "download_count": 6418,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:44Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "microsoft/terminal",
+      "name": "Windows Terminal",
+      "repo_name": "terminal",
+      "full_name": "microsoft/terminal",
+      "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
+      "description_ar": "طرفية ويندوز الرسمية الحديثة بتبويبات ودعم باورشيل.",
+      "url": "https://github.com/microsoft/terminal",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "author": "microsoft",
+      "author_url": "https://github.com/microsoft",
+      "stars": 105779,
+      "forks": 9806,
+      "watchers": 1442,
+      "open_issues": 1801,
+      "language": "C++",
+      "topics": [
+        "cmd",
+        "command-line",
+        "console",
+        "contributions-welcome",
+        "good-first-issue",
+        "hacktoberfest",
+        "terminal",
+        "windows",
+        "windows-console",
+        "windows-terminal",
+        "wsl"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2017-08-11T18:38:22Z",
+      "updated_at": "2026-12-26T17:59:24Z",
+      "pushed_at": "2026-12-26T03:04:20Z",
+      "archived": false,
+      "latest_version": "v1.25.3551.0",
+      "release_name": "Windows Terminal v1.25.3551.0",
+      "release_date": "2026-12-22T18:00:18Z",
+      "release_url": "https://github.com/microsoft/terminal/releases/tag/v1.25.3551.0",
+      "release_notes": "Well, I was definitely wrong about the prior release being the last one of the year. Sorry for the AVX issue!\r\n\r\nThis one, however, _is_ [my last release](https://github.com/microsoft/terminal/discussions/21104). I've taken the chance to include more servicing fixes. :)\r\n\r\n## Bug Fixes\r\n\r\n* We've rolled back to MSVC 14.51 to resolve the AVX instruction set issue (#21098)\r\n* We no longer use exceptions for flow control (pejorative) when scroll bars are hidden and scroll marks are enabled (#21096)\r\n* The console will no longer crash in some scenarios during \"cooked\" read (#21046)\r\n* You can now add profile matchers in the Settings UI with no matcher data without crashing (#21009) (thanks @KevinWiblin!)\r\n* Hovering URLs should behave a million times (roughly) more reliably (#20998)\r\n* Terminal will now confer foreground priority to the processes *and PTY hosts* connected to it (#20963)\r\n* CSI `8 t` (DTTERM window manipulation) now supports empty parameters (#20994) (thanks @lingyicute!)\r\n* Performance: we no longer try to rotate the hyperlink buffer when it is empty (#20972)\r\n* Performance: we've added an even earlier early-out in one of our debugging log handlers (#20975)\r\n\r\n---\r\n\r\n_Binary files inside the unpackaged distribution archive bear the version number `1.25.261221001`._\r\n\r\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
+            "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
+            "size": 23815669,
+            "download_count": 390348,
+            "content_type": "application/zip",
+            "updated_at": "2026-12-22T15:33:11Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "neovim/neovim",
+      "name": "Neovim",
+      "repo_name": "neovim",
+      "full_name": "neovim/neovim",
+      "description": "Vim-fork focused on extensibility and usability",
+      "description_ar": "محرر نصوص وبرمجة قوي وسريع يعمل من الطرفية.",
+      "url": "https://github.com/neovim/neovim",
+      "homepage": "https://neovim.io",
+      "icon": "https://avatars.githubusercontent.com/u/6471485?v=4",
+      "author": "neovim",
+      "author_url": "https://github.com/neovim",
+      "stars": 104568,
+      "forks": 7412,
+      "watchers": 1104,
+      "open_issues": 2037,
+      "language": "Vim Script",
+      "topics": [
+        "api",
+        "c",
+        "lua",
+        "neovim",
+        "nvim",
+        "text-editor",
+        "vim"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2014-01-31T13:39:22Z",
+      "updated_at": "2026-12-26T18:31:19Z",
+      "pushed_at": "2026-12-26T05:25:47Z",
+      "archived": false,
+      "latest_version": "v0.13.0",
+      "release_name": "Nvim v0.13.0",
+      "release_date": "2026-12-09T17:42:01Z",
+      "release_url": "https://github.com/neovim/neovim/releases/tag/v0.13.0",
+      "release_notes": "```\r\nNVIM v0.13.0\r\nBuild type: Release\r\nLuaJIT 2.1.1795877850\r\n```\r\n\r\n## Release notes\r\n\r\n- [Changelog](https://github.com/neovim/neovim/commit/16d7f0183c8213197910de9c444f7e918d30cf30) (fixes + features)\r\n- [News](./runtime/doc/news.txt) (`:help news` in Nvim)\r\n\r\n## Install\r\n\r\n### Windows\r\n\r\n#### Zip\r\n\r\n1. Download **nvim-win64.zip** (or **nvim-win-arm64.zip** for ARM)\r\n2. Extract the zip\r\n3. Run `nvim.exe` in your terminal\r\n\r\n#### MSI\r\n\r\n1. Download **nvim-win64.msi** (or **nvim-win-arm64.msi** for ARM)\r\n2. Run the MSI\r\n3. Run `nvim.exe` in your terminal\r\n\r\nNote: On Windows \"Server\" you may need to [install `vcruntime*.dll`](https://neovim.io/doc/install/#windows).\r\n\r\n### macOS (x86_64)\r\n\r\n1. Download **nvim-macos-x86_64.tar.gz**\r\n2. Run `xattr -c ./nvim-macos-x86_64.tar.gz` (to avoid \"unknown developer\" warning)\r\n3. Extract: `tar xzvf nvim-macos-x86_64.tar.gz`\r\n4. Run `./nvim-macos-x86_64/bin/nvim`\r\n\r\n### macOS (arm64)\r\n\r\n1. Download **nvim-macos-arm64.tar.gz**\r\n2. Run `xattr -c ./nvim-macos-arm64.tar.gz` (to avoid \"unknown developer\" warning)\r\n3. Extract: `tar xzvf nvim-macos-arm64.tar.gz`\r\n4. Run `./nvim-macos-arm64/bin/nvim`\r\n\r\n### Linux (x86_64)\r\n\r\nIf your system does not have the required glibc version, try the (unsupported) [builds for older glibc](https://github.com/neovim/neovim-releases).\r\n\r\n#### AppImage\r\n\r\n1. Download **nvim-linux-x86_64.appimage**\r\n2. Run `chmod u+x nvim-linux-x86_64.appimage && ./nvim-linux-x86_64.appimage`\r\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\r\n     ```bash\r\n     ./nvim-linux-x86_64.appimage --appimage-extract\r\n     ./squashfs-root/usr/bin/nvim\r\n     ```\r\n\r\n#### Tarball\r\n\r\n1. Download **nvim-linux-x86_64.tar.gz**\r\n2. Extract: `tar xzvf nvim-linux-x86_64.tar.gz`\r\n3. Run `./nvim-linux-x86_64/bin/nvim`\r\n\r\n### Linux (arm64)\r\n\r\n#### AppImage\r\n\r\n1. Download **nvim-linux-arm64.appimage**\r\n2. Run `chmod u+x nvim-linux-arm64.appimage && ./nvim-linux-arm64.appimage`\r\n   - If your system does not have FUSE you can [extract the appimage](https://github.com/AppImage/AppImageKit/wiki/FUSE#type-2-appimage):\r\n     ```bash\r\n     ./nvim-linux-arm64.appimage --appimage-extract\r\n     ./squashfs-root/usr/bin/nvim\r\n     ```\r\n\r\n#### Tarball\r\n\r\n1. Download **nvim-linux-arm64.tar.gz**\r\n2. Extract: `tar xzvf nvim-linux-arm64.tar.gz`\r\n3. Run `./nvim-linux-arm64/bin/nvim`\r\n\r\n### Other\r\n\r\n- Install by [package manager](https://github.com/neovim/neovim/blob/master/INSTALL.md#install-from-package)\r\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "nvim-win-arm64.msi",
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win-arm64.msi",
+            "size": 13491160,
+            "download_count": 1430,
+            "content_type": "application/x-msi",
+            "updated_at": "2026-12-09T17:42:00Z"
+          },
+          {
+            "name": "nvim-win64.msi",
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.msi",
+            "size": 12942297,
+            "download_count": 33268,
+            "content_type": "application/x-msi",
+            "updated_at": "2026-12-09T17:42:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zed-industries/zed",
+      "name": "Zed",
+      "repo_name": "zed",
+      "full_name": "zed-industries/zed",
+      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "description_ar": "محرر برمجة سريع جداً مكتوب بلغة رست مع تعاون مباشر.",
+      "url": "https://github.com/zed-industries/zed",
+      "homepage": "https://zed.dev",
+      "icon": "https://avatars.githubusercontent.com/u/79345384?v=4",
+      "author": "zed-industries",
+      "author_url": "https://github.com/zed-industries",
+      "stars": 97661,
+      "forks": 12252,
+      "watchers": 323,
+      "open_issues": 2853,
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "rust-lang",
+        "text-editor",
+        "zed"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2021-02-20T03:01:06Z",
+      "updated_at": "2026-12-26T18:37:15Z",
+      "pushed_at": "2026-12-26T16:08:36Z",
+      "archived": false,
+      "latest_version": "v1.33.0",
+      "release_name": "v1.33.0",
+      "release_date": "2026-12-16T17:49:42Z",
+      "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+      "release_notes": "This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.\n\n## Features\n\n### AI\n\n- Added the `agent.terminal_output_limit_bytes` setting to control how much output the agent's terminal tool returns. ([#62956](https://github.com/zed-industries/zed/pull/62956); thanks [lepalepa](https://github.com/lepalepa))\n- Added the `agents sidebar: import threads` command to open the agent thread import dialog. ([#67781](https://github.com/zed-industries/zed/pull/67781); thanks [seongheum-choi](https://github.com/seongheum-choi))\n- Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. ([#68235](https://github.com/zed-industries/zed/pull/68235))\n- Improved performance while inline assists stream changes that replace existing lines. ([#67832](https://github.com/zed-industries/zed/pull/67832); thanks [ptweezy](https://github.com/ptweezy))\n\n### Git\n\n- Improved redraw performance in the Git Panel for large, fully expanded flat lists. ([#67822](https://github.com/zed-industries/zed/pull/67822); thanks [Yugveer06](https://github.com/Yugveer06))\n- Improved redraw performance in the Uncommitted Changes view with many changed files. ([#67791](https://github.com/zed-industries/zed/pull/67791))\n\n### Languages\n\n- Added support for C4 and other previously unsupported Mermaid diagrams in Markdown preview. ([#67920](https://github.com/zed-industries/zed/pull/67920); thanks [maruschin](https://github.com/maruschin))\n- Added support for language servers choosing which completion is selected when suggestions appear. ([#67801](https://github.com/zed-industries/zed/pull/67801))\n- Improved performance in Python and other files after Jupyter kernels load. ([#67825](https://github.com/zed-industries/zed/pull/67825); thanks [ptweezy](https://github.com/ptweezy))\n- Improved rendering and refresh performance for run indicators in files with many runnable items, such as large test files. ([#67826](https://github.com/zed-industries/zed/pull/67826), [#67877](https://github.com/zed-industries/zed/pull/67877); thanks [ptweezy](https://github.com/ptweezy))\n- Improved run indicator performance in large Rust files. ([#67882](https://github.com/zed-industries/zed/pull/67882); thanks [ptweezy](https://github.com/ptweezy))\n- Improved syntax highlighting speed when opening the first file of a language. ([#67844](https://github.com/zed-industries/zed/pull/67844))\n\n### Terminal\n\n- Added “Open Output in Editor” and “Open Selection in Editor” to the terminal context menu to open terminal output or selected text in a new editor tab. ([#67744](https://github.com/zed-industries/zed/pull/67744); thanks [joeledwardson](https://github.com/joeledwardson))\n- Improved terminal performance while a large selection is active. ([#67896](https://github.com/zed-industries/zed/pull/67896); thanks [ptweezy](https://github.com/ptweezy))\n\n### macOS\n\n- Added Quick Look previews for local files in the Project Panel, available from the context menu or with `cmd-y`. ([#67202](https://github.com/zed-industries/zed/pull/67202); thanks [nik-makarov](https://github.com/nik-makarov))\n- Improved text layout speed. ([#67600](https://github.com/zed-industries/zed/pull/67600); thanks [mingo023](https://github.com/mingo023))\n\n### Windows\n\n- Improved sandboxed Zed Agent terminal commands to use Git Bash when Git for Windows 2.98 or later is installed. ([#67922](https://github.com/zed-industries/zed/pull/67922))\n\n### Other\n\n- Added experimental controls for automatic npm downloads and command execution. Configure npm rules in `experimental.permissions.resources` with `resource` set to `npm`. ([#66991](https://github.com/zed-industries/zed/pull",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Zed-aarch64.exe",
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe",
+            "size": 62748832,
+            "download_count": 3165,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-16T15:59:02Z"
+          },
+          {
+            "name": "Zed-x86_64.exe",
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe",
+            "size": 71222488,
+            "download_count": 196995,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-16T15:59:02Z"
           }
         ]
       }
@@ -381,13 +720,14 @@
       "repo_name": "obs-studio",
       "full_name": "obsproject/obs-studio",
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
+      "description_ar": "برنامج تسجيل الشاشة والبث المباشر الاحترافي، مثالي لصناعة الفيديوهات والبث على يوتيوب.",
       "url": "https://github.com/obsproject/obs-studio",
       "homepage": "https://obsproject.com",
       "icon": "https://avatars.githubusercontent.com/u/7725691?v=4",
       "author": "obsproject",
       "author_url": "https://github.com/obsproject",
-      "stars": 81749,
-      "forks": 11733,
+      "stars": 81750,
+      "forks": 11732,
       "watchers": 1637,
       "open_issues": 1222,
       "language": "C",
@@ -407,7 +747,7 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2013-10-01T02:40:31Z",
-      "updated_at": "2026-12-26T18:21:32Z",
+      "updated_at": "2026-12-26T18:30:06Z",
       "pushed_at": "2026-12-24T23:48:12Z",
       "archived": false,
       "latest_version": "33.0.3",
@@ -425,9 +765,132 @@
             "name": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
             "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
             "size": 193809816,
-            "download_count": 717655,
+            "download_count": 717749,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-11-22T01:53:29Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Eugeny/tabby",
+      "name": "Tabby",
+      "repo_name": "tabby",
+      "full_name": "Eugeny/tabby",
+      "description": "A terminal for a more modern age",
+      "description_ar": "طرفية عصرية قابلة للتخصيص مع اتصالات SSH مدمجة.",
+      "url": "https://github.com/Eugeny/tabby",
+      "homepage": "https://tabby.sh",
+      "icon": "https://avatars.githubusercontent.com/u/161476?v=4",
+      "author": "Eugeny",
+      "author_url": "https://github.com/Eugeny",
+      "stars": 75982,
+      "forks": 4408,
+      "watchers": 443,
+      "open_issues": 2813,
+      "language": "TypeScript",
+      "topics": [
+        "serial",
+        "ssh-client",
+        "telnet-client",
+        "terminal",
+        "terminal-emulators"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2016-12-23T09:06:10Z",
+      "updated_at": "2026-12-26T17:03:57Z",
+      "pushed_at": "2026-12-23T20:29:12Z",
+      "archived": false,
+      "latest_version": "v1.0.238",
+      "release_name": "v1.0.238",
+      "release_date": "2026-10-07T06:43:54Z",
+      "release_url": "https://github.com/Eugeny/tabby/releases/tag/v1.0.238",
+      "release_notes": "# Features\r\n\r\n* feat(settings): label a plugin's vault secret by its key's description by @meanaverage in https://github.com/Eugeny/tabby/pull/11765\r\n\r\n# Fixes\r\n\r\n* fix(terminal): unbounded O(n²) output buffer for tabs that were never focused by @meanaverage in https://github.com/Eugeny/tabby/pull/11722\r\n* fix(terminal): every closed tab leaks its terminal (WebGL cursor blink timer never disposed) by @meanaverage in https://github.com/Eugeny/tabby/pull/11720\r\n* fix(terminal): closed sessions leak via PTY IPC listeners (destroy() re-entrancy) by @meanaverage in https://github.com/Eugeny/tabby/pull/11719\r\n* fix(terminal): send current terminal size in the deferred initial resize by @anseltaft in https://github.com/Eugeny/tabby/pull/11760\r\n* fix(terminal): don't steal focus from modal dialog inputs by @siparker in https://github.com/Eugeny/tabby/pull/11745\r\n* fix(core): don't fire a hotkey twice for one keystroke by @bptrsn in https://github.com/Eugeny/tabby/pull/11769\r\n* fix(app): keep the window draggable by its tab bar while a dialog is open by @meanaverage in https://github.com/Eugeny/tabby/pull/11766\r\n* fix(ssh): pass PuTTY (.ppk) private keys to WinSCP without converting them by @manjotsc in https://github.com/Eugeny/tabby/pull/11767\r\n\r\n## New Contributors\r\n* @meanaverage made their first contribution in https://github.com/Eugeny/tabby/pull/11719\r\n* @siparker made their first contribution in https://github.com/Eugeny/tabby/pull/11745\r\n* @manjotsc made their first contribution in https://github.com/Eugeny/tabby/pull/11767\r\n* @bptrsn made their first contribution in https://github.com/Eugeny/tabby/pull/11769\r\n\r\n**Full Changelog**: https://github.com/Eugeny/tabby/compare/v1.0.237...v1.0.238",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "tabby-1.0.238-setup-arm64.exe",
+            "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-arm64.exe",
+            "size": 150590024,
+            "download_count": 12048,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-10-06T20:46:46Z"
+          },
+          {
+            "name": "tabby-1.0.238-setup-x64.exe",
+            "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-x64.exe",
+            "size": 169744184,
+            "download_count": 139473,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-10-06T20:50:48Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jamiepine/voicebox",
+      "name": "Voicebox",
+      "repo_name": "voicebox",
+      "full_name": "jamiepine/voicebox",
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
+      "description_ar": "استوديو استنساخ أصوات طبيعية وتحويل النص إلى كلام بصوتك، يعمل محلياً.",
+      "url": "https://github.com/jamiepine/voicebox",
+      "homepage": "https://voicebox.sh",
+      "icon": "https://avatars.githubusercontent.com/u/32987599?v=4",
+      "author": "jamiepine",
+      "author_url": "https://github.com/jamiepine",
+      "stars": 63793,
+      "forks": 8108,
+      "watchers": 265,
+      "open_issues": 533,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "cuda",
+        "mlx",
+        "qwen3-tts",
+        "qwen3-tts-ui",
+        "voice-ai",
+        "voice-clone",
+        "whisper"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2026-01-25T12:27:03Z",
+      "updated_at": "2026-12-26T18:33:58Z",
+      "pushed_at": "2026-12-16T05:30:15Z",
+      "archived": false,
+      "latest_version": "v0.7.3",
+      "release_name": "v0.7.3",
+      "release_date": "2026-12-11T02:02:08Z",
+      "release_url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.3",
+      "release_notes": "Seven fixes for problems reported against 0.7.2, led by MP3 export on Linux: it no longer fails with \"GLIBC_2.42 not found\" on distros with an older glibc. The rest: LuxTTS generates on NVIDIA GPUs again after a CPU session, model download errors say why Hugging Face couldn't be reached, RX 5000-series (RDNA 1) GPUs fall back to CPU instead of crashing the ROCm backend, the app no longer risks crashing at launch when a server is already running, builds no longer pull in an OpenTelemetry release that breaks fastapi, and first-run setup no longer reports some Macs as offline.\n\n### Fixes\n\n- **MP3 export works with the system ffmpeg on Linux.** Voicebox ran `/usr/bin/ffmpeg` with its own bundled libraries on the library path, so on Linux Mint 22 and other distros with an older glibc, ffmpeg failed with \"GLIBC_2.42 not found\". ffmpeg now runs with your system's libraries. This also fixes mp3, aac and opus from the OpenAI-compatible speech endpoint. Thanks to @epchile1 for the report. ([#1400](https://github.com/jamiepine/voicebox/issues/1400), [#1405](https://github.com/jamiepine/voicebox/pull/1405))\n- **LuxTTS generates on NVIDIA GPUs again after a CPU session.** A voice prompt prepared while LuxTTS ran on the CPU was reused with its CPU data once the model loaded on the GPU, and generation failed with \"Expected all tensors to be on the same device\". LuxTTS now moves the prompt to the GPU first. Thanks to @notanewbie for the report. ([#1403](https://github.com/jamiepine/voicebox/issues/1403), [#1404](https://github.com/jamiepine/voicebox/pull/1404))\n- **Model download errors say why Hugging Face couldn't be reached.** \"We couldn't connect to huggingface.co\" now ends with the underlying cause (connection refused, proxy, TLS or timeout errors, or offline mode). When a model that looked downloaded fails and Voicebox retries online, you see the online attempt's error instead of the offline one. Thanks to @rocdrive1 for the report. ([#1379](https://github.com/jamiepine/voicebox/issues/1379), [#1406](https://github.com/jamiepine/voicebox/pull/1406))\n- **RX 5000-series (RDNA 1) GPUs run on CPU instead of crashing the ROCm backend.** Voicebox no longer forces `HSA_OVERRIDE_GFX_VERSION=10.3.0` on RDNA 1 cards or on machines with an RDNA 3/4 GPU. The GPU self-test now checks the card against the ROCm build's supported list before running anything on it, so an unsupported AMD GPU falls back to CPU with a clear message instead of a memory-access crash. The GPU docs say RDNA 1 is unsupported. Thanks to @5y3b for the report. ([#1398](https://github.com/jamiepine/voicebox/issues/1398), [#1123](https://github.com/jamiepine/voicebox/issues/1123), [#1407](https://github.com/jamiepine/voicebox/pull/1407))\n- **Fewer surprises when a server is already running at startup.** Checking whether an external server is a Voicebox server can no longer crash the app on launch (the same fix covers stopping the server on Windows). When a server from another version is found, Voicebox stops it only if its program is named like one of Voicebox's own servers (`voicebox-server`, `voicebox-server-cuda` or `voicebox-server-rocm`); any other server is reused only if its health check answers like a Voicebox server, and otherwise startup reports the port as in use. ([#1408](https://github.com/jamiepine/voicebox/pull/1408))\n- **Builds no longer pick up the OpenTelemetry release that breaks the server.** `opentelemetry-api` 1.46.0 broke fastapi 0.165's telemetry (`get_logger() takes 1 positional argument but 3 were given`), so the backend requirements now pin it below 1.46. ([#1401](https://github.com/jamiepine/voicebox/pull/1401))\n- **First-run setup no longer says \"Can't reach huggingface.co\" on a working connection.** The bundled OpenSSL looked for CA certificates at the build machine's path, which doesn't exist on most Macs, so the setup check failed with `CERTIFICATE_VERIFY_FAILED` and disabled the starter voices. Frozen builds now use the CA bundle that ships with the",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Voicebox_0.7.3_x64-setup.exe",
+            "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.exe",
+            "size": 566493514,
+            "download_count": 10908,
+            "content_type": "application/zip",
+            "updated_at": "2026-12-10T23:21:30Z"
+          },
+          {
+            "name": "Voicebox_0.7.3_x64_en-US.msi",
+            "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64_en-US.msi",
+            "size": 566636544,
+            "download_count": 41979,
+            "content_type": "application/zip",
+            "updated_at": "2026-12-10T23:20:54Z"
           }
         ]
       }
@@ -438,14 +901,15 @@
       "repo_name": "joplin",
       "full_name": "laurent22/joplin",
       "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+      "description_ar": "تطبيق ملاحظات مفتوح المصدر مع مزامنة وتشفير، بديل حر لإيفرنوت.",
       "url": "https://github.com/laurent22/joplin",
       "homepage": "https://joplinapp.org",
       "icon": "https://avatars.githubusercontent.com/u/1285584?v=4",
       "author": "laurent22",
       "author_url": "https://github.com/laurent22",
-      "stars": 57833,
+      "stars": 57834,
       "forks": 6606,
-      "watchers": 535,
+      "watchers": 536,
       "open_issues": 679,
       "language": "TypeScript",
       "topics": [
@@ -471,7 +935,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2017-01-16T21:49:41Z",
-      "updated_at": "2026-12-26T17:53:02Z",
+      "updated_at": "2026-12-26T18:36:56Z",
       "pushed_at": "2026-12-26T17:14:44Z",
       "archived": false,
       "latest_version": "v3.7.27",
@@ -489,7 +953,7 @@
             "name": "Joplin-Setup-3.7.27.exe",
             "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe",
             "size": 368936880,
-            "download_count": 58917,
+            "download_count": 58950,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:31Z"
           },
@@ -497,7 +961,7 @@
             "name": "JoplinPortable.exe",
             "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe",
             "size": 368708224,
-            "download_count": 2718,
+            "download_count": 2719,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:28Z"
           }
@@ -510,12 +974,13 @@
       "repo_name": "upscayl",
       "full_name": "upscayl/upscayl",
       "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+      "description_ar": "تكبير الصور وتحسين جودتها بالذكاء الاصطناعي دون فقدان التفاصيل.",
       "url": "https://github.com/upscayl/upscayl",
       "homepage": "https://upscayl.org",
       "icon": "https://avatars.githubusercontent.com/u/112148288?v=4",
       "author": "upscayl",
       "author_url": "https://github.com/upscayl",
-      "stars": 54976,
+      "stars": 54977,
       "forks": 2941,
       "watchers": 231,
       "open_issues": 68,
@@ -536,7 +1001,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2022-07-30T17:19:20Z",
-      "updated_at": "2026-12-26T17:57:17Z",
+      "updated_at": "2026-12-26T18:26:18Z",
       "pushed_at": "2026-12-25T04:45:37Z",
       "archived": false,
       "latest_version": "v2.15.0",
@@ -554,7 +1019,7 @@
             "name": "upscayl-2.15.0-win.exe",
             "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe",
             "size": 260912662,
-            "download_count": 12137714,
+            "download_count": 12137768,
             "content_type": "application/x-msdownload",
             "updated_at": "2025-01-17T17:22:48Z"
           }
@@ -567,12 +1032,13 @@
       "repo_name": "cherry-studio",
       "full_name": "CherryHQ/cherry-studio",
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "description_ar": "استوديو محادثة مع نماذج الذكاء الاصطناعي يدعم مزودين كثيرين وأدوات ذكية.",
       "url": "https://github.com/CherryHQ/cherry-studio",
       "homepage": "https://cherryai.com",
       "icon": "https://avatars.githubusercontent.com/u/187777663?v=4",
       "author": "CherryHQ",
       "author_url": "https://github.com/CherryHQ",
-      "stars": 54830,
+      "stars": 54829,
       "forks": 5458,
       "watchers": 207,
       "open_issues": 4120,
@@ -595,8 +1061,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2024-05-24T01:56:26Z",
-      "updated_at": "2026-12-26T17:37:01Z",
-      "pushed_at": "2026-12-26T18:23:55Z",
+      "updated_at": "2026-12-26T18:30:57Z",
+      "pushed_at": "2026-12-26T18:39:22Z",
       "archived": false,
       "latest_version": "v2.2.12",
       "release_name": "v2.2.12",
@@ -621,7 +1087,7 @@
             "name": "Cherry-Studio-2.2.12-win-arm64-setup.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-setup.exe",
             "size": 299697576,
-            "download_count": 205,
+            "download_count": 208,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:37:56Z"
           },
@@ -629,7 +1095,7 @@
             "name": "Cherry-Studio-2.2.12-win-x64-portable.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-portable.exe",
             "size": 324353328,
-            "download_count": 1342,
+            "download_count": 1347,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:37:59Z"
           },
@@ -637,9 +1103,82 @@
             "name": "Cherry-Studio-2.2.12-win-x64-setup.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe",
             "size": 324728208,
-            "download_count": 7207,
+            "download_count": 7241,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:37:57Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbeaver/dbeaver",
+      "name": "Dbeaver",
+      "repo_name": "dbeaver",
+      "full_name": "dbeaver/dbeaver",
+      "description": "Free universal database tool and SQL client",
+      "description_ar": "إدارة قواعد البيانات بأنواعها من واجهة واحدة قوية.",
+      "url": "https://github.com/dbeaver/dbeaver",
+      "homepage": "https://dbeaver.io",
+      "icon": "https://avatars.githubusercontent.com/u/34743864?v=4",
+      "author": "dbeaver",
+      "author_url": "https://github.com/dbeaver",
+      "stars": 52822,
+      "forks": 4530,
+      "watchers": 547,
+      "open_issues": 3250,
+      "language": "Java",
+      "topics": [
+        "ai",
+        "database",
+        "databricks",
+        "db2",
+        "dbeaver",
+        "erd",
+        "gui",
+        "java",
+        "jdbc",
+        "mysql",
+        "nosql",
+        "oracle",
+        "postgresql",
+        "redshift",
+        "snowflake",
+        "sql",
+        "sqlite",
+        "sqlserver"
+      ],
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "created_at": "2015-10-21T08:26:28Z",
+      "updated_at": "2026-12-26T18:37:35Z",
+      "pushed_at": "2026-12-26T16:16:26Z",
+      "archived": false,
+      "latest_version": "26.3.1",
+      "release_name": "26.3.1",
+      "release_date": "2026-12-20T18:45:41Z",
+      "release_url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.1",
+      "release_notes": "\n                - Added integration with DataDam, a new DBeaver service:\n                    - Synchronize your DBeaver projects across devices\n                    - Connect your AI assistants to your databases through DataDam using MCP\n                - AI Assistant:\n                    - Added the option to delete conversations in AI Chat\n                    - AI Chat now displays images at their original resolution and preserves GIF animation\n                    - Consecutive tool calls are now grouped in an expandable summary\n                    - Added shortcuts to connection-specific AI settings in the Navigator and the AI toolbar menu\n                    - Fixed loading AI connection settings saved in earlier versions\n                    - Fixed changing a conversation's access scope disabling AI for the connection\n                    - Fixed the AI engine assignment when switching profiles in conversations stored in memory (thanks to @chanyang721)\n                    - Fixed the connection scope dropdown and automatic column sizing in AI preferences\n                    - Improved the contrast of the database selection summary in dark themes\n                    - Fixed a startup issue that could prevent DBeaver from restoring the workspace layout when AI Chat was unavailable\n                - SQL Editor:\n                    - Added a warning before opening SQL files that may exceed available memory, with an option to open them in an external application\n                    - Improved recognition of aggregate functions, window clauses, grouping expressions, and QUALIFY\n                    - Fixed highlighting and column completion in parenthesized Boolean conditions\n                    - SQL scripts now initialize result tabs as needed instead of creating them all at once\n                    - Updated layout controls and panel resizing in the SQL Editor and Data Editor. The layout switch is hidden when panels are closed\n                    - Fixed low contrast for matching brackets in dark themes\n                    - Fixed selection size information being cut off in the status bar (thanks to @Forry-xrm)\n                    - Fixed editor freezes when parsing scripts with very long lines and batch delimiters (thanks to @qq2514568380)\n                    - Fixed SQL generation for identifiers consisting of a single quotation mark (thanks to @fizzbeom)\n                - Metadata Editor:\n                    - Added a warning when changing DDL options would discard unsaved source edits (thanks to @NikRom5531)\n                    - Fixed saving new virtual foreign keys that map one source column to multiple target columns\n                    - Fixed reconnecting disconnected object editors from the main toolbar\n                    - Fixed errors when refreshing or reconnecting after saving a new table\n                    - Fixed errors when closing an object editor before it finished loading\n                - Data Editor:\n                    - Detailed query execution statistics and warnings are now available in a panel that can stay open while you work\n                    - Fixed query errors being truncated or disappearing from the status bar\n                    - The Values panel now remembers the word wrap setting when switching cells\n                    - Added Copy to the context menu of the Text presentation (thanks to @qq2514568380)\n                    - Fixed Fit Screen column sizing and moved sort and filter controls closer to column labels\n                    - Improved selection contrast in dark themes. Dragging inside a selection now selects a new range; use Alt+drag to copy values to the SQL Editor\n                    - Fixed inconsistent grid separators and selection borders at high display scaling\n                    - Fixed Copy as SQL using the wrong table when a query returns multiple result sets\n                    - Fixed missing navigation links and read-only results after following foreign keys and rer",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "dbeaver-ce-26.3.1-windows-aarch64.exe",
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.exe",
+            "size": 115123112,
+            "download_count": 2698,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-20T18:46:01Z"
+          },
+          {
+            "name": "dbeaver-ce-26.3.1-windows-x86_64.exe",
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
+            "size": 119845168,
+            "download_count": 149268,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-20T18:46:08Z"
           }
         ]
       }
@@ -650,12 +1189,13 @@
       "repo_name": "spotube",
       "full_name": "team-spotube/spotube",
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "description_ar": null,
       "url": "https://github.com/team-spotube/spotube",
       "homepage": "https://spotube.org/",
       "icon": "https://avatars.githubusercontent.com/u/263316120?v=4",
       "author": "team-spotube",
       "author_url": "https://github.com/team-spotube",
-      "stars": 51576,
+      "stars": 51577,
       "forks": 2488,
       "watchers": 288,
       "open_issues": 470,
@@ -680,7 +1220,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2021-02-14T03:17:58Z",
-      "updated_at": "2026-12-26T18:22:11Z",
+      "updated_at": "2026-12-26T18:36:03Z",
       "pushed_at": "2026-12-25T18:01:00Z",
       "archived": false,
       "latest_version": "v6.3.0",
@@ -698,7 +1238,7 @@
             "name": "Spotube-android-all-arch.apk",
             "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk",
             "size": 98132986,
-            "download_count": 7980,
+            "download_count": 8027,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-25T16:42:15Z"
           }
@@ -708,9 +1248,94 @@
             "name": "Spotube-windows-x86_64-setup.exe",
             "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe",
             "size": 57511788,
-            "download_count": 1635,
+            "download_count": 1646,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-25T16:42:17Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "usebruno/bruno",
+      "name": "Bruno",
+      "repo_name": "bruno",
+      "full_name": "usebruno/bruno",
+      "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+      "description_ar": "اختبار واجهات API وحفظ الطلبات في ملفات، بديل حر لبوستمان.",
+      "url": "https://github.com/usebruno/bruno",
+      "homepage": "https://www.usebruno.com/",
+      "icon": "https://avatars.githubusercontent.com/u/114530840?v=4",
+      "author": "usebruno",
+      "author_url": "https://github.com/usebruno",
+      "stars": 49015,
+      "forks": 3299,
+      "watchers": 106,
+      "open_issues": 2079,
+      "language": "JavaScript",
+      "topics": [
+        "api-client",
+        "api-testing",
+        "automation",
+        "developer-tools",
+        "git",
+        "graphql-client",
+        "http-client",
+        "javascript",
+        "openapi",
+        "openapi3",
+        "opensource",
+        "rest-api",
+        "testing",
+        "testing-tools"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2022-09-27T20:51:45Z",
+      "updated_at": "2026-12-26T17:58:52Z",
+      "pushed_at": "2026-12-26T18:25:32Z",
+      "archived": false,
+      "latest_version": "v4.4.0",
+      "release_name": "v4.4.0",
+      "release_date": "2026-11-24T17:37:49Z",
+      "release_url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0",
+      "release_notes": "# Changelog\r\n\r\n### Features\r\n- feat(export): YAML export functionality with save dialog by @naman-bruno in [#9831](https://github.com/usebruno/bruno/pull/9831)\r\n- feat(grpc): enhance URL parsing for loopback addresses by @sanish-bruno in [#9769](https://github.com/usebruno/bruno/pull/9769)\r\n- feat(openapi): CLI changes for openapi for setting up authentication and request name source by @sachin-bruno in [#9702](https://github.com/usebruno/bruno/pull/9702)\r\n- feat(openapi): Openapi import/sync for setting authentication at collection level and choosing request name source by @sachin-bruno in [#9701](https://github.com/usebruno/bruno/pull/9701)\r\n- feat: OpenAPI sync with preserve values by @sachin-bruno in [#9664](https://github.com/usebruno/bruno/pull/9664)\r\n- feat(openapi-sync): connect a collection to a spec in the workspace by @sundram-bruno in [#9639](https://github.com/usebruno/bruno/pull/9639)\r\n- feat(import): enhance script translation reporting and measurement by @sanish-bruno in [#9733](https://github.com/usebruno/bruno/pull/9733)\r\n- feat(api-spec): spec row context menu with generate, reveal, remove and delete by @sundram-bruno in [#9309](https://github.com/usebruno/bruno/pull/9309)\r\n- feat: Move writeCollection method to io package. by @morsh-bruno in [#9718](https://github.com/usebruno/bruno/pull/9718)\r\n- feat(bruno-js): add jsdoc annotations to Script APIs by @morsh-bruno in [#9725](https://github.com/usebruno/bruno/pull/9725)\r\n- feat(openapi): OpenAPI importer does not support schema composition (oneOf, anyOf,allOf, not) by @sachin-bruno in [#9533](https://github.com/usebruno/bruno/pull/9533)\r\n- feat: check for spec updates in bulk import open api by @sachin-bruno in [#9613](https://github.com/usebruno/bruno/pull/9613)\r\n- feat(cli): add import postman functionality through cli by @morsh-bruno in [#9643](https://github.com/usebruno/bruno/pull/9643)\r\n- feat(sensitive-fields): add save as secret, mark as secret and move to environment actions by @pooja-bruno in [#9532](https://github.com/usebruno/bruno/pull/9532)\r\n- feat(selectors): create memoized selectors and subscribe to by @sachin-thakur-bruno in [#9290](https://github.com/usebruno/bruno/pull/9290)\r\n- feat(environment): add multi-select and context menu actions to environment list by @sachin-thakur-bruno in [#9541](https://github.com/usebruno/bruno/pull/9541)\r\n- feat(sidebar): show invalid counts on collections and folders by @gopu-bruno in [#9490](https://github.com/usebruno/bruno/pull/9490)\r\n- feat(variables): added set as variable from a text selection by @ravindra-bruno and @sachin-thakur-bruno in [#9419](https://github.com/usebruno/bruno/pull/9419)\r\n- feat(variables): add scoped variable autocomplete and single-brace trigger by @sachin-thakur-bruno in [#9267](https://github.com/usebruno/bruno/pull/9267)\r\n- feat(ui): improve multiple errors ui/ux in response pane by @prateek-bruno in [#9504](https://github.com/usebruno/bruno/pull/9504)\r\n- feat(sidebar): expanded collapsed ancestors to reveal the active request by @ravindra-bruno in [#9394](https://github.com/usebruno/bruno/pull/9394)\r\n- feat(auth): warn when sensitive fields store a value in plain text by @pooja-bruno in [#9418](https://github.com/usebruno/bruno/pull/9418)\r\n- feat(secret-manager): add 1Password secret manager support by @prateek-bruno\r\n- feat(tests): stop execution tests with mock license server by @abhishekp-bruno\r\n\r\n\r\n### Fixes\r\n- fix(graphql): show `variables` in editor from a pasted or imported `graphQL cURL` by @lohit-bruno in [#9872](https://github.com/usebruno/bruno/pull/9872)\r\n- fix(yml): read oauth2 additional param name and value as `strings` by @lohit-bruno in [#9875](https://github.com/usebruno/bruno/pull/9875)\r\n- fix: close button not working when import modal is too long by @sachin-bruno in [#9822](https://github.com/usebruno/bruno/pull/9822)\r\n- fix(openapi-export): keep secret values out of exported OpenAPI specs by @sundram-bruno in [#9729](https://github.com/usebruno/bruno/p",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "bruno_4.4.0_arm64_win.exe",
+            "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.exe",
+            "size": 145312152,
+            "download_count": 2620,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-24T17:36:10Z"
+          },
+          {
+            "name": "bruno_4.4.0_arm64_win.msi",
+            "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.msi",
+            "size": 153071616,
+            "download_count": 1686,
+            "content_type": "application/x-msi",
+            "updated_at": "2026-11-24T17:36:11Z"
+          },
+          {
+            "name": "bruno_4.4.0_x64_win.exe",
+            "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.exe",
+            "size": 149932640,
+            "download_count": 493076,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-24T17:36:17Z"
+          },
+          {
+            "name": "bruno_4.4.0_x64_win.msi",
+            "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi",
+            "size": 157818880,
+            "download_count": 15832,
+            "content_type": "application/x-msi",
+            "updated_at": "2026-11-24T17:36:20Z"
           }
         ]
       }
@@ -721,6 +1346,7 @@
       "repo_name": "siyuan",
       "full_name": "siyuan-note/siyuan",
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "description_ar": "قاعدة معرفة وملاحظات مترابطة مع نشر على الويب، بديل نوشن.",
       "url": "https://github.com/siyuan-note/siyuan",
       "homepage": "https://b3log.org/siyuan",
       "icon": "https://avatars.githubusercontent.com/u/70468694?v=4",
@@ -764,7 +1390,7 @@
             "name": "siyuan-3.9.1.apk",
             "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1.apk",
             "size": 130913571,
-            "download_count": 966,
+            "download_count": 967,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:53:57Z"
           }
@@ -774,7 +1400,7 @@
             "name": "siyuan-3.9.1-win-arm64.exe",
             "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win-arm64.exe",
             "size": 238585304,
-            "download_count": 312,
+            "download_count": 313,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T16:51:24Z"
           },
@@ -782,7 +1408,7 @@
             "name": "siyuan-3.9.1-win.exe",
             "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win.exe",
             "size": 249340896,
-            "download_count": 10710,
+            "download_count": 10720,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T16:52:52Z"
           }
@@ -795,6 +1421,7 @@
       "repo_name": "pandoc",
       "full_name": "jgm/pandoc",
       "description": "Universal markup converter",
+      "description_ar": "محول مستندات شامل بين وورد وPDF وEPUB وHTML وصيغ كثيرة.",
       "url": "https://github.com/jgm/pandoc",
       "homepage": "https://pandoc.org",
       "icon": "https://avatars.githubusercontent.com/u/3044?v=4",
@@ -837,7 +1464,7 @@
             "name": "pandoc-3.15-windows-x86_64.msi",
             "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.msi",
             "size": 45932544,
-            "download_count": 71594,
+            "download_count": 71617,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-17T07:25:53Z"
           }
@@ -850,12 +1477,13 @@
       "repo_name": "jan",
       "full_name": "janhq/jan",
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "description_ar": "تشغيل نماذج ذكاء اصطناعي مفتوحة على حاسوبك بواجهة بسيطة وخصوصية تامة.",
       "url": "https://github.com/janhq/jan",
       "homepage": "https://jan.ai/",
       "icon": "https://avatars.githubusercontent.com/u/102363196?v=4",
       "author": "janhq",
       "author_url": "https://github.com/janhq",
-      "stars": 46908,
+      "stars": 46909,
       "forks": 3380,
       "watchers": 233,
       "open_issues": 657,
@@ -873,7 +1501,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2023-08-17T02:17:10Z",
-      "updated_at": "2026-12-26T17:52:35Z",
+      "updated_at": "2026-12-26T18:27:38Z",
       "pushed_at": "2026-11-23T07:01:13Z",
       "archived": false,
       "latest_version": "v0.8.8",
@@ -891,7 +1519,7 @@
             "name": "Jan_0.8.8_arm64-setup.exe",
             "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_arm64-setup.exe",
             "size": 335580368,
-            "download_count": 4623,
+            "download_count": 4624,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-27T02:23:05Z"
           },
@@ -899,7 +1527,7 @@
             "name": "Jan_0.8.8_x64-setup.exe",
             "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
             "size": 571697752,
-            "download_count": 140829,
+            "download_count": 140854,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-27T03:21:44Z"
           }
@@ -912,6 +1540,7 @@
       "repo_name": "logseq",
       "full_name": "logseq/logseq",
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
+      "description_ar": "تطبيق ملاحظات ومعرفة مترابطة لتنظيم أفكارك ومشاريعك.",
       "url": "https://github.com/logseq/logseq",
       "homepage": "https://logseq.com",
       "icon": "https://avatars.githubusercontent.com/u/63385289?v=4",
@@ -939,7 +1568,7 @@
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2020-05-23T00:06:06Z",
       "updated_at": "2026-12-26T18:14:44Z",
-      "pushed_at": "2026-12-26T18:10:50Z",
+      "pushed_at": "2026-12-26T18:38:51Z",
       "archived": false,
       "latest_version": "2.0.4",
       "release_name": "Desktop APP 2.0.4 (Beta Testing)",
@@ -956,7 +1585,7 @@
             "name": "Logseq-android-2.0.4.apk",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-android-2.0.4.apk",
             "size": 44604059,
-            "download_count": 67518,
+            "download_count": 67533,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-04T14:50:24Z"
           }
@@ -974,7 +1603,7 @@
             "name": "Logseq-win-x64-2.0.4-nsis.exe",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe",
             "size": 156858056,
-            "download_count": 29279,
+            "download_count": 29284,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-04T14:50:28Z"
           }
@@ -987,6 +1616,7 @@
       "repo_name": "qBittorrent",
       "full_name": "qbittorrent/qBittorrent",
       "description": "qBittorrent BitTorrent client",
+      "description_ar": "عميل تورنت سريع وخفيف بدون إعلانات لتحميل الملفات.",
       "url": "https://github.com/qbittorrent/qBittorrent",
       "homepage": "https://www.qbittorrent.org",
       "icon": "https://avatars.githubusercontent.com/u/2131270?v=4",
@@ -1026,7 +1656,7 @@
             "name": "qbittorrent_5.3.2_lt12_x64_setup.exe",
             "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_lt12_x64_setup.exe",
             "size": 43725242,
-            "download_count": 3634,
+            "download_count": 3646,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T19:56:57Z"
           },
@@ -1034,7 +1664,7 @@
             "name": "qbittorrent_5.3.2_x64_setup.exe",
             "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_x64_setup.exe",
             "size": 50744180,
-            "download_count": 12960,
+            "download_count": 13030,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T19:57:16Z"
           }
@@ -1047,15 +1677,16 @@
       "repo_name": "ShareX",
       "full_name": "ShareX/ShareX",
       "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "description_ar": "تصوير الشاشة وتسجيلها مع أدوات تحرير ومشاركة سريعة على ويندوز.",
       "url": "https://github.com/ShareX/ShareX",
       "homepage": "https://getsharex.com",
       "icon": "https://avatars.githubusercontent.com/u/5548736?v=4",
       "author": "ShareX",
       "author_url": "https://github.com/ShareX",
-      "stars": 42704,
+      "stars": 42705,
       "forks": 4198,
       "watchers": 553,
-      "open_issues": 469,
+      "open_issues": 470,
       "language": "C#",
       "topics": [
         "avalonia",
@@ -1082,7 +1713,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2013-10-08T23:32:10Z",
-      "updated_at": "2026-12-26T17:58:26Z",
+      "updated_at": "2026-12-26T18:36:36Z",
       "pushed_at": "2026-12-26T07:12:51Z",
       "archived": false,
       "latest_version": "v22.5.0",
@@ -1100,7 +1731,7 @@
             "name": "ShareX-22.5.0-setup-x64.exe",
             "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
             "size": 168213936,
-            "download_count": 677298,
+            "download_count": 677357,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-11-26T18:26:26Z"
           }
@@ -1113,6 +1744,7 @@
       "repo_name": "NewPipe",
       "full_name": "TeamNewPipe/NewPipe",
       "description": "A libre lightweight streaming front-end for Android.",
+      "description_ar": "عميل يوتيوب خفيف على أندرويد بدون إعلانات، مع تشغيل في الخلفية وتحميل.",
       "url": "https://github.com/TeamNewPipe/NewPipe",
       "homepage": "https://newpipe.net",
       "icon": "https://avatars.githubusercontent.com/u/22159318?v=4",
@@ -1156,7 +1788,7 @@
             "name": "NewPipe_v0.29.3.apk",
             "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
             "size": 16980865,
-            "download_count": 156043,
+            "download_count": 156071,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-11-10T09:52:01Z"
           },
@@ -1164,7 +1796,7 @@
             "name": "NewPipe_v0.29.3_apksigner31.apk",
             "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3_apksigner31.apk",
             "size": 16980865,
-            "download_count": 9042,
+            "download_count": 9045,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-11-14T20:19:57Z"
           }
@@ -1178,6 +1810,7 @@
       "repo_name": "rufus",
       "full_name": "pbatard/rufus",
       "description": "The Reliable USB Formatting Utility",
+      "description_ar": "إنشاء مفاتيح USB قابلة للإقلاع لتثبيت ويندوز ولينكس بسرعة.",
       "url": "https://github.com/pbatard/rufus",
       "homepage": "https://rufus.ie",
       "icon": "https://avatars.githubusercontent.com/u/1206968?v=4",
@@ -1231,7 +1864,7 @@
             "name": "rufus-4.16.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
             "size": 1985016,
-            "download_count": 3154231,
+            "download_count": 3154887,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:02:37Z"
           },
@@ -1239,7 +1872,7 @@
             "name": "rufus-4.16_arm64.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe",
             "size": 5490168,
-            "download_count": 162127,
+            "download_count": 162158,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:02:39Z"
           },
@@ -1247,7 +1880,7 @@
             "name": "rufus-4.16_x86.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe",
             "size": 1929720,
-            "download_count": 243894,
+            "download_count": 243949,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:02:40Z"
           },
@@ -1255,7 +1888,7 @@
             "name": "rufus-4.16p.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16p.exe",
             "size": 1985016,
-            "download_count": 1159816,
+            "download_count": 1160070,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:03:06Z"
           }
@@ -1268,6 +1901,7 @@
       "repo_name": "vscodium",
       "full_name": "VSCodium/vscodium",
       "description": "binary releases of VS Code without MS branding/telemetry/licensing",
+      "description_ar": "نسخة حرة من محرر VS Code بدون تتبع، لكتابة البرامج وتطويرها.",
       "url": "https://github.com/VSCodium/vscodium",
       "homepage": "https://vscodium.com",
       "icon": "https://avatars.githubusercontent.com/u/40338071?v=4",
@@ -1306,7 +1940,7 @@
             "name": "VSCodium-x64-1.143.17232.msi",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-1.143.17232.msi",
             "size": 186118144,
-            "download_count": 36908,
+            "download_count": 36913,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-28T10:09:19Z"
           },
@@ -1330,7 +1964,7 @@
             "name": "VSCodiumSetup-x64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe",
             "size": 164378472,
-            "download_count": 101582,
+            "download_count": 101591,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:09:35Z"
           },
@@ -1346,7 +1980,7 @@
             "name": "VSCodiumUserSetup-x64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
             "size": 164378936,
-            "download_count": 148315,
+            "download_count": 148324,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:09:41Z"
           }
@@ -1359,6 +1993,7 @@
       "repo_name": "tdesktop",
       "full_name": "telegramdesktop/tdesktop",
       "description": "Telegram Desktop messaging app",
+      "description_ar": "نسخة الحاسوب الرسمية من تطبيق المراسلة تيليغرام.",
       "url": "https://github.com/telegramdesktop/tdesktop",
       "homepage": "https://desktop.telegram.org/",
       "icon": "https://avatars.githubusercontent.com/u/6113871?v=4",
@@ -1380,7 +2015,7 @@
       "license_name": "GNU General Public License v3.0",
       "created_at": "2014-05-02T12:36:31Z",
       "updated_at": "2026-12-26T18:01:28Z",
-      "pushed_at": "2026-12-26T13:54:00Z",
+      "pushed_at": "2026-12-26T18:33:51Z",
       "archived": false,
       "latest_version": "v7.5.4",
       "release_name": "v 7.5.4",
@@ -1397,7 +2032,7 @@
             "name": "td-setup-win-arm-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-arm-7.5.4.exe",
             "size": 63815880,
-            "download_count": 1635,
+            "download_count": 1641,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:30:37Z"
           },
@@ -1405,7 +2040,7 @@
             "name": "td-setup-win-x64-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
             "size": 70837512,
-            "download_count": 58089,
+            "download_count": 58162,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:26:56Z"
           },
@@ -1413,7 +2048,7 @@
             "name": "td-setup-win-x86-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x86-7.5.4.exe",
             "size": 64741640,
-            "download_count": 2588,
+            "download_count": 2595,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:23:07Z"
           }
@@ -1426,6 +2061,7 @@
       "repo_name": "koreader",
       "full_name": "koreader/koreader",
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+      "description_ar": "قارئ كتب إلكترونية قوي على أندرويد يدعم PDF وEPUB وصيغاً كثيرة.",
       "url": "https://github.com/koreader/koreader",
       "homepage": "http://koreader.rocks/",
       "icon": "https://avatars.githubusercontent.com/u/3957564?v=4",
@@ -1478,7 +2114,7 @@
             "name": "koreader-android-arm-v2026.07.1.apk",
             "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm-v2026.07.1.apk",
             "size": 29085335,
-            "download_count": 64043,
+            "download_count": 64048,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-01T11:07:29Z"
           },
@@ -1486,7 +2122,7 @@
             "name": "koreader-android-arm64-v2026.07.1.apk",
             "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
             "size": 30084751,
-            "download_count": 106423,
+            "download_count": 106426,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-01T11:07:23Z"
           },
@@ -1494,7 +2130,7 @@
             "name": "koreader-android-x86-v2026.07.1.apk",
             "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-x86-v2026.07.1.apk",
             "size": 30674543,
-            "download_count": 12594,
+            "download_count": 12595,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-01T11:07:35Z"
           }
@@ -1508,6 +2144,7 @@
       "repo_name": "keepassxc",
       "full_name": "keepassxreboot/keepassxc",
       "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
+      "description_ar": "مدير كلمات مرور آمن يحفظ حساباتك في قاعدة مشفرة على جهازك.",
       "url": "https://github.com/keepassxreboot/keepassxc",
       "homepage": "https://keepassxc.org/",
       "icon": "https://avatars.githubusercontent.com/u/22534815?v=4",
@@ -1553,7 +2190,7 @@
             "name": "KeePassXC-2.8.0-ARM64.msi",
             "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi",
             "size": 58859520,
-            "download_count": 22133,
+            "download_count": 22134,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-21T15:30:14Z"
           },
@@ -1561,9 +2198,75 @@
             "name": "KeePassXC-2.8.0-x64.msi",
             "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
             "size": 69419008,
-            "download_count": 969422,
+            "download_count": 969484,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-21T15:30:23Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4ian/GDevelop",
+      "name": "GDevelop",
+      "repo_name": "GDevelop",
+      "full_name": "4ian/GDevelop",
+      "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+      "description_ar": "صناعة ألعاب دون برمجة بسحب وإفلات الأحداث والمنطق.",
+      "url": "https://github.com/4ian/GDevelop",
+      "homepage": "https://gdevelop.io",
+      "icon": "https://avatars.githubusercontent.com/u/1280130?v=4",
+      "author": "4ian",
+      "author_url": "https://github.com/4ian",
+      "stars": 30578,
+      "forks": 1755,
+      "watchers": 440,
+      "open_issues": 681,
+      "language": "JavaScript",
+      "topics": [
+        "2d-game",
+        "2d-game-engine",
+        "3d",
+        "3d-game",
+        "3d-game-engine",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "gamemaker",
+        "gdevelop",
+        "hacktoberfest",
+        "html5",
+        "html5-game-engine",
+        "javascript",
+        "multiplayer",
+        "no-code",
+        "open-source",
+        "vibe-coding"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2014-06-29T19:58:38Z",
+      "updated_at": "2026-12-26T18:19:19Z",
+      "pushed_at": "2026-12-26T16:28:03Z",
+      "archived": false,
+      "latest_version": "v5.7.290",
+      "release_name": "5.7.290",
+      "release_date": "2026-12-21T12:03:41Z",
+      "release_url": "https://github.com/4ian/GDevelop/releases/tag/v5.7.290",
+      "release_notes": "> 🎄 2026 has been a huge year for GDevelop! Read the [blog article about everything that happened this year leading to GDevelop 5.7](https://gdevelop.io/blog/gdevelop-2027-5-7-update).\r\n\r\n## 🖌️ Updated, real-time 2D (and 3D) editor\r\n\r\n![The 2D editor of GDevelop used to edit a 2D effect](https://github.com/user-attachments/assets/5ef28338-2a34-468f-84ef-6b7d5c12da41)\r\n\r\nThe 2D editor is now just like the 3D editor: it shows a real-time rendering of your game. This unlocks many improvements now and for the future:\r\n- You can see 2D (and 3D) effects, on objects or layers, directly from the editor.\r\n- Complex custom objects will be displayed better: when having specific events to move their children objects/instances, or other logic, these events will be run allowing to see how a custom object will behave in the game. Custom objects doing rendering with a shape painter or other \"manual\" code/events will be properly shown too.\r\n- Memory usage will be less intensive with a lot of scenes opened (as the old 2D editor was creating a canvas for each scene, while the new 2D editors are sharing the same rendering).\r\n\r\n> In the long term, this unlocks also ability for objects and behaviors to display custom helpers or toolbars (like when editing the 3D Terrain and Scattered Models objects).\r\n\r\n## 💝 Improvements\r\n\r\n* Add actions and properties to change the tint and the \"opacity\" (through a \"dithered fade\") for 3D models\r\n* Add expressions to get the color of Text, BBText and Bitmap Text objects (thanks @NicolasDemangeat!)\r\n* Allow to resize Video objects with the size actions and conditions (thanks @NicolasDemangeat!)\r\n* Allow defining the animation for 2D and 3D object instances in the side panel.\r\n* Various multiplayer improvements: \r\n  - send less data through TURN relays, \r\n  - disconnect inactive players and keep them during a short network interruption\r\n  - New \"Cancel lobby join\" action + ability to configure inactivity timeouts\r\n* Performance improvements:\r\n  * Reduce the memory used by 3D models on mobile\r\n  * Improve shadow performance with 3D boxes\r\n* Editor improvements:\r\n  * Shuffle objects in create dialog only once and save scroll position\r\n  * Reduce memory usage of the editor by searching in stores without an index\r\n  * Show a loading indicator in the 2D/3D editor instead of the game loading screen\r\n  * Update message for builds to avoid showing timeout if still running\r\n  * Add a countdown before recording the gd.games video of a game\r\n\r\n## 🐛 Bug fixes\r\n\r\n* Fix tile maps crashing when WebGL is not available\r\n* Hide paying ios builds with credits for silver subscribers\r\n* Fix changes undone since the launch of a preview not applied by the next hot-reload\r\n* Fix crashes when a behavior using a WebAssembly library is added during a hot-reload\r\n* Fix a layer's far plane distance change not applied in the 3D editor\r\n* Fix Shift+drag moving the selection, drags released outside the canvas and the context menu position in the real-time editor\r\n* Fix Shift, Ctrl and Alt keys not properly detected when both left and right keys are pressed on Windows (Thanks @NicolasDemangeat!)\r\n* Fix right-click collapsing a multi-selection and not opening the menu on a slow click in the real-time editor\r\n* Fix Ctrl+drag copies losing instance properties and tile map tools acting when panning in the 2D editor\r\n* Fix a behavior created twice by hot-reload when it's added to an object and overridden on an instance\r\n* Fix \"Add instance to the scene\", Z order changes and non-square grids in the real-time editor\r\n* Fix the 2D editor turning blank when zoomed out\r\n* Fix a crash of the 2D/3D editor when resources are reloaded\r\n* Fix duplicated files and repeated extensions when editing images with Piskel\r\n* Fix instance size reset buttons for text objects\r\n* Fix \"Require Steam\" staying enabled after being unticked (thanks @rcrawf!)\r\n* fix: Electron/Node.js detection when a non-CommonJS global require (e.g. RequireJS/AMD) is present (thanks @ViktorVovk!)",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "GDevelop-5-Setup-5.7.290.exe",
+            "url": "https://github.com/4ian/GDevelop/releases/download/v5.7.290/GDevelop-5-Setup-5.7.290.exe",
+            "size": 164432424,
+            "download_count": 37748,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-21T10:16:56Z"
           }
         ]
       }
@@ -1574,6 +2277,7 @@
       "repo_name": "notepad-plus-plus",
       "full_name": "notepad-plus-plus/notepad-plus-plus",
       "description": "Notepad++ official repository",
+      "description_ar": "محرر نصوص وبرمجة سريع وخفيف على ويندوز يدعم لغات كثيرة.",
       "url": "https://github.com/notepad-plus-plus/notepad-plus-plus",
       "homepage": "https://notepad-plus-plus.org/",
       "icon": "https://avatars.githubusercontent.com/u/12589084?v=4",
@@ -1611,7 +2315,7 @@
             "name": "npp.8.9.9.1.Installer.arm64.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.arm64.exe",
             "size": 6717024,
-            "download_count": 97877,
+            "download_count": 97883,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:25Z"
           },
@@ -1619,7 +2323,7 @@
             "name": "npp.8.9.9.1.Installer.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe",
             "size": 6897152,
-            "download_count": 832810,
+            "download_count": 832880,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:28Z"
           },
@@ -1627,7 +2331,7 @@
             "name": "npp.8.9.9.1.Installer.x64.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
             "size": 7048536,
-            "download_count": 4872586,
+            "download_count": 4873052,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:31Z"
           },
@@ -1635,7 +2339,7 @@
             "name": "npp.8.9.9.1.Installer.x64.msi",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.msi",
             "size": 7933952,
-            "download_count": 790100,
+            "download_count": 790141,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-12T01:25:34Z"
           }
@@ -1648,6 +2352,7 @@
       "repo_name": "calibre",
       "full_name": "kovidgoyal/calibre",
       "description": "The official source code repository for the calibre ebook manager",
+      "description_ar": "إدارة مكتبة الكتب الإلكترونية وتحويلها بين الصيغ وإرسالها للقارئ.",
       "url": "https://github.com/kovidgoyal/calibre",
       "homepage": "https://calibre-ebook.com",
       "icon": "https://avatars.githubusercontent.com/u/1308621?v=4",
@@ -1691,7 +2396,7 @@
             "name": "calibre-64bit-9.21.0.msi",
             "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-64bit-9.21.0.msi",
             "size": 296878080,
-            "download_count": 124497,
+            "download_count": 124597,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-18T05:08:52Z"
           },
@@ -1699,7 +2404,7 @@
             "name": "calibre-arm64-9.21.0.msi",
             "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-arm64-9.21.0.msi",
             "size": 269778944,
-            "download_count": 4640,
+            "download_count": 4645,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-18T05:09:06Z"
           },
@@ -1707,7 +2412,7 @@
             "name": "calibre-portable-installer-9.21.0.exe",
             "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe",
             "size": 264791304,
-            "download_count": 15625,
+            "download_count": 15637,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-18T05:09:22Z"
           }
@@ -1720,6 +2425,7 @@
       "repo_name": "HandBrake",
       "full_name": "HandBrake/HandBrake",
       "description": "HandBrake's development repository ",
+      "description_ar": "محول فيديو قوي لضغط الفيديوهات وتحويلها بين الصيغ بجودة عالية.",
       "url": "https://github.com/HandBrake/HandBrake",
       "homepage": "https://handbrake.fr",
       "icon": "https://avatars.githubusercontent.com/u/627269?v=4",
@@ -1756,7 +2462,7 @@
             "name": "HandBrake-1.12.0-arm64-Win_GUI.exe",
             "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe",
             "size": 19820264,
-            "download_count": 4780,
+            "download_count": 4786,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T19:00:29Z"
           },
@@ -1764,9 +2470,87 @@
             "name": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
             "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
             "size": 26790128,
-            "download_count": 260873,
+            "download_count": 261205,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T19:00:50Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sqlitebrowser/sqlitebrowser",
+      "name": "DB Browser for SQLite",
+      "repo_name": "sqlitebrowser",
+      "full_name": "sqlitebrowser/sqlitebrowser",
+      "description": "Official home of the DB Browser for SQLite (DB4S) project. Previously known as \"SQLite Database Browser\" and \"Database Browser for SQLite\". Website at: ",
+      "description_ar": "تصفح وتعديل قواعد بيانات SQLite بصرياً دون كتابة أوامر.",
+      "url": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "homepage": "https://sqlitebrowser.org",
+      "icon": "https://avatars.githubusercontent.com/u/7454271?v=4",
+      "author": "sqlitebrowser",
+      "author_url": "https://github.com/sqlitebrowser",
+      "stars": 24946,
+      "forks": 2403,
+      "watchers": 497,
+      "open_issues": 796,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "cross-platform",
+        "database",
+        "database-browser",
+        "database-gui",
+        "sqlite",
+        "sqlitebrowser"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2014-05-04T01:54:44Z",
+      "updated_at": "2026-12-26T08:42:33Z",
+      "pushed_at": "2026-12-25T00:16:21Z",
+      "archived": false,
+      "latest_version": "v3.13.1",
+      "release_name": "DB Browser for SQLite v3.13.1",
+      "release_date": "2024-10-16T08:42:55Z",
+      "release_url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1",
+      "release_notes": "> [!NOTE]\r\n> Binaries for Windows on ARM were released on April 3, 2026.\r\n> and this work was successfully completed thanks to the support provided by the **Microsoft App Assure Service team**.\r\n> We would like to take this opportunity to express our gratitude. :)\r\n\r\n> [!NOTE]\r\n> A problem has been reported where the AppImage cannot be run on some previous OS versions,\r\n> leading to the release of version v2 specifically for the AppImage binary. Further information: #3781, https://github.com/sqlitebrowser/sqlitebrowser/discussions/3775#discussioncomment-10969170\r\n\r\nThis is a new release with several improvements over the v3.13.0 release from three months ago. :rocket:\r\n\r\nAs a special mention, SQLean has a new `time` extension! Check out the following link for more information: https://github.com/nalgeon/sqlean/blob/main/docs/time.md\r\n\r\nThanks to everyone for being part of our Community!\r\n\r\nRelated Discussion: https://github.com/sqlitebrowser/sqlitebrowser/discussions/3775\r\n\r\n### Changelog\r\n#### Added\r\n- Add links to the wiki as help for many dialogs (7af1256, b5abc86)\r\n\r\n#### Changed\r\n- Change the default to install a shortcut to the Start menu when installing on Windows (623bec6)\r\n- Improve icon image for links in 'Help' menu (#3693, 027c6a8)\r\n- Pragma names and values can now be translated (#3697, bf62f3a, ad00ad4)\r\n- Remove trailing characters when copying a single cell (#3735, 20f481a)\r\n- Update AppImage binary to use the latest SQLCipher library (#3744, 21ba2d0)\r\n- When editing the DB cells, expanded queries with parameters are included in the SQL Log (ac3209f)\r\n\r\n#### Fixed\r\n-  ExtendedTableWidget\r\n    - Fix an issue that prevented autocomplete from working in some race conditions (#2567, #3706)\r\n    - Use Tab to close autocomplete popup and move to next item (3aff8c9)\r\n    - Troubleshoot 'Copy as SQL' action on a cell results in string being copied (#1952, 1ebe7bf)\r\n\r\n- Global\r\n    - Fix \"Argument Missing\" error in Korean translation (#3635, #3692, cd518de)\r\n    - Fix an issue that caused apps to crash on some older versions of macOS (#3691)\r\n    - Fix an issue when freezing after stopping a pragma (#3742, 15a9620)\r\n    - Fix an issue with outputting the wrong version on macOS\r\n    - Troubleshooting poor HiDPI support on Windows (#3684)\r\n    - Troubleshoot SQL queries containing VACUUM that run incorrectly (#3723, 51784aa)\r\n\r\n- MainWindow\r\n    - Fix an issue when selecting queries containing multi-byte strings (#3731, f89097c)\r\n\r\n- TableBrowser\r\n    - Fix a bug where the first row was not adjusted (#3767, ad690e7)\r\n\r\n- etc\r\n    - Fix misleading links to Qt license information (8361aa5)\r\n    - Replace 'http' with 'https' in the 'AboutDialog' and 'MainWindow' (9832a52)\r\n    - Translation\r\n        - German (#3749, 8e38bf0)\r\n        - Indonesian (#3756, 6100595)\r\n        - Japanese (#3755, e0f6aea)\r\n        - Korean (7bbfcf9)\r\n        - Simplified Chinese (#3761, 9eb0a5a)\r\n        - Spanish (ac33918)\r\n\r\n### Dependent library version information for each OS\r\n| **-**              | [**Qt**](https://www.qt.io/)                                         | [**SQLCipher**](https://www.zetetic.net/sqlcipher/)                       | [**SQLite**](https://sqlite.org/)                       | [**SQLean**](https://github.com/nalgeon/sqlean)                 |\r\n|--------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------|-----------------------------------------------------------------|\r\n| **AppImage**       | [5.12.8](https://www.qt.io/blog/qt-5.12.8-released)                  | [4.6.1](https://www.zetetic.net/blog/2024/08/20/sqlcipher-4.6.1-release/) | Not applicable                                          | Not applicable                                                  |\r\n| **macOS**          | [5.15.13](https://www.qt.io/blog/commercial-lts-qt-5.15.13-released) | [4.6.1",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "DB.Browser.for.SQLite-v3.13.1-arm64.msi",
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.msi",
+            "size": 19156992,
+            "download_count": 59923,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-04-03T11:13:59Z"
+          },
+          {
+            "name": "DB.Browser.for.SQLite-v3.13.1-win32.msi",
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win32.msi",
+            "size": 17891328,
+            "download_count": 640772,
+            "content_type": "application/octet-stream",
+            "updated_at": "2024-10-15T07:57:01Z"
+          },
+          {
+            "name": "DB.Browser.for.SQLite-v3.13.1-win64.msi",
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.msi",
+            "size": 19857408,
+            "download_count": 2893222,
+            "content_type": "application/octet-stream",
+            "updated_at": "2024-10-15T07:57:01Z"
+          },
+          {
+            "name": "SQLiteDatabaseBrowserPortable_3.13.1.paf.exe",
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/SQLiteDatabaseBrowserPortable_3.13.1.paf.exe",
+            "size": 27094952,
+            "download_count": 270606,
+            "content_type": "application/octet-stream",
+            "updated_at": "2025-05-03T01:31:50Z"
           }
         ]
       }
@@ -1777,12 +2561,13 @@
       "repo_name": "brave-browser",
       "full_name": "brave/brave-browser",
       "description": "Brave browser for Android, iOS, Linux, macOS, Windows.",
+      "description_ar": "متصفح سريع يحجب الإعلانات والمتعقبات ويحمي خصوصيتك أثناء التصفح.",
       "url": "https://github.com/brave/brave-browser",
       "homepage": "https://brave.com",
       "icon": "https://avatars.githubusercontent.com/u/12301619?v=4",
       "author": "brave",
       "author_url": "https://github.com/brave",
-      "stars": 24614,
+      "stars": 24615,
       "forks": 3331,
       "watchers": 408,
       "open_issues": 12338,
@@ -1798,7 +2583,7 @@
       "license": "MPL-2.0",
       "license_name": "Mozilla Public License 2.0",
       "created_at": "2017-11-09T23:44:38Z",
-      "updated_at": "2026-12-26T18:03:55Z",
+      "updated_at": "2026-12-26T18:35:24Z",
       "pushed_at": "2026-12-25T16:03:54Z",
       "archived": false,
       "latest_version": "v1.101.68",
@@ -1816,7 +2601,7 @@
             "name": "Bravearm64Universal.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/Bravearm64Universal.apk",
             "size": 215286523,
-            "download_count": 21169,
+            "download_count": 21184,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:05Z"
           },
@@ -1824,7 +2609,7 @@
             "name": "BraveMonoarm.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonoarm.apk",
             "size": 233690977,
-            "download_count": 2403,
+            "download_count": 2407,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:39:58Z"
           },
@@ -1832,7 +2617,7 @@
             "name": "BraveMonoarm64.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonoarm64.apk",
             "size": 368929112,
-            "download_count": 5498,
+            "download_count": 5501,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:03Z"
           },
@@ -1840,7 +2625,7 @@
             "name": "BraveMonox64.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonox64.apk",
             "size": 408709348,
-            "download_count": 2068,
+            "download_count": 2070,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:02Z"
           },
@@ -1848,7 +2633,7 @@
             "name": "BraveMonox86.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonox86.apk",
             "size": 312747841,
-            "download_count": 1256,
+            "download_count": 1258,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:07Z"
           }
@@ -1858,7 +2643,7 @@
             "name": "BraveBrowserSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserSetup.exe",
             "size": 1276768,
-            "download_count": 379,
+            "download_count": 380,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:31:55Z"
           },
@@ -1866,7 +2651,7 @@
             "name": "BraveBrowserStandaloneSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup.exe",
             "size": 175736160,
-            "download_count": 38237,
+            "download_count": 38308,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:32:05Z"
           },
@@ -1874,7 +2659,7 @@
             "name": "BraveBrowserStandaloneSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup32.exe",
             "size": 157964640,
-            "download_count": 2914,
+            "download_count": 2919,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:27:28Z"
           },
@@ -1882,7 +2667,7 @@
             "name": "BraveBrowserStandaloneSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetupArm64.exe",
             "size": 177564512,
-            "download_count": 2219,
+            "download_count": 2222,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:05:49Z"
           },
@@ -1890,7 +2675,7 @@
             "name": "BraveBrowserStandaloneSilentSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetup.exe",
             "size": 175736160,
-            "download_count": 21658,
+            "download_count": 21699,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:32:06Z"
           },
@@ -1898,7 +2683,7 @@
             "name": "BraveBrowserStandaloneSilentSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetup32.exe",
             "size": 157964640,
-            "download_count": 444,
+            "download_count": 445,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:27:28Z"
           },
@@ -1906,7 +2691,7 @@
             "name": "BraveBrowserStandaloneSilentSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetupArm64.exe",
             "size": 177544544,
-            "download_count": 473,
+            "download_count": 474,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:05:49Z"
           },
@@ -1922,7 +2707,7 @@
             "name": "BraveOriginStandaloneSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSetup.exe",
             "size": 153227616,
-            "download_count": 345,
+            "download_count": 346,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:17:49Z"
           },
@@ -1975,12 +2760,13 @@
       "repo_name": "buzz",
       "full_name": "chidiwilliams/buzz",
       "description": "Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.",
+      "description_ar": "تفريغ الصوت والفيديو إلى نص بنماذج Whisper محلياً وبخصوصية.",
       "url": "https://github.com/chidiwilliams/buzz",
       "homepage": "https://chidiwilliams.github.io/buzz",
       "icon": "https://avatars.githubusercontent.com/u/17879672?v=4",
       "author": "chidiwilliams",
       "author_url": "https://github.com/chidiwilliams",
-      "stars": 23675,
+      "stars": 23676,
       "forks": 1788,
       "watchers": 122,
       "open_issues": 37,
@@ -1991,7 +2777,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2022-09-24T13:43:23Z",
-      "updated_at": "2026-12-26T17:18:58Z",
+      "updated_at": "2026-12-26T18:36:26Z",
       "pushed_at": "2026-12-23T10:03:24Z",
       "archived": false,
       "latest_version": "v1.4.5",
@@ -2009,7 +2795,7 @@
             "name": "Buzz-1.4.5-windows.exe",
             "url": "https://github.com/chidiwilliams/buzz/releases/download/v1.4.5/Buzz-1.4.5-windows.exe",
             "size": 4392262,
-            "download_count": 129413,
+            "download_count": 129424,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-08-23T08:28:53Z"
           }
@@ -2022,6 +2808,7 @@
       "repo_name": "Obtainium",
       "full_name": "ImranR98/Obtainium",
       "description": "Get Android app updates straight from the source.",
+      "description_ar": "تحديث تطبيقات أندرويد مباشرة من مصادرها الرسمية بدون متجر.",
       "url": "https://github.com/ImranR98/Obtainium",
       "homepage": "https://obtainium.imranr.dev",
       "icon": "https://avatars.githubusercontent.com/u/30463115?v=4",
@@ -2070,7 +2857,7 @@
             "name": "app-arm64-v8a-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
             "size": 34351790,
-            "download_count": 22368,
+            "download_count": 22385,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:40:59Z"
           },
@@ -2078,7 +2865,7 @@
             "name": "app-arm64-v8a-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
             "size": 34351790,
-            "download_count": 184170,
+            "download_count": 184265,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:03Z"
           },
@@ -2086,7 +2873,7 @@
             "name": "app-armeabi-v7a-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-fdroid-release.apk",
             "size": 30710456,
-            "download_count": 1611,
+            "download_count": 1614,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:08Z"
           },
@@ -2094,7 +2881,7 @@
             "name": "app-armeabi-v7a-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-release.apk",
             "size": 30710456,
-            "download_count": 5215,
+            "download_count": 5219,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:10Z"
           },
@@ -2102,7 +2889,7 @@
             "name": "app-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-fdroid-release.apk",
             "size": 93769141,
-            "download_count": 849,
+            "download_count": 852,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:16Z"
           },
@@ -2110,7 +2897,7 @@
             "name": "app-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-release.apk",
             "size": 93769141,
-            "download_count": 34895,
+            "download_count": 34933,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:22Z"
           },
@@ -2118,7 +2905,7 @@
             "name": "app-x86_64-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-fdroid-release.apk",
             "size": 36555423,
-            "download_count": 226,
+            "download_count": 227,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:25Z"
           },
@@ -2126,7 +2913,7 @@
             "name": "app-x86_64-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-release.apk",
             "size": 36555423,
-            "download_count": 1906,
+            "download_count": 1909,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:28Z"
           }
@@ -2135,11 +2922,72 @@
       }
     },
     {
+      "id": "desktop/desktop",
+      "name": "GitHub Desktop",
+      "repo_name": "desktop",
+      "full_name": "desktop/desktop",
+      "description": "Focus on what matters instead of fighting with Git.",
+      "description_ar": "واجهة رسومية رسمية لإدارة مشاريع Git وGitHub بسهولة.",
+      "url": "https://github.com/desktop/desktop",
+      "homepage": "https://github.com/apps/desktop",
+      "icon": "https://avatars.githubusercontent.com/u/13171334?v=4",
+      "author": "desktop",
+      "author_url": "https://github.com/desktop",
+      "stars": 22292,
+      "forks": 10821,
+      "watchers": 2022,
+      "open_issues": 1161,
+      "language": "TypeScript",
+      "topics": [
+        "electron",
+        "git",
+        "github",
+        "github-desktop",
+        "typescript"
+      ],
+      "license": "MIT",
+      "license_name": "MIT License",
+      "created_at": "2016-05-11T15:59:00Z",
+      "updated_at": "2026-12-26T09:56:50Z",
+      "pushed_at": "2026-12-23T17:47:17Z",
+      "archived": false,
+      "latest_version": "release-4.0.1",
+      "release_name": "GitHub Desktop 4.0.1",
+      "release_date": "2026-12-17T09:22:05Z",
+      "release_url": "https://github.com/desktop/desktop/releases/tag/release-4.0.1",
+      "release_notes": "**Added**\n- Use short-lived tokens for new logged-in users on GitHub Enterprise Server 3.23 and later - #23332\n\n**Fixed**\n- Git operations no longer hang on foreground geometric auto-maintenance repacks - #23373\n\n**Improved**\n- Browser links use a dedicated HTTP/HTTPS-only path, separate from native application actions - #23375",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "GitHubDesktopSetup-x64.exe",
+            "url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.exe",
+            "size": 289211168,
+            "download_count": 19116,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-16T16:49:13Z"
+          },
+          {
+            "name": "GitHubDesktopSetup-x64.msi",
+            "url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.msi",
+            "size": 289157120,
+            "download_count": 5410,
+            "content_type": "application/x-msi",
+            "updated_at": "2026-12-16T16:49:15Z"
+          }
+        ]
+      }
+    },
+    {
       "id": "simplex-chat/simplex-chat",
       "name": "SimpleX",
       "repo_name": "simplex-chat",
       "full_name": "simplex-chat/simplex-chat",
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "description_ar": "مراسلة خاصة جداً بدون أرقام هواتف أو معرفات مستخدم.",
       "url": "https://github.com/simplex-chat/simplex-chat",
       "homepage": "https://simplex.chat",
       "icon": "https://avatars.githubusercontent.com/u/59927747?v=4",
@@ -2148,7 +2996,7 @@
       "stars": 19961,
       "forks": 1288,
       "watchers": 119,
-      "open_issues": 1102,
+      "open_issues": 1100,
       "language": "Haskell",
       "topics": [
         "chat",
@@ -2165,7 +3013,7 @@
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2019-12-21T09:50:09Z",
       "updated_at": "2026-12-26T13:49:01Z",
-      "pushed_at": "2026-12-26T18:04:36Z",
+      "pushed_at": "2026-12-26T18:29:33Z",
       "archived": false,
       "latest_version": "v7.1.10",
       "release_name": "v7.1.10",
@@ -2182,7 +3030,7 @@
             "name": "simplex-aarch64.apk",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
             "size": 93365929,
-            "download_count": 16173,
+            "download_count": 16191,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T15:22:14Z"
           },
@@ -2190,7 +3038,7 @@
             "name": "simplex-armv7a.apk",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-armv7a.apk",
             "size": 100914869,
-            "download_count": 3273,
+            "download_count": 3279,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T15:23:18Z"
           },
@@ -2198,7 +3046,7 @@
             "name": "simplex.apk",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex.apk",
             "size": 93365929,
-            "download_count": 7450,
+            "download_count": 7473,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T15:25:09Z"
           }
@@ -2208,7 +3056,7 @@
             "name": "simplex-desktop-windows-x86_64.msi",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-windows-x86_64.msi",
             "size": 224739328,
-            "download_count": 9526,
+            "download_count": 9532,
             "content_type": "binary/octet-stream",
             "updated_at": "2026-12-18T16:23:24Z"
           }
@@ -2221,6 +3069,7 @@
       "repo_name": "audacity",
       "full_name": "audacity/audacity",
       "description": "Audio Editor                                     ",
+      "description_ar": "محرر صوت قوي ومجاني لتسجيل التعليق الصوتي وتعديله وتنظيفه.",
       "url": "https://github.com/audacity/audacity",
       "homepage": "https://www.audacityteam.org/manual/getting-started/",
       "icon": "https://avatars.githubusercontent.com/u/11648186?v=4",
@@ -2261,7 +3110,7 @@
             "name": "audacity-win-4.0.2-arm64.msi",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
             "size": 38240256,
-            "download_count": 46685,
+            "download_count": 46690,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-02T09:59:05Z"
           },
@@ -2269,7 +3118,7 @@
             "name": "audacity-win-4.0.2-x86_64.msi",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
             "size": 49823744,
-            "download_count": 1362823,
+            "download_count": 1362982,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-02T09:59:31Z"
           }
@@ -2282,6 +3131,7 @@
       "repo_name": "cryptomator",
       "full_name": "cryptomator/cryptomator",
       "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
+      "description_ar": "يشفّر ملفاتك قبل رفعها إلى السحابة لحماية خصوصيتك.",
       "url": "https://github.com/cryptomator/cryptomator",
       "homepage": "https://cryptomator.org",
       "icon": "https://avatars.githubusercontent.com/u/11850518?v=4",
@@ -2323,7 +3173,7 @@
             "name": "Cryptomator-1.20.0-x64.exe",
             "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.exe",
             "size": 54397064,
-            "download_count": 29939,
+            "download_count": 29957,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-17T10:00:44Z"
           },
@@ -2331,9 +3181,69 @@
             "name": "Cryptomator-1.20.0-x64.msi",
             "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
             "size": 53571584,
-            "download_count": 16589,
+            "download_count": 16606,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-17T10:00:44Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mltframework/shotcut",
+      "name": "Shotcut",
+      "repo_name": "shotcut",
+      "full_name": "mltframework/shotcut",
+      "description": "cross-platform (Qt), open-source (GPLv3) video editor",
+      "description_ar": "برنامج مونتاج فيديو احترافي مجاني يدعم صيغاً كثيرة وتأثيرات متقدمة.",
+      "url": "https://github.com/mltframework/shotcut",
+      "homepage": "https://www.shotcut.org",
+      "icon": "https://avatars.githubusercontent.com/u/1558770?v=4",
+      "author": "mltframework",
+      "author_url": "https://github.com/mltframework",
+      "stars": 16061,
+      "forks": 1637,
+      "watchers": 231,
+      "open_issues": 47,
+      "language": "C++",
+      "topics": [
+        "cross-platform",
+        "gplv3",
+        "mlt",
+        "shotcut",
+        "video-editor"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2012-04-23T22:37:04Z",
+      "updated_at": "2026-12-26T17:27:22Z",
+      "pushed_at": "2026-12-26T18:39:04Z",
+      "archived": false,
+      "latest_version": "v26.11.15",
+      "release_name": "v26.11.15",
+      "release_date": "2026-11-16T21:01:18Z",
+      "release_url": "https://github.com/mltframework/shotcut/releases/tag/v26.11.15",
+      "release_notes": "## What's Changed\r\n\r\n- Fixed a crash when drag-n-drop video suggesting conversion when **Settings > Timeline > Automatically Add Tracks** is on (broke in v26.9).\r\n- Fixed **Timeline** interactions slow when something is using Windows UI Automation (broke in v26.9).\r\n- Fixed copy and paste of multiple clips including dissolve video transitions (broke in v26.9).\r\n- Fixed audio playback might sound scratchy (broke in v26.9).\r\n- Fixed `Ctrl`+mouse-wheel and context menus in the numeric fields of filters on Windows (broke in v26.9).\r\n- Fixed crash when using hardware decoding and preview scaling with GPU processing mode (broke in v26.9).\r\n- Fixed scrubbing audio in the Source player (broke in v26.9).\r\n- Fixed pasting filters to a track (broke in v26.9).\r\n- Fixed moving a clip in **Timeline** with drag-n-drop was slower (broke in v26.9).\r\n- Fixed some VST2 plugins made app hang on start or make the app or export jobs crash on exit (broke in v26.8).\r\n- **Typewriter** filter: fixed changing the text can temporarily break timing in preview (broke in v26.4).\r\n- Fixed launching Glaxnimate installed to `Program Files` on Windows (broke in v26.4).\r\n- Fixed possible crash when drag-moving a clip beyond a transition to end of track.\r\n- Fixed resizing a transition by dragging the clip before it.\r\n- Fixed saving a preset export with `/` in the name.\r\n- Fixed loading B frames from custom export preset with hardware encoding on.\r\n- Fixed the macOS 27 font dialog does not work.\r\n- Fixed crash opening a file dialog in AppImage/Snap on Ubuntu 26.04.1.\r\n- Fixed snapping to the playhead or a marker is inaccurate when **Timeline** is zoomed out.\r\n- **Subtitle Burn In** filter: fixed failing to render beyond an item with blank lines.\r\n- Fixed using **Size, Position & Rotate** filter on an **Adjustment Clip**.\r\n- Reduced the memory usage of audio transitions.\r\n- Improved the performance of dissolve video transitions in 8-bit processing mode.\r\n- Added **Remove Old Program Files** to the Windows installer when doing upgrade.\r\n  This fixes problems caused by old, incompatible DLLs no longer being used.\r\n- Added support for Premiere and Resolve video proxy file conventions:\r\n  `Proxy` or `Proxies` subfolder, case insensitive, same as source name but possibly different extension, optionally with `_Proxy` suffix before extension.\r\n- Reduced playhead thickness.\r\n- Removed **Settings > Player > Audio API > Waveform Audio** on Windows.\r\n  This was a legacy API that was dropped by the SDL library we use for audio output.\r\n  The new defaults are WASAPI for stereo and DirectSound for multi-channel.\r\n- **GPS Graphic** filter: optimized drawing by skipping overlapping lines.\r\n- **GPS Text** filter: added support for decimals X argument for datetime keywords.\r\n- GPS filters: added support for parsing plain text files such as dashcam logs.\r\n- GPS filters: automatically load a companion gps file (with the same name).\r\n- Added support for rectangle parameters to the experimental add-on filter UI generator including a player overlay control (VUI).\r\n- Added a camcorder viewfinder (recording) animation to **Elements > Graphics**.\r\n- Added a search field (English only) to **Elements**.\r\n- Added **Settings > Shortcuts** (an alias for **Help > Actions and Shortcuts**).\r\n- Added **Settings > Timeline > Rounded Rectangles** option to turn off that cosmetic feature.\r\n- Added **Settings > Timeline > Sync Zoom With Keyframes**.\r\n- Added **Timeline > Edit > Audio Mixing Assistant** dialog.\r\n- General performance and stability improvements.\r\n\r\n## New Contributors\r\n\r\n* @MoutonBinoclard made their first contribution in https://github.com/mltframework/shotcut/pull/1927\r\n* @Lucatacos made their first contribution in https://github.com/mltframework/shotcut/pull/1930\r\n* @juliusniittymaa made their first contribution in https://github.com/mltframework/shotcut/pull/1934\r\n* @WMikhail made their first contribution in https://github.com/mltframework/shotcut/pull/1938\r\n\r\n**Full Changelog**: http",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "shotcut-win64-26.11.15.exe",
+            "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
+            "size": 142844056,
+            "download_count": 183519,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-05T20:08:37Z"
+          },
+          {
+            "name": "shotcut-win_ARM-26.11.15.exe",
+            "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win_ARM-26.11.15.exe",
+            "size": 118927440,
+            "download_count": 36429,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-16T20:11:27Z"
           }
         ]
       }
@@ -2344,6 +3254,7 @@
       "repo_name": "MuseScore",
       "full_name": "musescore/MuseScore",
       "description": "MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests!",
+      "description_ar": "برنامج كتابة وتحرير النوتات الموسيقية وتشغيلها.",
       "url": "https://github.com/musescore/MuseScore",
       "homepage": "https://musescore.org",
       "icon": "https://avatars.githubusercontent.com/u/380563?v=4",
@@ -2382,7 +3293,7 @@
             "name": "MuseScore-Studio-4.7.8.261202124-x86_64.msi",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
             "size": 134897664,
-            "download_count": 195466,
+            "download_count": 195499,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-03T11:03:03Z"
           },
@@ -2390,7 +3301,7 @@
             "name": "MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
             "size": 120264376,
-            "download_count": 2156,
+            "download_count": 2157,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-03T11:03:02Z"
           }
@@ -2403,6 +3314,7 @@
       "repo_name": "subtitleedit",
       "full_name": "SubtitleEdit/subtitleedit",
       "description": "the subtitle editor :)",
+      "description_ar": "إنشاء ترجمات الفيديو وتعديلها ومزامنتها، مع تفريغ صوتي بالذكاء الاصطناعي.",
       "url": "https://github.com/SubtitleEdit/subtitleedit",
       "homepage": "http://www.nikse.dk/SubtitleEdit/Help",
       "icon": "https://avatars.githubusercontent.com/u/3008853?v=4",
@@ -2435,7 +3347,7 @@
             "name": "SubtitleEdit-Windows-x64-Setup.exe",
             "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-x64-Setup.exe",
             "size": 62678607,
-            "download_count": 50718,
+            "download_count": 50764,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-19T13:10:55Z"
           }
@@ -2448,6 +3360,7 @@
       "repo_name": "thunderbird-android",
       "full_name": "thunderbird/thunderbird-android",
       "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
+      "description_ar": "تطبيق البريد الإلكتروني الشهير من موزيلا على أندرويد، لإدارة حساباتك بأمان.",
       "url": "https://github.com/thunderbird/thunderbird-android",
       "homepage": "https://thunderbird.net/mobile",
       "icon": "https://avatars.githubusercontent.com/u/15187237?v=4",
@@ -2484,7 +3397,7 @@
             "name": "k9mail-26.1.apk",
             "url": "https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk",
             "size": 11187465,
-            "download_count": 51238,
+            "download_count": 51256,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-14T16:41:16Z"
           }
@@ -2498,6 +3411,7 @@
       "repo_name": "Aegis",
       "full_name": "beemdevelopment/Aegis",
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
+      "description_ar": "تطبيق مصادقة ثنائية آمن لحماية حساباتك برموز مؤقتة.",
       "url": "https://github.com/beemdevelopment/Aegis",
       "homepage": "https://getaegis.app",
       "icon": "https://avatars.githubusercontent.com/u/47433933?v=4",
@@ -2539,7 +3453,7 @@
             "name": "aegis-v3.4.3.apk",
             "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
             "size": 6881897,
-            "download_count": 74273,
+            "download_count": 74274,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-09-06T10:31:12Z"
           }
@@ -2553,6 +3467,7 @@
       "repo_name": "darktable",
       "full_name": "darktable-org/darktable",
       "description": "darktable is an open source photography workflow application and raw developer",
+      "description_ar": "معالجة احترافية للصور الخام RAW وتنظيم مكتبة الصور، بديل لايت روم.",
       "url": "https://github.com/darktable-org/darktable",
       "homepage": "https://www.darktable.org",
       "icon": "https://avatars.githubusercontent.com/u/1561544?v=4",
@@ -2585,7 +3500,7 @@
             "name": "darktable-5.8.0-win64.exe",
             "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe",
             "size": 150672808,
-            "download_count": 27873,
+            "download_count": 27900,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:33Z"
           },
@@ -2593,7 +3508,7 @@
             "name": "darktable-5.8.0-woa64.exe",
             "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-woa64.exe",
             "size": 112021403,
-            "download_count": 2044,
+            "download_count": 2047,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:38Z"
           }
@@ -2606,6 +3521,7 @@
       "repo_name": "LibreTube",
       "full_name": "libre-tube/LibreTube",
       "description": "An alternative frontend for YouTube, for Android.",
+      "description_ar": "عميل يوتيوب على أندرويد يحمي الخصوصية وبدون إعلانات.",
       "url": "https://github.com/libre-tube/LibreTube",
       "homepage": "https://libretube.dev",
       "icon": "https://avatars.githubusercontent.com/u/96022078?v=4",
@@ -2614,7 +3530,7 @@
       "stars": 13243,
       "forks": 757,
       "watchers": 122,
-      "open_issues": 188,
+      "open_issues": 187,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2629,7 +3545,7 @@
       "license_name": "GNU General Public License v3.0",
       "created_at": "2021-12-09T12:31:36Z",
       "updated_at": "2026-12-26T16:28:54Z",
-      "pushed_at": "2026-12-26T13:44:56Z",
+      "pushed_at": "2026-12-26T18:29:57Z",
       "archived": false,
       "latest_version": "v32.1",
       "release_name": "v32.1",
@@ -2645,7 +3561,7 @@
             "name": "app-release.apk",
             "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.1/app-release.apk",
             "size": 9253519,
-            "download_count": 156488,
+            "download_count": 156503,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-20T20:14:35Z"
           }
@@ -2659,6 +3575,7 @@
       "repo_name": "koboldcpp",
       "full_name": "LostRuins/koboldcpp",
       "description": "KoboldCpp - Run GGUF AI models locally with a KoboldAI UI. One File. Zero Install.",
+      "description_ar": "تشغيل نماذج لغوية محلياً لكتابة القصص والحكايات والمحادثة دون إنترنت.",
       "url": "https://github.com/LostRuins/koboldcpp",
       "homepage": "https://koboldcpp.net",
       "icon": "https://avatars.githubusercontent.com/u/39025047?v=4",
@@ -2702,7 +3619,7 @@
             "name": "koboldcpp-nocuda.exe",
             "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-nocuda.exe",
             "size": 91535700,
-            "download_count": 3393,
+            "download_count": 3396,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-23T15:30:11Z"
           },
@@ -2710,7 +3627,7 @@
             "name": "koboldcpp-oldpc.exe",
             "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-oldpc.exe",
             "size": 584586961,
-            "download_count": 1365,
+            "download_count": 1367,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-23T15:31:05Z"
           },
@@ -2718,7 +3635,7 @@
             "name": "koboldcpp.exe",
             "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp.exe",
             "size": 693114647,
-            "download_count": 8846,
+            "download_count": 8870,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-23T15:32:00Z"
           }
@@ -2731,6 +3648,7 @@
       "repo_name": "pocketpal-ai",
       "full_name": "a-ghorbani/pocketpal-ai",
       "description": "An app that brings language models directly to your phone.",
+      "description_ar": "تشغيل نماذج لغوية صغيرة مباشرة على هاتفك الأندرويد دون إنترنت.",
       "url": "https://github.com/a-ghorbani/pocketpal-ai",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/11278140?v=4",
@@ -2762,7 +3680,7 @@
             "name": "app-prod-release.apk",
             "url": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.25.1/app-prod-release.apk",
             "size": 304898776,
-            "download_count": 47458,
+            "download_count": 47472,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-02T09:53:20Z"
           }
@@ -2776,6 +3694,7 @@
       "repo_name": "git",
       "full_name": "git-for-windows/git",
       "description": "A fork of Git containing Windows-specific patches.",
+      "description_ar": "نظام إدارة الإصدارات Git على ويندوز، أساسي لكل مطور.",
       "url": "https://github.com/git-for-windows/git",
       "homepage": "http://gitforwindows.org/",
       "icon": "https://avatars.githubusercontent.com/u/4571183?v=4",
@@ -2810,7 +3729,7 @@
             "name": "Git-2.56.1.2-64-bit.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
             "size": 75244576,
-            "download_count": 4026501,
+            "download_count": 4027449,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:00Z"
           },
@@ -2818,7 +3737,7 @@
             "name": "Git-2.56.1.2-arm64.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-arm64.exe",
             "size": 72881112,
-            "download_count": 122300,
+            "download_count": 122320,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:21Z"
           },
@@ -2826,7 +3745,7 @@
             "name": "PortableGit-2.56.1.2-64-bit.7z.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-64-bit.7z.exe",
             "size": 69576064,
-            "download_count": 350304,
+            "download_count": 350397,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:05Z"
           },
@@ -2834,9 +3753,100 @@
             "name": "PortableGit-2.56.1.2-arm64.7z.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-arm64.7z.exe",
             "size": 66947504,
-            "download_count": 16401,
+            "download_count": 16405,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:26Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WinMerge/winmerge",
+      "name": "WinMerge",
+      "repo_name": "winmerge",
+      "full_name": "WinMerge/winmerge",
+      "description": "WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle.",
+      "description_ar": "مقارنة الملفات والمجلدات ودمج الفروقات بصرياً.",
+      "url": "https://github.com/WinMerge/winmerge",
+      "homepage": "https://winmerge.org/",
+      "icon": "https://avatars.githubusercontent.com/u/32286726?v=4",
+      "author": "WinMerge",
+      "author_url": "https://github.com/WinMerge",
+      "stars": 9555,
+      "forks": 1053,
+      "watchers": 102,
+      "open_issues": 505,
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "compare-files",
+        "csv",
+        "csv-comparison",
+        "csv-diff",
+        "csv-files",
+        "diff",
+        "editor",
+        "image",
+        "image-comparison",
+        "image-diff",
+        "merge",
+        "mfc",
+        "tsv",
+        "tsv-diff",
+        "tsv-files",
+        "webpage-diff",
+        "win32",
+        "windows",
+        "winmerge"
+      ],
+      "license": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "created_at": "2014-11-11T16:38:42Z",
+      "updated_at": "2026-12-26T13:09:36Z",
+      "pushed_at": "2026-12-26T06:42:34Z",
+      "archived": false,
+      "latest_version": "v2.16.60.2",
+      "release_name": "v2.16.60.2 (2026.11)",
+      "release_date": "2026-11-27T13:53:16Z",
+      "release_url": "https://github.com/WinMerge/winmerge/releases/tag/v2.16.60.2",
+      "release_notes": "![GitHub Releases (by Release)](https://img.shields.io/github/downloads/WinMerge/winmerge/v2.16.60.2/total)\r\n\r\n# WinMerge 2.16.60.2 Release Notes\r\n\r\n* [About This Release](#about-this-release)\r\n* [What Is New in 2.16.60.2?](#what-is-new-in-216602)\r\n* [What Is New in 2.16.60?](#what-is-new-in-21660)\r\n* [What Is New in 2.16.59 Beta?](#what-is-new-in-21659-beta)\r\n* [Known issues](#known-issues)\r\n\r\nNovember 2026\r\n\r\n## About This Release\r\n\r\nThis is a WinMerge 2.16.60.2 stable release.\r\n\r\nThis release includes bug fixes and updated translations since WinMerge 2.16.60.\r\n\r\nPlease submit bug reports to our bug-tracker.\r\n\r\n## What Is New in 2.16.60.2?\r\n\r\n### File compare\r\n\r\n* BugFix: Fix an issue where the current view was not refreshed in the Location pane when using Find Next/Previous. (#3744)\r\n\r\n* BugFix: Fix an issue where Ctrl+F7 and Ctrl+F8 stopped working after selecting \"No\" and \"Don't ask again\" in the next-file dialog. (#3745)\r\n\r\n* BugFix: Make the text box resizable. (#3747)\r\n\r\n* BugFix: Fix Go To navigation when ignored differences are present. The Go To dialog now counts only significant differences, consistent with the difference number displayed in the status bar. (#3754)\r\n\r\n* BugFix: Fix a crash caused by an invalid thread object reference in the message box dialog. (#3780, PR #3781)\r\n\r\n* BugFix: Fix an issue where differences could be incorrectly ignored when a plugin pipeline with a filter expression was applied to files whose     last line had no EOL. (PR #3794)\r\n\r\n* BugFix: Fix stale text when resizing wrapped comparison panes (PR #3798)\r\n\r\n### Select files or folders dialog\r\n\r\n* BugFix: Fix a crash in path auto-completion when the Open view's path combo box received focus again while auto-completion was being initialized. (PR #3749)\r\n\r\n### Options dialog\r\n\r\n* BugFix: Fix an issue where the \"Defaults\" button in the \"Options (Editor > Syntax)\" dialog is not displayed. (PR #3756)\r\n\r\n### Archive suppport\r\n\r\n* Update 7-Zip to 26.06.\r\n\r\n### Translations\r\n\r\n* Translation updates:\r\n  * Brazilian\r\n  * Hungarian (PR #3760)\r\n  * Polish (PR #3732)\r\n\r\n### Manual\r\n\r\n* Add untranslated manual catalogs for supported languages (PR #3740)\r\n\r\n* Move the manual to a separate submodule (PR #3746)\r\n\r\n### Internals\r\n\r\n* BugFix: [BUG] Error C2672 in MergeDocDiffSync.cpp (#3793)\r\n\r\n## What Is New in 2.16.60?\r\n\r\n### General\r\n\r\n* Keep an internal recent-comparison list when the Windows jump list has no\r\n  history. (PR #3663)\r\n\r\n* Update darkmodelib to 0.77.1 and enable ARM64 support\r\n\r\n### File compare\r\n\r\n* BugFix: Did not get line filter with Moved working (#3680, PR #3681)\r\n\r\n* BugFix: 2 fixes for 3-way-merge (PR #3671)\r\n\r\n* BugFix: Fix AutoIt syntax highlighting for identifiers and nested comments\r\n    (PR #3685)\r\n\r\n* BugFix: [BUG] Adjust the height of OutputPane will crash (#3733)\r\n\r\n* Add RTF syntax highlighting (PR #3686)\r\n\r\n* BugFix: Fix overlapping Tree-sitter highlight captures (PR #3718)\r\n\r\n* Localize merge copy messages in the Output Pane (#2927, PR #3701)\r\n\r\n### Image compare\r\n\r\n* BugFix: WinIMerge x86 crashes with FreeImage plugins (winimerge/#43)\r\n\r\n* BugFix: Fix image paste and undo handling (winimerge/#41)\r\n\r\n* Update FreeImage to 3.19.25\r\n\r\n* Extend destination canvas when copying image differences (winimerge/#42)\r\n\r\n### Status bar\r\n\r\n* BugFix: Fix difference count in the status bar (#3649, PR #3707)\r\n\r\n* Fix status bar flickering by suppressing background erasure\r\n\r\n### Select files or folders dialog\r\n\r\n* Open view: collapsible recent comparison list (PR #3673)\r\n\r\n* Add side-specific filename, folder, and extension columns to folder\r\n  comparison views. (PR #3682)\r\n\r\n### Folder compare\r\n\r\n* Add side-specific filename, folder, and extension columns to folder\r\n  comparison views. (PR #3682)\r\n\r\n### Archive support\r\n\r\n* Update 7-Zip to 26.05.\r\n\r\n### Plugins\r\n\r\n* Set MiniMax presets to M3.1 Flash by default (PR #3709)\r\n\r\n### Installer\r\n\r\n* BugFix: Align Inno Setup 5 translations and fix Indonesian installer paths\r\n    (#3737)\r\n\r\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "WinMerge-2.16.60.2-ARM64-Setup.exe",
+            "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-ARM64-Setup.exe",
+            "size": 19498720,
+            "download_count": 6663,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-27T13:50:07Z"
+          },
+          {
+            "name": "WinMerge-2.16.60.2-Setup.exe",
+            "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-Setup.exe",
+            "size": 17653536,
+            "download_count": 48387,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-27T13:50:58Z"
+          },
+          {
+            "name": "WinMerge-2.16.60.2-x64-PerUser-Setup.exe",
+            "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-PerUser-Setup.exe",
+            "size": 18728640,
+            "download_count": 41435,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-27T13:50:24Z"
+          },
+          {
+            "name": "WinMerge-2.16.60.2-x64-Setup.exe",
+            "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
+            "size": 18728120,
+            "download_count": 186623,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-27T13:50:42Z"
           }
         ]
       }
@@ -2847,12 +3857,13 @@
       "repo_name": "pinokio",
       "full_name": "pinokiocomputer/pinokio",
       "description": "AI Browser",
+      "description_ar": "يثبّت ويشغّل تطبيقات الذكاء الاصطناعي المحلية، مثل توليد الفيديو والصور، بنقرة واحدة.",
       "url": "https://github.com/pinokiocomputer/pinokio",
       "homepage": "https://pinokio.co",
       "icon": "https://avatars.githubusercontent.com/u/139045726?v=4",
       "author": "pinokiocomputer",
       "author_url": "https://github.com/pinokiocomputer",
-      "stars": 8514,
+      "stars": 8515,
       "forks": 864,
       "watchers": 113,
       "open_issues": 481,
@@ -2861,7 +3872,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2023-07-09T10:02:41Z",
-      "updated_at": "2026-12-25T22:24:28Z",
+      "updated_at": "2026-12-26T18:36:48Z",
       "pushed_at": "2026-11-25T20:43:46Z",
       "archived": false,
       "latest_version": "v8.4.1",
@@ -2879,7 +3890,7 @@
             "name": "Pinokio.exe",
             "url": "https://github.com/pinokiocomputer/pinokio/releases/download/v8.4.1/Pinokio.exe",
             "size": 156466920,
-            "download_count": 138667,
+            "download_count": 138696,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-24T00:00:23Z"
           }
@@ -2892,6 +3903,7 @@
       "repo_name": "PeaZip",
       "full_name": "peazip/PeaZip",
       "description": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.",
+      "description_ar": "أداة ضغط وفك ضغط الملفات تدعم صيغاً كثيرة مع التشفير.",
       "url": "https://github.com/peazip/PeaZip",
       "homepage": "https://peazip.github.io",
       "icon": "https://avatars.githubusercontent.com/u/479850?v=4",
@@ -2935,7 +3947,7 @@
             "name": "peazip-11.5.0.WIN64.exe",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe",
             "size": 11612343,
-            "download_count": 124507,
+            "download_count": 124526,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T08:08:32Z"
           },
@@ -2943,7 +3955,7 @@
             "name": "peazip-11.5.0.WINDOWS.exe",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe",
             "size": 8717317,
-            "download_count": 13417,
+            "download_count": 13422,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T08:04:51Z"
           },
@@ -2959,11 +3971,157 @@
       }
     },
     {
+      "id": "podman-desktop/podman-desktop",
+      "name": "Podman Desktop",
+      "repo_name": "podman-desktop",
+      "full_name": "podman-desktop/podman-desktop",
+      "description": "Podman Desktop is the best free and open source tool to work with Containers and Kubernetes for developers. Get an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from your desktop.",
+      "description_ar": null,
+      "url": "https://github.com/podman-desktop/podman-desktop",
+      "homepage": "https://podman-desktop.io",
+      "icon": "https://avatars.githubusercontent.com/u/129859460?v=4",
+      "author": "podman-desktop",
+      "author_url": "https://github.com/podman-desktop",
+      "stars": 8299,
+      "forks": 610,
+      "watchers": 54,
+      "open_issues": 877,
+      "language": "TypeScript",
+      "topics": [
+        "container",
+        "containers",
+        "desktop",
+        "docker",
+        "hacktoberfest",
+        "kubernetes",
+        "podman",
+        "podman-desktop",
+        "tray-application",
+        "ui"
+      ],
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "created_at": "2022-03-03T18:45:51Z",
+      "updated_at": "2026-12-26T12:56:54Z",
+      "pushed_at": "2026-12-25T04:55:48Z",
+      "archived": false,
+      "latest_version": "v1.31.0",
+      "release_name": "v1.31.0",
+      "release_date": "2026-11-18T23:51:18Z",
+      "release_url": "https://github.com/podman-desktop/podman-desktop/releases/tag/v1.31.0",
+      "release_notes": "## What's Changed\r\n* refactor(renderer): store VolumeInfoUI instead of VolumeListInfo by @vzhukovs in https://github.com/podman-desktop/podman-desktop/pull/19317\r\n* chore(ui): fix capitalization of bundled extensions by @cdrage in https://github.com/podman-desktop/podman-desktop/pull/19347\r\n* chore: 📢 Bump version to 1.31.0 by @podman-desktop-bot in https://github.com/podman-desktop/podman-desktop/pull/19348\r\n* chore(test): ssh connection broken after svelte 5 migration by @cbr7 in https://github.com/podman-desktop/podman-desktop/pull/19350\r\n* chore(test): increase some timeouts to help with system lag by @cbr7 in https://github.com/podman-desktop/podman-desktop/pull/19343\r\n* chore: use ButtonRow in containers components, dashboard, dialog, feedback, kube, and network by @SoniaSandler in https://github.com/podman-desktop/podman-desktop/pull/19272\r\n* chore: use ButtonRow in image components by @SoniaSandler in https://github.com/podman-desktop/podman-desktop/pull/19274\r\n* chore(deps-dev): bump typedoc-plugin-markdown from 4.13.0 to 4.13.1 in the typedoc group by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19354\r\n* chore(deps-dev): bump svelte from 5.57.0 to 5.57.1 by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19357\r\n* chore(deps): bump electron from 44.4.2 to 44.4.3  by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19355\r\n* chore(deps): bump eslint from 10.10.0 to 10.11.0 in the eslint group across 1 directory  by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19353\r\n* chore(deps-dev): bump @types/node from 24.13.5 to 24.13.6 by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19356\r\n* chore(test): fix broken component migration to svelte 5 by @cbr7 in https://github.com/podman-desktop/podman-desktop/pull/19358\r\n* fix(release): include pnpm 12 registry metadata cache in Flatpak store tarball by @simonrey1 in https://github.com/podman-desktop/podman-desktop/pull/19360\r\n* chore(test): skip some tests when running with CDP by @cbr7 in https://github.com/podman-desktop/podman-desktop/pull/19361\r\n* fix(release): add pnpm 12 metadata move to publish-flathub workflow by @simonrey1 in https://github.com/podman-desktop/podman-desktop/pull/19363\r\n* chore(website): update website downloads page by @SoniaSandler in https://github.com/podman-desktop/podman-desktop/pull/19005\r\n* refactor(ProviderInstalled): added user toggle variable by @gastoner in https://github.com/podman-desktop/podman-desktop/pull/19209\r\n* refactor(renderer): update container actions to modify store directly by @gastoner in https://github.com/podman-desktop/podman-desktop/pull/19188\r\n* feat(Preferences): added option to register additional button action to provider by @gastoner in https://github.com/podman-desktop/podman-desktop/pull/19232\r\n* chore: use ButtonRow in the rest of the renderer components by @SoniaSandler in https://github.com/podman-desktop/podman-desktop/pull/19275\r\n* chore(deps-dev): bump the commitlint group with 2 updates by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19369\r\n* fix(storybook): hot-reload ui package changes in storybook:dev by @vancura in https://github.com/podman-desktop/podman-desktop/pull/19352\r\n* chore(deps): bump stream-json from 3.6.0 to 3.7.0 by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19370\r\n* feat(ci): publish @podman-desktop/api-mocks-vitest to npmjs by @sAchin-680 in https://github.com/podman-desktop/podman-desktop/pull/19365\r\n* feat(RunImage): added option to select and bind pre-created volume to container by @gastoner in https://github.com/podman-desktop/podman-desktop/pull/19373\r\n* chore(deps-dev): bump eslint-plugin-unicorn from 75.0.0 to 76.0.0 by @dependabot[bot] in https://github.com/podman-desktop/podman-desktop/pull/19371\r\n* chore(flatpak): upgrade runtime and SDK to 26.08 by @benoitf in https://github.com/podman-desk",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "podman-desktop-1.31.0-arm64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.exe",
+            "size": 158903200,
+            "download_count": 393,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:55:29Z"
+          },
+          {
+            "name": "podman-desktop-1.31.0-setup-arm64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-arm64.exe",
+            "size": 159180496,
+            "download_count": 1413,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:56:23Z"
+          },
+          {
+            "name": "podman-desktop-1.31.0-setup-x64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-x64.exe",
+            "size": 166615536,
+            "download_count": 76763,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:56:24Z"
+          },
+          {
+            "name": "podman-desktop-1.31.0-setup.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup.exe",
+            "size": 325097760,
+            "download_count": 13740,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:56:30Z"
+          },
+          {
+            "name": "podman-desktop-1.31.0-x64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.exe",
+            "size": 166337816,
+            "download_count": 919,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:55:31Z"
+          },
+          {
+            "name": "podman-desktop-1.31.0.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0.exe",
+            "size": 324820272,
+            "download_count": 1583,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:55:40Z"
+          },
+          {
+            "name": "podman-desktop-airgap-1.31.0-arm64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-arm64.exe",
+            "size": 399376648,
+            "download_count": 134,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:57:22Z"
+          },
+          {
+            "name": "podman-desktop-airgap-1.31.0-setup-arm64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-arm64.exe",
+            "size": 399653952,
+            "download_count": 153,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:59:20Z"
+          },
+          {
+            "name": "podman-desktop-airgap-1.31.0-setup-x64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-x64.exe",
+            "size": 421906104,
+            "download_count": 680,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:59:17Z"
+          },
+          {
+            "name": "podman-desktop-airgap-1.31.0-setup.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup.exe",
+            "size": 820861736,
+            "download_count": 198,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:59:33Z"
+          },
+          {
+            "name": "podman-desktop-airgap-1.31.0-x64.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-x64.exe",
+            "size": 421628384,
+            "download_count": 159,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:57:20Z"
+          },
+          {
+            "name": "podman-desktop-airgap-1.31.0.exe",
+            "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0.exe",
+            "size": 820584304,
+            "download_count": 131,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-11-18T20:57:41Z"
+          }
+        ]
+      }
+    },
+    {
       "id": "Kunzisoft/KeePassDX",
       "name": "KeePassDX",
       "repo_name": "KeePassDX",
       "full_name": "Kunzisoft/KeePassDX",
       "description": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
+      "description_ar": "مدير كلمات مرور على أندرويد متوافق مع قواعد KeePass المشفرة.",
       "url": "https://github.com/Kunzisoft/KeePassDX",
       "homepage": "https://www.keepassdx.com/",
       "icon": "https://avatars.githubusercontent.com/u/22522604?v=4",
@@ -3011,7 +4169,7 @@
             "name": "KeePassDX-4.6.3-free.apk",
             "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-free.apk",
             "size": 16381366,
-            "download_count": 2809,
+            "download_count": 2825,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:42:55Z"
           },
@@ -3019,7 +4177,7 @@
             "name": "KeePassDX-4.6.3-libre.apk",
             "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-libre.apk",
             "size": 16374273,
-            "download_count": 8022,
+            "download_count": 8042,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:43:11Z"
           }
@@ -3033,6 +4191,7 @@
       "repo_name": "espeak-ng",
       "full_name": "espeak-ng/espeak-ng",
       "description": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.",
+      "description_ar": "محرك تحويل النص إلى كلام يدعم لغات كثيرة منها العربية.",
       "url": "https://github.com/espeak-ng/espeak-ng",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/16214005?v=4",
@@ -3071,7 +4230,7 @@
             "name": "espeak-1.52.0-signed.apk",
             "url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk",
             "size": 10446659,
-            "download_count": 37679,
+            "download_count": 37681,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2024-12-12T13:46:54Z"
           }
@@ -3081,7 +4240,7 @@
             "name": "espeak-ng.msi",
             "url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-ng.msi",
             "size": 12765862,
-            "download_count": 375649,
+            "download_count": 375669,
             "content_type": "application/octet-stream",
             "updated_at": "2025-01-04T14:33:04Z"
           }
@@ -3094,6 +4253,7 @@
       "repo_name": "Sigil",
       "full_name": "Sigil-Ebook/Sigil",
       "description": "Sigil is a multi-platform EPUB ebook editor",
+      "description_ar": "محرر كتب إلكترونية بصيغة EPUB لصناعة الكتب وتعديلها.",
       "url": "https://github.com/Sigil-Ebook/Sigil",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/12887734?v=4",
@@ -3126,9 +4286,73 @@
             "name": "Sigil-2.8.7-Windows-x64-Setup.exe",
             "url": "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.7/Sigil-2.8.7-Windows-x64-Setup.exe",
             "size": 150256944,
-            "download_count": 9914,
+            "download_count": 9921,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-18T15:10:06Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "OpenShot/openshot-qt",
+      "name": "OpenShot",
+      "repo_name": "openshot-qt",
+      "full_name": "OpenShot/openshot-qt",
+      "description": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
+      "description_ar": "محرر فيديو سهل للمبتدئين مع انتقالات وتأثيرات جاهزة.",
+      "url": "https://github.com/OpenShot/openshot-qt",
+      "homepage": "http://www.openshot.org",
+      "icon": "https://avatars.githubusercontent.com/u/5551888?v=4",
+      "author": "OpenShot",
+      "author_url": "https://github.com/OpenShot",
+      "stars": 6984,
+      "forks": 890,
+      "watchers": 107,
+      "open_issues": 337,
+      "language": "Python",
+      "topics": [
+        "c-plus-plus",
+        "ffmpeg",
+        "gplv3",
+        "openshot",
+        "python",
+        "qt5",
+        "video",
+        "video-editing",
+        "video-production"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2015-06-01T08:39:27Z",
+      "updated_at": "2026-12-26T10:15:51Z",
+      "pushed_at": "2026-12-25T21:04:45Z",
+      "archived": false,
+      "latest_version": "v4.3.0",
+      "release_name": "",
+      "release_date": "2026-12-07T23:07:56Z",
+      "release_url": "https://github.com/OpenShot/openshot-qt/releases/tag/v4.3.0",
+      "release_notes": "## Highlights & Features\r\n\r\n- **Vulkan GPU acceleration** powers preview, compositing, and many effects. Supported hardware can also accelerate decoding and encoding. The GPU Inspector and export summary show where the GPU is used, and OpenShot can fall back to CPU processing when needed.\r\n- **New Distort and Pitch Shift effects** give you an editable mesh with keyframes and motion presets for video, and pitch controls that keep audio at its original speed.\r\n- **Sharper, smoother editing** keeps transforms responsive while dragging and refines image and text detail when you release. The timeline scrolls when you drag clips near its edges, and pasted text clips can be edited independently.\r\n- **Faster previews and recording** use hardware encoding where available, with CPU fallback for preview optimization. Live webcam previews and audio waveform generation also get improvements.\r\n- **Safer project saves and recovery** add tools to repair damaged projects and improve the handling of missing media and legacy OpenShot projects.\r\n- **Windows portable mode and updated translations** keep portable settings and data beside the app and refresh the interface and user guide in 25 languages.\r\n\r\nopenshot-qt Changelog (Version: 4.3.0)\r\n---\r\n- 12c34afa0  2026-12-06 Jonathan Thomas          Keep optimization intro within CLI help line limits HEAD, origin/release-20261126\r\n- 243fbf41f  2026-12-06 Jonathan Thomas          Optimize previews with hardware encoding and CPU fallback\r\n- 7af8479d0  2026-12-06 Jonathan Thomas          Default export quality to High when no quality is selected\r\n- 83dd639ed  2026-12-05 Jonathan Thomas          Merge develop into release-20261126\r\n- d24e6ec9b  2026-12-05 Jonathan Thomas          Merge pull request #6266: Read UTF-8 EDL files without breaking legacy encodings origin/develop\r\n- 60fdd5838  2026-12-05 Jonathan Thomas          Merge pull request #6277: Preserve literal help values in CLI arguments\r\n- 36196756d  2026-12-05 Jonathan Thomas          Preserve legacy EDL encodings and test import safety\r\n- ea16c8565  2026-12-05 Jonathan Thomas          Merge pull request #6219: Restore Qt6 enum compatibility\r\n- 860221e20  2026-12-05 Jonathan Thomas          Merge pull request #6276: Copy origin and media keyframes with Copy All\r\n- 447c55539  2026-12-05 Jonathan Thomas          Merge pull request #6279: Resolve CLI project destinations from the caller directory\r\n- 400fb0433  2026-12-05 Jonathan Thomas          Merge pull request #6280: Load Windows fonts in the CLI export worker\r\n- 9f9ce5d4d  2026-12-05 Jonathan Thomas          Merge pull request #6275: Read CLI JSON files as UTF-8\r\n- a01bafe54  2026-12-05 Jonathan Thomas          Merge pull request #6220: Fix PyQt6 Preview and Split File dialog\r\n- afff8ee63  2026-12-05 Jonathan Thomas          Merge pull request #6224: Copy mouse event values to prevent timeline crashes\r\n- d2289fe9a  2026-12-05 Terru03                  fix(export): load Windows fonts in the CLI export worker\r\n- 827a26f55  2026-12-04 Jonathan Thomas          Complete UI and user guide translations for 25 languages\r\n- 5e0e5b957  2026-12-04 Jonathan Thomas          Explain automatic GPU selection and Intel compatibility in user guide\r\n- ade62078f  2026-12-05 gibkim                   fix: resolve CLI project destinations before dispatch\r\n- 98d3084c0  2026-12-04 Jonathan Thomas          Show the selected GPU in the indicator and inspector\r\n- ecaeb21f2  2026-12-05 gibkim                   fix: preserve literal help values in CLI arguments\r\n- df4904bf6  2026-12-03 Terru03                  Preserve origin and media keyframes when copying all\r\n- 46e321954  2026-12-02 Jonathan Thomas          Destroy the main window before PyQt5 cleans up at exit\r\n- 1b67284be  2026-12-02 Jonathan Thomas          Preserve multi-clip box selection around keyframe icons\r\n- a2a7420d4  2026-12-01 Jonathan Thomas          Refine notification banners across themes\r\n- 52cf4c3e2  2026-12-01 Jonathan Thomas          Restore the play",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "OpenShot-v4.3.0-x86.exe",
+            "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86.exe",
+            "size": 245048400,
+            "download_count": 4353,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-12T18:24:11Z"
+          },
+          {
+            "name": "OpenShot-v4.3.0-x86_64.exe",
+            "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
+            "size": 249810272,
+            "download_count": 87656,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-12-12T18:37:52Z"
           }
         ]
       }
@@ -3139,6 +4363,7 @@
       "repo_name": "chaiNNer",
       "full_name": "chaiNNer-org/chaiNNer",
       "description": "A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application.",
+      "description_ar": "معالجة صور متقدمة بالعقد والذكاء الاصطناعي، للتكبير والتحسين والتحويل.",
       "url": "https://github.com/chaiNNer-org/chaiNNer",
       "homepage": "https://chaiNNer.app",
       "icon": "https://avatars.githubusercontent.com/u/111189700?v=4",
@@ -3184,12 +4409,13 @@
       "repo_name": "jellyfin-desktop",
       "full_name": "jellyfin/jellyfin-desktop",
       "description": "Jellyfin Desktop Client",
+      "description_ar": null,
       "url": "https://github.com/jellyfin/jellyfin-desktop",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/45698031?v=4",
       "author": "jellyfin",
       "author_url": "https://github.com/jellyfin",
-      "stars": 6224,
+      "stars": 6225,
       "forks": 619,
       "watchers": 40,
       "open_issues": 387,
@@ -3201,7 +4427,7 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2021-04-04T06:49:48Z",
-      "updated_at": "2026-12-26T14:53:44Z",
+      "updated_at": "2026-12-26T18:35:23Z",
       "pushed_at": "2026-12-20T15:47:45Z",
       "archived": false,
       "latest_version": "v1.12.0",
@@ -3219,7 +4445,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x64-legacy.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64-legacy.exe",
             "size": 156340696,
-            "download_count": 70525,
+            "download_count": 70527,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-20T15:20:55Z"
           },
@@ -3227,7 +4453,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x64.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64.exe",
             "size": 156347542,
-            "download_count": 687749,
+            "download_count": 687754,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-19T21:37:10Z"
           },
@@ -3235,7 +4461,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x86.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x86.exe",
             "size": 119882064,
-            "download_count": 51738,
+            "download_count": 51739,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-19T21:37:40Z"
           }
@@ -3248,6 +4474,7 @@
       "repo_name": "android",
       "full_name": "nextcloud/android",
       "description": "📱 Nextcloud Android app",
+      "description_ar": "الوصول إلى ملفاتك وصورك على خادم نكست كلاود الخاص بك من أندرويد.",
       "url": "https://github.com/nextcloud/android",
       "homepage": "https://github.com/nextcloud/android?tab=readme-ov-file#nextcloud-android-app-iphone",
       "icon": "https://avatars.githubusercontent.com/u/19211038?v=4",
@@ -3289,7 +4516,7 @@
             "name": "nextcloud-files-generic-350010190.apk",
             "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-generic-350010190.apk",
             "size": 108763479,
-            "download_count": 6955,
+            "download_count": 6959,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-16T13:51:56Z"
           },
@@ -3297,7 +4524,7 @@
             "name": "nextcloud-files-gplay-350010190.apk",
             "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-gplay-350010190.apk",
             "size": 154627812,
-            "download_count": 2215,
+            "download_count": 2216,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-16T13:52:30Z"
           },
@@ -3319,6 +4546,7 @@
       "repo_name": "7zip",
       "full_name": "ip7z/7zip",
       "description": "7-Zip",
+      "description_ar": "أداة ضغط الملفات الشهيرة بنسبة ضغط عالية ودعم صيغ كثيرة.",
       "url": "https://github.com/ip7z/7zip",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/87184205?v=4",
@@ -3351,7 +4579,7 @@
             "name": "7z2606-arm.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe",
             "size": 1662427,
-            "download_count": 6334,
+            "download_count": 6335,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:33Z"
           },
@@ -3359,7 +4587,7 @@
             "name": "7z2606-arm64.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
             "size": 1589681,
-            "download_count": 304611,
+            "download_count": 304649,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:37Z"
           },
@@ -3367,7 +4595,7 @@
             "name": "7z2606-x64.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
             "size": 1659704,
-            "download_count": 8826874,
+            "download_count": 8827799,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:02Z"
           },
@@ -3375,7 +4603,7 @@
             "name": "7z2606-x64.msi",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
             "size": 2003456,
-            "download_count": 3419883,
+            "download_count": 3420138,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-07T11:45:05Z"
           },
@@ -3383,7 +4611,7 @@
             "name": "7z2606.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe",
             "size": 1359350,
-            "download_count": 660511,
+            "download_count": 660568,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:24Z"
           },
@@ -3391,7 +4619,7 @@
             "name": "7z2606.msi",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi",
             "size": 1569792,
-            "download_count": 206409,
+            "download_count": 206423,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-07T11:44:28Z"
           },
@@ -3399,9 +4627,66 @@
             "name": "7zr.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe",
             "size": 600064,
-            "download_count": 416198,
+            "download_count": 416287,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:06Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arduino/arduino-ide",
+      "name": "Arduino IDE",
+      "repo_name": "arduino-ide",
+      "full_name": "arduino/arduino-ide",
+      "description": "Arduino IDE 2.x",
+      "description_ar": "بيئة تطوير أردوينو الرسمية لبرمجة اللوحات الإلكترونية.",
+      "url": "https://github.com/arduino/arduino-ide",
+      "homepage": "https://www.arduino.cc/en/software",
+      "icon": "https://avatars.githubusercontent.com/u/379109?v=4",
+      "author": "arduino",
+      "author_url": "https://github.com/arduino",
+      "stars": 3538,
+      "forks": 684,
+      "watchers": 87,
+      "open_issues": 658,
+      "language": "TypeScript",
+      "topics": [
+        "arduino",
+        "arduino-ide"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2021-02-08T10:43:01Z",
+      "updated_at": "2026-12-26T10:57:13Z",
+      "pushed_at": "2026-12-24T10:16:06Z",
+      "archived": false,
+      "latest_version": "2.3.11",
+      "release_name": "2.3.11",
+      "release_date": "2026-11-12T15:27:47Z",
+      "release_url": "https://github.com/arduino/arduino-ide/releases/tag/2.3.11",
+      "release_notes": "### Changed\r\n- Updated Arduino CLI to 1.6.0 (#2977)\r\n\r\n### Fixed\r\n- macOS menu items no longer fail after their window is closed (#2966)\r\n- Upload no longer uses the previous build after a compile retry (#2962)\r\n- Serial Monitor select-all and copy now copy the full output as plain text (#2936)\r\n- Security fixes (#2969, #2976)\r\n\r\n#### Thanks to everyone who's helping us improve the quality of Arduino IDE\r\n- [dbsgh3344](https://github.com/dbsgh3344)\r\n- [iblackscreen](https://github.com/iblackscreen)",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "arduino-ide_2.3.11_Windows_64bit.exe",
+            "url": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.exe",
+            "size": 160327776,
+            "download_count": 112724,
+            "content_type": "binary/octet-stream",
+            "updated_at": "2026-11-12T15:28:41Z"
+          },
+          {
+            "name": "arduino-ide_2.3.11_Windows_64bit.msi",
+            "url": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.msi",
+            "size": 169410560,
+            "download_count": 51618,
+            "content_type": "binary/octet-stream",
+            "updated_at": "2026-11-12T15:28:35Z"
           }
         ]
       }
@@ -3412,6 +4697,7 @@
       "repo_name": "novelWriter",
       "full_name": "saga-soft/novelWriter",
       "description": "novelWriter is an open source plain text editor designed for writing novels",
+      "description_ar": null,
       "url": "https://github.com/saga-soft/novelWriter",
       "homepage": "https://novelwriter.io",
       "icon": "https://avatars.githubusercontent.com/u/216394744?v=4",
@@ -3454,7 +4740,7 @@
             "name": "novelwriter-26.3-amd64-setup.exe",
             "url": "https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-amd64-setup.exe",
             "size": 101862880,
-            "download_count": 4138,
+            "download_count": 4140,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-30T17:14:45Z"
           }
@@ -3467,6 +4753,7 @@
       "repo_name": "element-x-android",
       "full_name": "element-hq/element-x-android",
       "description": "Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose",
+      "description_ar": "تطبيق مراسلة مشفرة عبر شبكة ماتريكس على أندرويد.",
       "url": "https://github.com/element-hq/element-x-android",
       "homepage": null,
       "icon": "https://avatars.githubusercontent.com/u/13446337?v=4",
@@ -3501,7 +4788,7 @@
             "name": "202612030.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/202612030.apk",
             "size": 352720053,
-            "download_count": 980,
+            "download_count": 981,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:15:39Z"
           },
@@ -3509,7 +4796,7 @@
             "name": "app-fdroid-arm64-v8a-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-arm64-v8a-release-signed.apk",
             "size": 122889689,
-            "download_count": 10102,
+            "download_count": 10105,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:10:14Z"
           },
@@ -3517,7 +4804,7 @@
             "name": "app-fdroid-armeabi-v7a-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-armeabi-v7a-release-signed.apk",
             "size": 93824505,
-            "download_count": 119,
+            "download_count": 120,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:08:49Z"
           },
@@ -3525,7 +4812,7 @@
             "name": "app-fdroid-x86-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86-release-signed.apk",
             "size": 87880686,
-            "download_count": 100,
+            "download_count": 101,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:03:59Z"
           },
@@ -3533,9 +4820,120 @@
             "name": "app-fdroid-x86_64-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86_64-release-signed.apk",
             "size": 134165929,
-            "download_count": 170,
+            "download_count": 171,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:08:44Z"
+          }
+        ],
+        "windows": []
+      }
+    },
+    {
+      "id": "ozmartian/vidcutter",
+      "name": "VidCutter",
+      "repo_name": "vidcutter",
+      "full_name": "ozmartian/vidcutter",
+      "description": "A modern yet simple multi-platform video cutter and joiner.",
+      "description_ar": "قص مقاطع الفيديو ودمجها بسرعة دون إعادة ترميز.",
+      "url": "https://github.com/ozmartian/vidcutter",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/4241227?v=4",
+      "author": "ozmartian",
+      "author_url": "https://github.com/ozmartian",
+      "stars": 2008,
+      "forks": 154,
+      "watchers": 43,
+      "open_issues": 299,
+      "language": "Python",
+      "topics": [
+        "appimage",
+        "arch-linux",
+        "cross-platform",
+        "cython",
+        "ffmpeg",
+        "linux",
+        "macos",
+        "mpv",
+        "opengl",
+        "pyqt5",
+        "python3",
+        "qt5-gui",
+        "ubuntu",
+        "video-editor",
+        "windows"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2016-08-31T19:04:10Z",
+      "updated_at": "2026-12-26T06:06:38Z",
+      "pushed_at": "2026-10-23T05:11:17Z",
+      "archived": false,
+      "latest_version": "6.0.5.1",
+      "release_name": "v6.0.5.1",
+      "release_date": "2021-06-16T07:40:06Z",
+      "release_url": "https://github.com/ozmartian/vidcutter/releases/tag/6.0.5.1",
+      "release_notes": "* Flatpak for Linux @ https://flathub.org/apps/details/com.ozmartians.VidCutter\r\n\r\n* Snap for Linux @ https://snapcraft.io/vidcutter\r\n\r\n* AppImage for Linux @ https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-x86_64.AppImage\r\n\r\n* Windows installer @ https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe\r\n\r\n* macOS installer *(for Catalina and below; Big Sur is unstable until further notice)* @ https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-macOS.dmg\r\n\r\n* Ubuntu PPA @ ppa:ozmartian/apps\r\n\r\n**NOTES:**\r\n* Switch to new libmpv Render API.\r\n* Windows and macOS installers updated with latest libraries and OS versions. No longer supporting 32-bit (x86) Windows.",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "VidCutter-6.0.5.1-setup-win64.exe",
+            "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
+            "size": 183704872,
+            "download_count": 222198,
+            "content_type": "application/x-ms-dos-executable",
+            "updated_at": "2021-06-16T07:43:30Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "devhyper/open-video-editor",
+      "name": "Open Video Editor",
+      "repo_name": "open-video-editor",
+      "full_name": "devhyper/open-video-editor",
+      "description": "Open source Android video editor, built with Media3 and Jetpack Compose.",
+      "description_ar": "محرر فيديو بسيط ومفتوح المصدر على أندرويد لقص ودمج المقاطع.",
+      "url": "https://github.com/devhyper/open-video-editor",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/57877914?v=4",
+      "author": "devhyper",
+      "author_url": "https://github.com/devhyper",
+      "stars": 753,
+      "forks": 49,
+      "watchers": 9,
+      "open_issues": 75,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "video-editing"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2023-10-21T22:40:41Z",
+      "updated_at": "2026-12-26T14:23:32Z",
+      "pushed_at": "2026-12-25T09:54:19Z",
+      "archived": false,
+      "latest_version": "v1.1.3",
+      "release_name": "v1.1.3",
+      "release_date": "2024-09-02T21:50:18Z",
+      "release_url": "https://github.com/devhyper/open-video-editor/releases/tag/v1.1.3",
+      "release_notes": "## Pull requests:\r\n* Scan video file after exporting it by @4831c0 in https://github.com/devhyper/open-video-editor/pull/85\r\n\r\n## New features:\r\n* Allow precise frame seeking for filters #77\r\n* Specify keyboard type for certain fields\r\n## Bug fixes:\r\n* Fix rotation canceling export #80\r\n## Misc:\r\n* Sync translations\r\n* Update dependencies\r\n\r\n\r\n**Full Changelog**: https://github.com/devhyper/open-video-editor/compare/v1.1.2...v1.1.3",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "app-release.apk",
+            "url": "https://github.com/devhyper/open-video-editor/releases/download/v1.1.3/app-release.apk",
+            "size": 61564699,
+            "download_count": 12867,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2024-09-02T21:48:01Z"
           }
         ],
         "windows": []
