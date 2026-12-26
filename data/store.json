@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T18:16:07.434725Z",
-  "count": 23,
+  "generated_at": "2026-12-26T18:21:42.103061Z",
+  "count": 34,
   "apps": [
     {
       "id": "microsoft/PowerToys",
@@ -61,7 +61,7 @@
             "name": "PowerToysSetup-0.103.3551.0-x64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe",
             "size": 315738496,
-            "download_count": 412303,
+            "download_count": 412714,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:31Z"
           },
@@ -69,7 +69,7 @@
             "name": "PowerToysUserSetup-0.103.3551.0-arm64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe",
             "size": 309280656,
-            "download_count": 39208,
+            "download_count": 39242,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:30Z"
           },
@@ -77,9 +77,140 @@
             "name": "PowerToysUserSetup-0.103.3551.0-x64.exe",
             "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
             "size": 315693640,
-            "download_count": 646510,
+            "download_count": 647342,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T13:06:31Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rustdesk/rustdesk",
+      "name": "RustDesk",
+      "repo_name": "rustdesk",
+      "full_name": "rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "homepage": "https://rustdesk.com",
+      "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
+      "author": "rustdesk",
+      "author_url": "https://github.com/rustdesk",
+      "stars": 137725,
+      "forks": 22785,
+      "watchers": 712,
+      "open_issues": 287,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "anydesk",
+        "dart",
+        "flatpak",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "linux",
+        "macos",
+        "p2p",
+        "rdp",
+        "remote-control",
+        "remote-desktop",
+        "rust",
+        "rust-lang",
+        "teamviewer",
+        "vnc",
+        "wayland",
+        "windows"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2020-09-28T15:36:08Z",
+      "updated_at": "2026-12-26T18:14:24Z",
+      "pushed_at": "2026-12-26T17:56:34Z",
+      "archived": false,
+      "latest_version": "1.5.5",
+      "release_name": "1.5.5",
+      "release_date": "2026-12-08T11:40:02Z",
+      "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+      "release_notes": "![image](https://github.com/rustdesk/rustdesk/assets/71636191/83754a64-31b8-47f0-8570-da22207759a9)\r\n\r\n| Architecture | Windows | Ubuntu | Mac | Android | Flatpak | iOS | Web |\r\n|--------------|---------|--------|-----|----------|---------|---------|---------|\r\n| x86-64 (64-bit) | [EXE](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe) &nbsp; [MSI](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.deb) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.dmg) | [Universal](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-universal-signed.apk) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.flatpak) |  | [Go](https://rustdesk.com/web) |\r\n| AArch64 (ARM64) | [EXE](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe) &nbsp; [MSI](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.deb) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64-signed.apk) | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.flatpak) |  [App Store](https://apps.apple.com/us/app/rustdesk-remote-desktop/id1581225015) | |\r\n| ARMv7 (32-bit) |  | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-sciter.deb) |  |  [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-signed.apk) |  |  |\r\n| RISC-V (64-bit) |  | [Download](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-riscv64.deb) |  |  |  |  |\r\n| x86-32 (32-bit) | [EXE](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe) (Legacy)|  |  |  |  |  |\r\n\r\n[![RustDesk Server Pro](https://img.shields.io/badge/RustDesk%20Server%20Pro-Advanced%20Features-blue)](https://rustdesk.com/pricing.html)\r\n\r\n## For more downloads ([Fedora](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.x86_64.rpm) / [Arch Linux](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0-x86_64.pkg.tar.zst) / [Suse](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.x86_64-suse.rpm) / [AppImage](https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.AppImage)): [check below please](#)\r\n\r\n## For the latest features: [check out the nightly build](https://github.com/rustdesk/rustdesk/releases/tag/nightly)\r\n\r\n# Changelog\r\n <details>\r\n <summary>Changelog</summary>\r\n\r\n# Added\r\n\r\n- [feat: optionally close other connections with the remote desktop window #17447](https://github.com/rustdesk/rustdesk/pull/17447)\r\n- [feat(client): add options to hide camera, terminal, and TCP tunneling menu entries on the controller #17442](https://github.com/rustdesk/rustdesk/pull/17442)\r\n\r\n# Changes\r\n\r\n- [revert(clipboard): drop the macOS file-url ownership check (#17328, #17435) #17476](https://github.com/rustdesk/rustdesk/pull/17476)\r\n\r\n# Fixes\r\n\r\n- [fix(flutter): let Tab leave the shortcut recorder #17421](https://github.com/rustdesk/rustdesk/pull/17421)\r\n- [fix: wait briefly for the peer after rejecting a pending connection #17445](https://github.com/rustdesk/rustdesk/pull/17445)\r\n- [fix(flutter): show session names in the CM tab dropdown #17444](https://github.com/rustdesk/rustdesk/pull/17444)\r\n- [fix(clipboard): honor file-only mode on Windows #17463](https://github.com/rustdesk/rustdesk/pull/17463)\r\n- [fix(windows): authenticate the portable service IPC server before sending it",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "rustdesk-1.5.5-aarch64-signed.apk",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64-signed.apk",
+            "size": 29335738,
+            "download_count": 165690,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-08T12:20:31Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-armv7-signed.apk",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-signed.apk",
+            "size": 27734210,
+            "download_count": 26235,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-08T12:20:00Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-universal-signed.apk",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-universal-signed.apk",
+            "size": 79135486,
+            "download_count": 173765,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-08T12:32:27Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-x86_64-signed.apk",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-signed.apk",
+            "size": 28860590,
+            "download_count": 3801,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-08T12:18:29Z"
+          }
+        ],
+        "windows": [
+          {
+            "name": "rustdesk-1.5.5-aarch64.exe",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe",
+            "size": 24368152,
+            "download_count": 29094,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-08T13:12:44Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-aarch64.msi",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi",
+            "size": 24977408,
+            "download_count": 12998,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-08T13:12:45Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-x86-sciter.exe",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe",
+            "size": 13773848,
+            "download_count": 78983,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-08T13:12:44Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-x86_64.exe",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
+            "size": 26389016,
+            "download_count": 1648909,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-08T13:12:45Z"
+          },
+          {
+            "name": "rustdesk-1.5.5-x86_64.msi",
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi",
+            "size": 26865664,
+            "download_count": 676622,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-08T13:12:45Z"
           }
         ]
       }
@@ -96,7 +227,7 @@
       "author": "localsend",
       "author_url": "https://github.com/localsend",
       "stars": 106492,
-      "forks": 6265,
+      "forks": 6266,
       "watchers": 426,
       "open_issues": 1209,
       "language": "Dart",
@@ -127,7 +258,7 @@
             "name": "LocalSend-1.19.1-android-arm32v7.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk",
             "size": 39654267,
-            "download_count": 15177,
+            "download_count": 15186,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:35:57Z"
           },
@@ -135,7 +266,7 @@
             "name": "LocalSend-1.19.1-android-arm64v8.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
             "size": 46890169,
-            "download_count": 111695,
+            "download_count": 111731,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:36:00Z"
           },
@@ -161,7 +292,7 @@
             "name": "LocalSend-1.19.1-windows-x86-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
             "size": 19942288,
-            "download_count": 286942,
+            "download_count": 287187,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:34Z"
           },
@@ -195,7 +326,7 @@
       "icon": "https://avatars.githubusercontent.com/u/7725691?v=4",
       "author": "obsproject",
       "author_url": "https://github.com/obsproject",
-      "stars": 81748,
+      "stars": 81749,
       "forks": 11733,
       "watchers": 1636,
       "open_issues": 1222,
@@ -216,7 +347,7 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2013-10-01T02:40:31Z",
-      "updated_at": "2026-12-26T18:07:34Z",
+      "updated_at": "2026-12-26T18:18:06Z",
       "pushed_at": "2026-12-24T23:48:12Z",
       "archived": false,
       "latest_version": "33.0.3",
@@ -234,7 +365,7 @@
             "name": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
             "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
             "size": 193809816,
-            "download_count": 717549,
+            "download_count": 717655,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-11-22T01:53:29Z"
           }
@@ -298,7 +429,7 @@
             "name": "Joplin-Setup-3.7.27.exe",
             "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe",
             "size": 368936880,
-            "download_count": 58884,
+            "download_count": 58917,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:31Z"
           },
@@ -309,6 +440,77 @@
             "download_count": 2716,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:28Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "team-spotube/spotube",
+      "name": "Spotube",
+      "repo_name": "spotube",
+      "full_name": "team-spotube/spotube",
+      "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "url": "https://github.com/team-spotube/spotube",
+      "homepage": "https://spotube.org/",
+      "icon": "https://avatars.githubusercontent.com/u/263316120?v=4",
+      "author": "team-spotube",
+      "author_url": "https://github.com/team-spotube",
+      "stars": 51577,
+      "forks": 2488,
+      "watchers": 288,
+      "open_issues": 470,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-client",
+        "android-music-player",
+        "compose-multiplatform",
+        "desktop-client",
+        "fdroid",
+        "ios",
+        "kotlin",
+        "linux",
+        "macos",
+        "music",
+        "music-player",
+        "nucleus",
+        "windows",
+        "youtube"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2021-02-14T03:17:58Z",
+      "updated_at": "2026-12-26T18:19:28Z",
+      "pushed_at": "2026-12-25T18:01:00Z",
+      "archived": false,
+      "latest_version": "v6.3.0",
+      "release_name": "Spotube v6.3.0",
+      "release_date": "2026-12-25T16:44:32Z",
+      "release_url": "https://github.com/team-spotube/spotube/releases/tag/v6.3.0",
+      "release_notes": "### Features\r\n\r\n- **plugin**: Add WebView-based plugin configuration API and UI\r\n- **lyrics**: Animated word-synced lyrics view and syllable timing in the plugin API\r\n- **player**: Show animated lyrics in the expanded-player preview card\r\n- **playback**: Add match scoring guardrails, cross-script parallel ISRC & album-art dHash tiebreaker\r\n- **ios**: Implement CoreGraphics album-art dHash decoder for platform parity\r\n- **playback**: Lazy AddToQueue/PlayNext chaining and remote-control scroll paging\r\n- **desktop**: Replace vlcj with Rust audio engine\r\n- **desktop**: Replace vlcj with Rust audio engine\r\n- Cross-platform network connectivity monitor and automatic playback recovery ([#3350](https://github.com/team-spotube/spotube/issues/3350))\r\n- Cache DASH and HLS tracks while they play\r\n- Play and measure MPEG-TS on desktop\r\n- Have the next DASH or HLS track cached and measured before it plays\r\n- Add local logs, crash reports and GitHub issue reporting\r\n\r\n### Bug Fixes\r\n\r\n- **ios**: Replace JVM-only MutableMap.putIfAbsent in RealNewPipeAudioAPI\r\n- **plugin**: Harden plugin id derivation, update identity checks, and HTTP logging\r\n- **desktop**: Pin Rust 1.99.1, fix light titlebar controls, and bundle VLC equalizer plugin\r\n- **desktop**: Reduce GPU memory from Skiko cache and coverflow layers\r\n- **desktop**: Scale GPU cache limit with display size\r\n- **desktop**: Make first play reliable and use native PulseAudio output on Linux\r\n- **desktop**: Address rust audio engine review findings\r\n- **desktop**: Stop idle memory growth from audio polling\r\n- **desktop**: Address audio engine source and retry review findings\r\n- **desktop**: Use low-latency PulseAudio buffer for responsive controls\r\n- **desktop**: Resolve audio engine, streaming, and player review issues\r\n- Resolve 6.2.0 bug triage batch (desktop clipboard, audio, Media3, queue & UI) ([#3349](https://github.com/team-spotube/spotube/issues/3349))\r\n- Play DASH and HLS streams on every platform\r\n- Address DASH review findings\r\n- Encode track ids in proxy urls\r\n- Keep track ids from breaking proxied manifests\r\n- Address segment cache review findings\r\n- Address HLS and WebM review findings\r\n- Load lazy queue batches one at a time ([#3364](https://github.com/team-spotube/spotube/issues/3364))\r\n- Keep a queue started right after launch ([#3365](https://github.com/team-spotube/spotube/issues/3365))\r\n- Hide the sidebar scrollbar when the menu fits ([#3366](https://github.com/team-spotube/spotube/issues/3366))\r\n- Never start a paused queue on Android ([#3367](https://github.com/team-spotube/spotube/issues/3367))\r\n- **android**: Request ACCESS_LOCAL_NETWORK for remote control on Android 17 ([#3352](https://github.com/team-spotube/spotube/issues/3352))\r\n- Keep log redaction fast on iOS\r\n- **ios**: Make the crash report subscriber a class so the app builds\r\n- **test**: Fix JS, JVM, and iOS CI test failures\r\n- **plugin**: Fall back to GitHub web latest release when API rate-limited\r\n- **flatpak**: Sync fork in publish workflow and fix manifest build-commands\r\n\r\n## New Contributors\r\n* @nilscrafthd made their first contribution in https://github.com/team-spotube/spotube/pull/3303\r\n* @jaimeferj made their first contribution in https://github.com/team-spotube/spotube/pull/3352\r\n\r\n**Full Changelog**: https://github.com/team-spotube/spotube/compare/v6.2.0...v6.3.0",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "Spotube-android-all-arch.apk",
+            "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk",
+            "size": 98132986,
+            "download_count": 7980,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-25T16:42:15Z"
+          }
+        ],
+        "windows": [
+          {
+            "name": "Spotube-windows-x86_64-setup.exe",
+            "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe",
+            "size": 57511788,
+            "download_count": 1625,
+            "content_type": "application/x-msdos-program",
+            "updated_at": "2026-12-25T16:42:17Z"
           }
         ]
       }
@@ -363,7 +565,7 @@
             "name": "Logseq-android-2.0.4.apk",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-android-2.0.4.apk",
             "size": 44604059,
-            "download_count": 67502,
+            "download_count": 67518,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-04T14:50:24Z"
           }
@@ -399,7 +601,7 @@
       "icon": "https://avatars.githubusercontent.com/u/2131270?v=4",
       "author": "qbittorrent",
       "author_url": "https://github.com/qbittorrent",
-      "stars": 43124,
+      "stars": 43125,
       "forks": 5122,
       "watchers": 430,
       "open_issues": 2830,
@@ -415,7 +617,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2012-02-04T09:37:46Z",
-      "updated_at": "2026-12-26T18:14:21Z",
+      "updated_at": "2026-12-26T18:16:15Z",
       "pushed_at": "2026-12-26T08:40:59Z",
       "archived": false,
       "latest_version": "release-5.3.2",
@@ -433,7 +635,7 @@
             "name": "qbittorrent_5.3.2_lt12_x64_setup.exe",
             "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_lt12_x64_setup.exe",
             "size": 43725242,
-            "download_count": 3618,
+            "download_count": 3634,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T19:56:57Z"
           },
@@ -441,9 +643,75 @@
             "name": "qbittorrent_5.3.2_x64_setup.exe",
             "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_x64_setup.exe",
             "size": 50744180,
-            "download_count": 12907,
+            "download_count": 12960,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T19:57:16Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ShareX/ShareX",
+      "name": "ShareX",
+      "repo_name": "ShareX",
+      "full_name": "ShareX/ShareX",
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "url": "https://github.com/ShareX/ShareX",
+      "homepage": "https://getsharex.com",
+      "icon": "https://avatars.githubusercontent.com/u/5548736?v=4",
+      "author": "ShareX",
+      "author_url": "https://github.com/ShareX",
+      "stars": 42704,
+      "forks": 4198,
+      "watchers": 553,
+      "open_issues": 469,
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "capture",
+        "color-picker",
+        "csharp",
+        "dropbox",
+        "file-sharing",
+        "file-upload",
+        "ftp",
+        "gif",
+        "gif-recorder",
+        "image-annotation",
+        "ocr",
+        "productivity",
+        "region-capture",
+        "screen-capture",
+        "screen-recorder",
+        "screenshot",
+        "share",
+        "sharex",
+        "url-shortener"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2013-10-08T23:32:10Z",
+      "updated_at": "2026-12-26T17:58:26Z",
+      "pushed_at": "2026-12-26T07:12:51Z",
+      "archived": false,
+      "latest_version": "v22.5.0",
+      "release_name": "ShareX 22.5.0",
+      "release_date": "2026-11-26T18:27:47Z",
+      "release_url": "https://github.com/ShareX/ShareX/releases/tag/v22.5.0",
+      "release_notes": "**Changelog:** https://getsharex.com/changelog#v22.5.0\r\n\r\n| File | SHA256 |\r\n| --- | --- |\r\n| ShareX-22.5.0-portable-x64.zip | `52C398B3FC544C5EE37530F6272F52913AEC0EA1DC7666EE50DE2AB78BF0DF4E` |\r\n| ShareX-22.5.0-setup-x64.exe | `0AC699FDE6D29C53EC135864509A7B802FA2E9004484F34165095E5A744D4C0F` |",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "ShareX-22.5.0-setup-x64.exe",
+            "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
+            "size": 168213936,
+            "download_count": 677298,
+            "content_type": "application/x-msdos-program",
+            "updated_at": "2026-11-26T18:26:26Z"
           }
         ]
       }
@@ -497,7 +765,7 @@
             "name": "NewPipe_v0.29.3.apk",
             "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
             "size": 16980865,
-            "download_count": 156018,
+            "download_count": 156043,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-11-10T09:52:01Z"
           },
@@ -511,6 +779,96 @@
           }
         ],
         "windows": []
+      }
+    },
+    {
+      "id": "pbatard/rufus",
+      "name": "Rufus",
+      "repo_name": "rufus",
+      "full_name": "pbatard/rufus",
+      "description": "The Reliable USB Formatting Utility",
+      "url": "https://github.com/pbatard/rufus",
+      "homepage": "https://rufus.ie",
+      "icon": "https://avatars.githubusercontent.com/u/1206968?v=4",
+      "author": "pbatard",
+      "author_url": "https://github.com/pbatard",
+      "stars": 38830,
+      "forks": 3244,
+      "watchers": 621,
+      "open_issues": 15,
+      "language": "C",
+      "topics": [
+        "bios",
+        "boot",
+        "bootable-drives",
+        "freedos",
+        "gpt",
+        "grub",
+        "grub4dos",
+        "iso",
+        "mbr",
+        "md5",
+        "persistence",
+        "rufus",
+        "secure-boot",
+        "sha1",
+        "sha256",
+        "syslinux",
+        "uefi",
+        "usb",
+        "windows",
+        "windows-to-go"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2011-11-19T19:12:05Z",
+      "updated_at": "2026-12-26T14:41:48Z",
+      "pushed_at": "2026-12-17T12:07:18Z",
+      "archived": false,
+      "latest_version": "v4.16",
+      "release_name": "Rufus 4.16",
+      "release_date": "2026-11-17T13:02:46Z",
+      "release_url": "https://github.com/pbatard/rufus/releases/tag/v4.16",
+      "release_notes": "* Finally work around that [stupid AMI NTFS driver bug](https://github.com/pbatard/AmiNtfsBug), so that runtime UEFI media validation can work on the millions of PCs that AMI screwed up\r\n* Finally report USB 3.2+ devices (USB 3.2 = 20 Gbps, USB 4.0 = 40 Gpbs, USB 4.1 = 80 Gbps &mdash; See, USB Forum, it's really NOT that hard!)\r\n* Fix the CA 2023 updated files not being taken into account during runtime UEFI media validation\r\n* Fix the \"Silent\" installation option being potentially applied even when all dependencies aren't met (#3008)\r\n* Fix a regression where \"Write as ESP\" used the whole drive, instead of the expected 1 GB partition\r\n* Fix WUE timezone duplication for non English locales (#3070, #2499) and reinstate the use of dots in local usernames (#3057)\r\n* Add classic right click context menu restoration to the QoL improvements option (courtesy of @Fredolx , #3007)\r\n* Drop the ever problematic use of Group Policies when disabling the _\"Do you want to format this drive?\"_ prompt (#3042)\r\n* Improve raw image partition (re)mount (courtesy of @jaredhagel2, #3002)\r\n* Update embedded [GRUB](https://gitlab.com/gnu_grub/grub) to version 2.16\r\n* Update [libcdio](https://github.com/libcdio/libcdio-C) to latest\r\n* Update the official UEFI DBX URLs, since they were changed by Microsoft\r\n* Address multiple vulnerabilities, courtesy of @indep-arg, @andife, Adam Korczynski, @SilentSobs and @kasparovabi: \r\n  - GHSA-hhx4-pjqh-499x, GHSA-hrxr-p5wv-qxm2, GHSA-6xgr-6q48-jwxr, GHSA-xh22-8phc-hw8j, GHSA-877g-r8h5-fq8p, GHSA-hcpc-vq8c-923h, GHSA-w4w7-p3x2-3p83, GHSA-j6fh-hww6-74mw, GHSA-xx6m-qq8h-8882\r\n  - #3033, #3022\r\n  - ANT-2026-QQV5VRY4, ANT-2026-A0JKMSB0, ANT-2026-85N3B2M9, ANT-2026-3CMBZ6X6, ANT-2026-1FCTXF5S, ANT-2026-0J6W5VHP\r\n  - It should be noted that **all** the vulnerabilities above either require an already compromised system (for local to elevated exploitation), or a malicious ISO, or a MITM/domain/GitHub compromise, in which case you are most likely already p0wned, as an attacker should avail of **much** better paths of exploitation than a Rufus exploit.",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "rufus-4.16.exe",
+            "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
+            "size": 1985016,
+            "download_count": 3154231,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-17T13:02:37Z"
+          },
+          {
+            "name": "rufus-4.16_arm64.exe",
+            "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe",
+            "size": 5490168,
+            "download_count": 162127,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-17T13:02:39Z"
+          },
+          {
+            "name": "rufus-4.16_x86.exe",
+            "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe",
+            "size": 1929720,
+            "download_count": 243894,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-17T13:02:40Z"
+          },
+          {
+            "name": "rufus-4.16p.exe",
+            "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16p.exe",
+            "size": 1985016,
+            "download_count": 1159816,
+            "content_type": "application/x-msdownload",
+            "updated_at": "2026-11-17T13:03:06Z"
+          }
+        ]
       }
     },
     {
@@ -581,7 +939,7 @@
             "name": "VSCodiumSetup-x64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe",
             "size": 164378472,
-            "download_count": 101571,
+            "download_count": 101582,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:09:35Z"
           },
@@ -597,7 +955,7 @@
             "name": "VSCodiumUserSetup-x64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
             "size": 164378936,
-            "download_count": 148302,
+            "download_count": 148315,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:09:41Z"
           }
@@ -648,7 +1006,7 @@
             "name": "td-setup-win-arm-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-arm-7.5.4.exe",
             "size": 63815880,
-            "download_count": 1634,
+            "download_count": 1635,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:30:37Z"
           },
@@ -656,7 +1014,7 @@
             "name": "td-setup-win-x64-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
             "size": 70837512,
-            "download_count": 57987,
+            "download_count": 58089,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:26:56Z"
           },
@@ -730,7 +1088,7 @@
             "name": "KeePassXC-2.8.0-x64.msi",
             "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
             "size": 69419008,
-            "download_count": 969340,
+            "download_count": 969422,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-21T15:30:23Z"
           }
@@ -780,7 +1138,7 @@
             "name": "npp.8.9.9.1.Installer.arm64.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.arm64.exe",
             "size": 6717024,
-            "download_count": 97868,
+            "download_count": 97877,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:25Z"
           },
@@ -788,7 +1146,7 @@
             "name": "npp.8.9.9.1.Installer.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe",
             "size": 6897152,
-            "download_count": 832741,
+            "download_count": 832810,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:28Z"
           },
@@ -796,7 +1154,7 @@
             "name": "npp.8.9.9.1.Installer.x64.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
             "size": 7048536,
-            "download_count": 4872132,
+            "download_count": 4872586,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:31Z"
           },
@@ -804,9 +1162,81 @@
             "name": "npp.8.9.9.1.Installer.x64.msi",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.msi",
             "size": 7933952,
-            "download_count": 790063,
+            "download_count": 790100,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-12T01:25:34Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kovidgoyal/calibre",
+      "name": "Calibre",
+      "repo_name": "calibre",
+      "full_name": "kovidgoyal/calibre",
+      "description": "The official source code repository for the calibre ebook manager",
+      "url": "https://github.com/kovidgoyal/calibre",
+      "homepage": "https://calibre-ebook.com",
+      "icon": "https://avatars.githubusercontent.com/u/1308621?v=4",
+      "author": "kovidgoyal",
+      "author_url": "https://github.com/kovidgoyal",
+      "stars": 26871,
+      "forks": 2816,
+      "watchers": 383,
+      "open_issues": 12,
+      "language": "Python",
+      "topics": [
+        "calibre",
+        "ebook",
+        "ebook-formats",
+        "ebook-manager",
+        "ebook-reader",
+        "ebooks",
+        "epub",
+        "epub-generation",
+        "kindle",
+        "python"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2013-05-28T10:03:23Z",
+      "updated_at": "2026-12-26T18:14:36Z",
+      "pushed_at": "2026-12-26T14:42:29Z",
+      "archived": false,
+      "latest_version": "v9.21.0",
+      "release_name": "version 9.21.0",
+      "release_date": "2026-12-18T05:08:10Z",
+      "release_url": "https://github.com/kovidgoyal/calibre/releases/tag/v9.21.0",
+      "release_notes": "Release version 9.21.0",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "calibre-64bit-9.21.0.msi",
+            "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-64bit-9.21.0.msi",
+            "size": 296878080,
+            "download_count": 124497,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-18T05:08:52Z"
+          },
+          {
+            "name": "calibre-arm64-9.21.0.msi",
+            "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-arm64-9.21.0.msi",
+            "size": 269778944,
+            "download_count": 4640,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-18T05:09:06Z"
+          },
+          {
+            "name": "calibre-portable-installer-9.21.0.exe",
+            "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe",
+            "size": 264791304,
+            "download_count": 15625,
+            "content_type": "application/octet-stream",
+            "updated_at": "2026-12-18T05:09:22Z"
           }
         ]
       }
@@ -853,7 +1283,7 @@
             "name": "HandBrake-1.12.0-arm64-Win_GUI.exe",
             "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe",
             "size": 19820264,
-            "download_count": 4774,
+            "download_count": 4780,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T19:00:29Z"
           },
@@ -861,7 +1291,7 @@
             "name": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
             "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
             "size": 26790128,
-            "download_count": 260557,
+            "download_count": 260873,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T19:00:50Z"
           }
@@ -913,7 +1343,7 @@
             "name": "Bravearm64Universal.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/Bravearm64Universal.apk",
             "size": 215286523,
-            "download_count": 21154,
+            "download_count": 21169,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:05Z"
           },
@@ -921,7 +1351,7 @@
             "name": "BraveMonoarm.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonoarm.apk",
             "size": 233690977,
-            "download_count": 2396,
+            "download_count": 2403,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:39:58Z"
           },
@@ -963,7 +1393,7 @@
             "name": "BraveBrowserStandaloneSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup.exe",
             "size": 175736160,
-            "download_count": 38172,
+            "download_count": 38237,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:32:05Z"
           },
@@ -971,7 +1401,7 @@
             "name": "BraveBrowserStandaloneSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup32.exe",
             "size": 157964640,
-            "download_count": 2909,
+            "download_count": 2914,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:27:28Z"
           },
@@ -987,7 +1417,7 @@
             "name": "BraveBrowserStandaloneSilentSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetup.exe",
             "size": 175736160,
-            "download_count": 21622,
+            "download_count": 21658,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:32:06Z"
           },
@@ -995,7 +1425,7 @@
             "name": "BraveBrowserStandaloneSilentSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetup32.exe",
             "size": 157964640,
-            "download_count": 443,
+            "download_count": 444,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:27:28Z"
           },
@@ -1067,6 +1497,205 @@
       }
     },
     {
+      "id": "ImranR98/Obtainium",
+      "name": "Obtainium",
+      "repo_name": "Obtainium",
+      "full_name": "ImranR98/Obtainium",
+      "description": "Get Android app updates straight from the source.",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "homepage": "https://obtainium.imranr.dev",
+      "icon": "https://avatars.githubusercontent.com/u/30463115?v=4",
+      "author": "ImranR98",
+      "author_url": "https://github.com/ImranR98",
+      "stars": 23112,
+      "forks": 791,
+      "watchers": 137,
+      "open_issues": 426,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "apk",
+        "apk-update",
+        "apk-updater",
+        "app-updater",
+        "automation",
+        "foss",
+        "github",
+        "github-apk-updater",
+        "gitlab",
+        "notifications",
+        "obtainium",
+        "privacy",
+        "security",
+        "update-checker",
+        "updater"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2022-08-11T00:16:36Z",
+      "updated_at": "2026-12-26T18:14:50Z",
+      "pushed_at": "2026-12-23T19:05:21Z",
+      "archived": false,
+      "latest_version": "v1.7.6",
+      "release_name": "v1.7.6",
+      "release_date": "2026-12-18T05:01:20Z",
+      "release_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6",
+      "release_notes": "## What's Changed\r\n* Rework version settings and read real APK versions (#2348) by @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3620\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3546\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3549\r\n* Update ja.json by @bluefly000 in https://github.com/ImranR98/Obtainium/pull/3558\r\n* Add TV installation note by @dav-hofmann in https://github.com/ImranR98/Obtainium/pull/3591\r\n* Apply the minimum update age to apps that have no release yet by @uveshm003 in https://github.com/ImranR98/Obtainium/pull/3555\r\n* Fix architecture filter treating every APK as universal when the app name contains \"universal\" (#3556) by @mohamedmajid91 in https://github.com/ImranR98/Obtainium/pull/3565\r\n* Normalize official F-Droid package URLs (#3584) by @ArtemChikolaev in https://github.com/ImranR98/Obtainium/pull/3600\r\n* Prefer the device's primary ABI in F-Droid repo selection (#3246) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3603\r\n* Collapse groups on startup only after the apps have loaded by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3608\r\n* Clear the selection after moving selected apps to another category by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3609\r\n* Match release tags that carry a channel label before the version by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3610\r\n* Make the app detail header card an open-app control (#3562) by @sharifmdathar in https://github.com/ImranR98/Obtainium/pull/3563\r\n* Add an option to hide non-installed apps in Update health (#3581) by @DevShoaib78 in https://github.com/ImranR98/Obtainium/pull/3599\r\n* Add an update health check for apps without an expected certificate hash (#3592) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3605\r\n* Add an update health check for apps left with several APKs (#3579) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3606\r\n* Add a monochrome colour scheme by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3612\r\n* Reuse GitHub requests across apps in an update batch by @Obegg in https://github.com/ImranR98/Obtainium/pull/3576\r\n* Share apps directly with Verified Apps without share sheet by @alicemarquez in https://github.com/ImranR98/Obtainium/pull/3574\r\n* Share a signing certificate hash by tapping it (#3572) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3604\r\n* Add settings for the remove dialog's default choices by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3611\r\n* Add \"Skip this version\" to the app page (#3587) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3607\r\n* Update renamed and removed names in the developer guide by @rawsun007 in https://github.com/ImranR98/Obtainium/pull/3588\r\n* Make the in-app source webpage follow the app theme (#3590) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3618\r\n* i18n(zh-Hant-TW): complete and refine Traditional Chinese translations by @NeKoOuO in https://github.com/ImranR98/Obtainium/pull/3557\r\n* Update uk.json by @PavloPogonets in https://github.com/ImranR98/Obtainium/pull/3560\r\n* Translation: Complete Arabic localization (ar.json) by @NaderEmad9 in https://github.com/ImranR98/Obtainium/pull/3595\r\n* Hold background updates while the app is in use by @poodle64 in https://github.com/ImranR98/Obtainium/pull/3568\r\n* By @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3627:\r\n    * Fix install session leaks in android_package_installer (#3538)\r\n    * Make Android version codes deterministic and monotonic (#3550)\r\n    * Pin HCPP manifest metadata for reproducible builds (#3554)\r\n    * Use the Aptoide API instead of scraping Cloudflare-protected app pages (#3561)\r\n    * Refresh installed package info before verification an",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "app-arm64-v8a-fdroid-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
+            "size": 34351790,
+            "download_count": 22368,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:40:59Z"
+          },
+          {
+            "name": "app-arm64-v8a-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
+            "size": 34351790,
+            "download_count": 184170,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:03Z"
+          },
+          {
+            "name": "app-armeabi-v7a-fdroid-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-fdroid-release.apk",
+            "size": 30710456,
+            "download_count": 1611,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:08Z"
+          },
+          {
+            "name": "app-armeabi-v7a-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-release.apk",
+            "size": 30710456,
+            "download_count": 5215,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:10Z"
+          },
+          {
+            "name": "app-fdroid-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-fdroid-release.apk",
+            "size": 93769141,
+            "download_count": 849,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:16Z"
+          },
+          {
+            "name": "app-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-release.apk",
+            "size": 93769141,
+            "download_count": 34895,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:22Z"
+          },
+          {
+            "name": "app-x86_64-fdroid-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-fdroid-release.apk",
+            "size": 36555423,
+            "download_count": 226,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:25Z"
+          },
+          {
+            "name": "app-x86_64-release.apk",
+            "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-release.apk",
+            "size": 36555423,
+            "download_count": 1906,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T04:41:28Z"
+          }
+        ],
+        "windows": []
+      }
+    },
+    {
+      "id": "simplex-chat/simplex-chat",
+      "name": "SimpleX",
+      "repo_name": "simplex-chat",
+      "full_name": "simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "url": "https://github.com/simplex-chat/simplex-chat",
+      "homepage": "https://simplex.chat",
+      "icon": "https://avatars.githubusercontent.com/u/59927747?v=4",
+      "author": "simplex-chat",
+      "author_url": "https://github.com/simplex-chat",
+      "stars": 19961,
+      "forks": 1288,
+      "watchers": 119,
+      "open_issues": 1102,
+      "language": "Haskell",
+      "topics": [
+        "chat",
+        "double-ratchet",
+        "e2ee",
+        "encryption",
+        "haskell",
+        "messaging",
+        "privacy",
+        "protocol",
+        "security"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2019-12-21T09:50:09Z",
+      "updated_at": "2026-12-26T13:49:01Z",
+      "pushed_at": "2026-12-26T18:04:36Z",
+      "archived": false,
+      "latest_version": "v7.1.10",
+      "release_name": "v7.1.10",
+      "release_date": "2026-12-18T15:20:36Z",
+      "release_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.10",
+      "release_notes": "New in v7.1-7.1.10:\r\n\r\n> [!NOTE]\r\n> New security audit by Trail of Bits!\r\n> The report and our comments about fixes will be published soon: https://simplex.chat/blog/20261121-simplex-chat-security-audit-trail-of-bits-security-process.html\r\n>\r\n> Please ask your contacts to upgrade.\r\n\r\nSupporter badges: larger files, available for longer.\r\n\r\nSimpleX public names: sale starts on December 12.\r\n\r\nSafer channels: add moderators and sign every message.\r\n\r\nFlat layout and markdown: enable in Appearance settings.\r\n\r\nGet your badge: https://simplex.chat/badges/\r\nRead more about SimpleX public names: https://simplex.domains\r\n\r\nCommits:\r\n- ios: share extension closes from the locked alert instead of crashing\r\n- ios: share extension closes from the locked alert instead of crashing (#8586)\r\n- 7.1.9: ios 378\r\n- core: fixes for groups and channels (#8601)\r\n- core: 7.1.7.0 (#8606)\r\n- 7.1.10: android 409, desktop 181, ios 379\r\n\r\nAndroid APKs:\r\n\r\nSHA2-256(simplex-aarch64.apk)= 8240ff68c2ee53fc87d198150000875d2b5167af8fa830ea3283de0fa1ccac62\r\n\r\nSHA2-256(simplex-armv7a.apk)= 9ec054f5ac87a1f43f349322e69f62d9db93a289ee95c6fcd34ca9aaaba91c3a\r\n\r\nDesktop app:\r\n\r\nSHA2-256(simplex-chat-ubuntu-24_04-aarch64)= 5f828d37285bc112321d51e8b310041fa457986323b446aa0cea04631426da44\r\n\r\nSHA2-256(simplex-chat-ubuntu-24_04-aarch64.deb)= 88c0d93dd29084f216c5085bf3cbc09330e62a9789178a8e9bfe93afa7ff9554\r\n\r\nSHA2-256(simplex-chat-ubuntu-22_04-aarch64)= 60bc656a2589fd383f5567805e2e008cea689ce892a85fbfba5ffb4b068d1f89\r\n\r\nSHA2-256(simplex-chat-ubuntu-22_04-aarch64.deb)= ccbc2990caa82a3a41188576edd4538a056859b8504e7a21dd269dabd4cfb2ec\r\n\r\nSHA2-256(simplex-chat-ubuntu-24_04-x86_64)= bbfb8b691ecc2ccbe08fa262a70490634635816f1183aaa19ad44a8450e7b9ee\r\n\r\nSHA2-256(simplex-chat-ubuntu-24_04-x86_64.deb)= e019ca715bac2280aa529a979aa625ffe35178fe40ece999dff8ea745dc54e7c\r\n\r\nSHA2-256(simplex-desktop-ubuntu-24_04-aarch64.deb)= 6098c3d071f0184feaabce12e7df32882d2baa5e39d2e1db31cd1e90d054a868\r\n\r\nSHA2-256(simplex-chat-ubuntu-22_04-x86_64)= 77dfb8b5c0f1d3e259090a58d68799fec6320cbdb1efab827cec8b4892953ce1\r\n\r\nSHA2-256(simplex-chat-ubuntu-22_04-x86_64.deb)= 4319737c9132460312969a61c7e306690e0d01669cbafbc6aa571c491715d185\r\n\r\nSHA2-256(simplex-chat-windows-x86-64)= 8b9e4d3f53dd4639f869b434873bbdfb0a76e94d1eecea10e4033a4365f42589\r\n\r\nSHA2-256(simplex-desktop-ubuntu-24_04-x86_64.deb)= ee3a810c5201cf5cc61b616ce84773aae61e3cef27b48959162006739385602a\r\n\r\nSHA2-256(simplex-desktop-windows-x86_64.msi)= a750260de75796027b6066ec0b9ad560768797fca875f056b80dc1db7982000b\r\n\r\nSHA2-256(simplex-desktop-ubuntu-22_04-aarch64.deb)= 9e96db80ec36f294af87a3a1e56fe0066fc8001cea3c5e8dce7abcbe6b0dc75a\r\n\r\nSHA2-256(simplex-desktop-aarch64.AppImage)= 851ea673d8b1a0a44cb1b4868645cd08a8106571329f791e280bda9051ede8ad\r\n\r\nSHA2-256(simplex-desktop-ubuntu-22_04-x86_64.deb)= def4321ed6adf891415f7c660f2d282fef7a70bf9c70da118ebb92c4d748705f\r\n\r\nSHA2-256(simplex-desktop-x86_64.AppImage)= 84d1fe6eb4e29eb97c5b636e33a8452e5260c32b329c434476bdb5bd42da683c\r\n\r\nSHA2-256(simplex-chat-macos-x86-64)= 9b45066ce3c25b92ac88026180fff808315d840cc9e909a0724d60e35df3672d\r\n\r\nSHA2-256(simplex-desktop-macos-x86_64.dmg)= 3d7c60b29275bd2705f155beb809ffa602fc1fea7bf4ef6cc21211f8974b6345\r\n\r\nSHA2-256(simplex-chat-macos-aarch64)= c41242f91c75d697539dfa94ab32335336477c699a7254c23f764610542d777a\r\n\r\nSHA2-256(simplex-desktop-macos-aarch64.dmg)= e17d3989c81a004439ffea7c47a6c93e0e94ddba791190b919201c3a78e86127\r\n",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "simplex-aarch64.apk",
+            "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
+            "size": 93365929,
+            "download_count": 16173,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T15:22:14Z"
+          },
+          {
+            "name": "simplex-armv7a.apk",
+            "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-armv7a.apk",
+            "size": 100914869,
+            "download_count": 3273,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T15:23:18Z"
+          },
+          {
+            "name": "simplex.apk",
+            "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex.apk",
+            "size": 93365929,
+            "download_count": 7450,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-18T15:25:09Z"
+          }
+        ],
+        "windows": [
+          {
+            "name": "simplex-desktop-windows-x86_64.msi",
+            "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-windows-x86_64.msi",
+            "size": 224739328,
+            "download_count": 9526,
+            "content_type": "binary/octet-stream",
+            "updated_at": "2026-12-18T16:23:24Z"
+          }
+        ]
+      }
+    },
+    {
       "id": "audacity/audacity",
       "name": "Audacity",
       "repo_name": "audacity",
@@ -1112,7 +1741,7 @@
             "name": "audacity-win-4.0.2-arm64.msi",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
             "size": 38240256,
-            "download_count": 46679,
+            "download_count": 46685,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-02T09:59:05Z"
           },
@@ -1120,7 +1749,7 @@
             "name": "audacity-win-4.0.2-x86_64.msi",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
             "size": 49823744,
-            "download_count": 1362663,
+            "download_count": 1362823,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-02T09:59:31Z"
           }
@@ -1174,7 +1803,7 @@
             "name": "Cryptomator-1.20.0-x64.exe",
             "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.exe",
             "size": 54397064,
-            "download_count": 29925,
+            "download_count": 29939,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-17T10:00:44Z"
           },
@@ -1233,7 +1862,7 @@
             "name": "MuseScore-Studio-4.7.8.261202124-x86_64.msi",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
             "size": 134897664,
-            "download_count": 195428,
+            "download_count": 195466,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-03T11:03:03Z"
           },
@@ -1290,7 +1919,7 @@
             "name": "k9mail-26.1.apk",
             "url": "https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk",
             "size": 11187465,
-            "download_count": 51217,
+            "download_count": 51238,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-14T16:41:16Z"
           }
@@ -1391,7 +2020,7 @@
             "name": "darktable-5.8.0-win64.exe",
             "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe",
             "size": 150672808,
-            "download_count": 27829,
+            "download_count": 27873,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:33Z"
           },
@@ -1402,6 +2031,130 @@
             "download_count": 2041,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:38Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "libre-tube/LibreTube",
+      "name": "LibreTube",
+      "repo_name": "LibreTube",
+      "full_name": "libre-tube/LibreTube",
+      "description": "An alternative frontend for YouTube, for Android.",
+      "url": "https://github.com/libre-tube/LibreTube",
+      "homepage": "https://libretube.dev",
+      "icon": "https://avatars.githubusercontent.com/u/96022078?v=4",
+      "author": "libre-tube",
+      "author_url": "https://github.com/libre-tube",
+      "stars": 13243,
+      "forks": 757,
+      "watchers": 122,
+      "open_issues": 188,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "material-design",
+        "material-design-3-expressive",
+        "material-you",
+        "privacy",
+        "youtube"
+      ],
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "created_at": "2021-12-09T12:31:36Z",
+      "updated_at": "2026-12-26T16:28:54Z",
+      "pushed_at": "2026-12-26T13:44:56Z",
+      "archived": false,
+      "latest_version": "v32.1",
+      "release_name": "v32.1",
+      "release_date": "2026-08-20T20:14:35Z",
+      "release_url": "https://github.com/libre-tube/LibreTube/releases/tag/v32.1",
+      "release_notes": "> [!NOTE]\n> ## Release Highlights\n> This release fixes the recent video playback issues and that playlists contain no videos.\n> \n> To overcome the video playback issues, we implemented YouTube's new, custom streaming protocol (called SABR). YouTube started to progressively remove support for traditional streaming protocols, so LibreTube's support for the new protocol should make video playback much more reliable.\n> \n> Apart from this, the release includes support for podcasts and courses tabs on channels, a \"resume all\" option for downloads, as well as many minor bug fixes and small improvements.\n### :bug: Bug Fixes\n- [`a74565b`](https://github.com/libre-tube/LibreTube/commit/a74565bac4666410dc987db88c8d5bc33c66d839) - fullscreen button hidden whenever auto-fullscreen is enabled *(commit by @prefixFelix)*\n- [`a2b30e1`](https://github.com/libre-tube/LibreTube/commit/a2b30e17a696e0326c5686c6df3c3804beba6c9a) - database migration crashes app on Android 13 and below *(commit by @Bnyro)*\n- [`1f21b72`](https://github.com/libre-tube/LibreTube/commit/1f21b728fcdc4b5409c9a4ab811b2f05d592610d) - navigation bar order setting stopped working *(commit by @Bnyro)*\n\n### :wrench: Chores\n- [`6a861f4`](https://github.com/libre-tube/LibreTube/commit/6a861f4282c3de73b840793365d8ac7114b5a80f) - bump version to v32.1 *(commit by @Bnyro)*\n",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "app-release.apk",
+            "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.1/app-release.apk",
+            "size": 9253519,
+            "download_count": 156488,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-08-20T20:14:35Z"
+          }
+        ],
+        "windows": []
+      }
+    },
+    {
+      "id": "git-for-windows/git",
+      "name": "Git for Windows",
+      "repo_name": "git",
+      "full_name": "git-for-windows/git",
+      "description": "A fork of Git containing Windows-specific patches.",
+      "url": "https://github.com/git-for-windows/git",
+      "homepage": "http://gitforwindows.org/",
+      "icon": "https://avatars.githubusercontent.com/u/4571183?v=4",
+      "author": "git-for-windows",
+      "author_url": "https://github.com/git-for-windows",
+      "stars": 9597,
+      "forks": 2895,
+      "watchers": 524,
+      "open_issues": 273,
+      "language": "C",
+      "topics": [
+        "hacktoberfest"
+      ],
+      "license": null,
+      "license_name": "Other",
+      "created_at": "2014-08-22T07:07:36Z",
+      "updated_at": "2026-12-26T10:50:30Z",
+      "pushed_at": "2026-12-25T06:30:10Z",
+      "archived": false,
+      "latest_version": "v2.56.1.windows.2",
+      "release_name": "Git for Windows v2.56.1.windows.2",
+      "release_date": "2026-11-30T18:16:21Z",
+      "release_url": "https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2",
+      "release_notes": "Changes since Git for Windows v2.56.1 (November 10th 2026)\n\nThe most exciting part about this release is support for running the SHA-1 computation with hardware-acceleration. To opt in, set `core.sha1dcBackend` either to `accel` or to `rust`. To force the computation back to the safe-but-slow default, you can set it to `c`. Let us know in the [Discussion](https://github.com/git-for-windows/git/discussions/6577) about your experience with this feature!\n\n### New Features\n\n* Comes with [Bash v5.3.20](https://cgit.git.savannah.gnu.org/cgit/bash.git/commit/?id=9c465866b7d849378369ef700cbe2965aa9691e3).\n* The startup cost of running `git.exe` [has been optimized a little](https://github.com/git-for-windows/git/pull/6512).\n* Comes with the MSYS2 runtime (Git for Windows flavor) based on [Cygwin v3.6.12](https://cygwin.com/pipermail/cygwin-announce/2026-October/013527.html).\n* Comes with [Git Credential Manager v3.1.0](https://github.com/git-ecosystem/git-credential-manager/releases/tag/v3.1.0).\n* Git for Windows now [offers hardware-accelerated](https://github.com/git-for-windows/git/pull/6508) implementations of [collision-detecting](https://github.com/cr-marcstevens/sha1collisiondetection) SHA-1. The original implementation remains the default; set `core.sha1dcBackend` to `accel` for accelerated C or to `rust` for the [Rust implementation](https://crates.io/crates/sha1dc), where available.\n\n### Bug Fixes\n\n* Checking out repositories with large numbers of symbolic links [used to take an unexpectedly long time](https://github.com/git-for-windows/git/issues/4059), which [has been addressed](https://github.com/git-for-windows/git/pull/6345).\n* In some sandboxes (as AI agents increasingly use), Git for Windows' `sh.exe` is hidden, inadvertently [causing `git.exe` to crash](https://github.com/git-for-windows/git/issues/6475). This bug has been fixed by [showing a proper error message instead](https://github.com/git-for-windows/git/pull/6358).\n\nFilename | SHA-256\n-------- | -------\nGit-2.56.1.2-64-bit.exe | 4666c08263a3d9e2b2631cc27a4b4b4fac67ce9815470b8fe10219dc09bd8b1f\nGit-2.56.1.2-arm64.exe | 5ff5bb442ad5cfead030b4a3e490dc7e7d74b83f3a6b1ed85c8e66529c36cbff\nPortableGit-2.56.1.2-64-bit.7z.exe | 61c3b2828a05e801c8b0f70abfd6df3d8af8c25dfd117d96aadb28f6f326f391\nPortableGit-2.56.1.2-arm64.7z.exe | 6f417e0941afd7fb2db81ffea2984bb77b8df23e595cb183bc38fb3b6d43e30e\nMinGit-2.56.1.2-64-bit.zip | e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28\nMinGit-2.56.1.2-arm64.zip | 84ae1d8b39131a6ad363004a3681cc9fa7490ce8eb82bc4f956fa047a2701caf\nMinGit-2.56.1.2-32-bit.zip | b6bd0d1622437f11bb9183b9eea50ef0b1d5f172bc2f4b645f774473b51b0036\nMinGit-2.56.1.2-busybox-64-bit.zip | 5384d777e7254568dc79a137e7d04e2b6070076af399d574bff06c3f3ffa53f0\nMinGit-2.56.1.2-busybox-arm64.zip | 48e35f581a2d9d79d815665cee289f9f7036f37399a010de82f31555b2e454db\nMinGit-2.56.1.2-busybox-32-bit.zip | 15fbaafbf17d5210f6882ffab2e087d17a371ce2ccf1d2d1c1cd74aaf47f810a\nGit-2.56.1.2-64-bit.tar.bz2 | 72af905d9b890c0d3f9d5107dad790cc9a6218d9fd66514556cb790e5ea91875\nGit-2.56.1.2-arm64.tar.bz2 | 6cc5b9c246d3419efe8ecbd210edc7ae0049d54375ec39bdc531593f3cf5416f\n",
+      "platforms": [
+        "windows"
+      ],
+      "downloads": {
+        "android": [],
+        "windows": [
+          {
+            "name": "Git-2.56.1.2-64-bit.exe",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
+            "size": 75244576,
+            "download_count": 4026501,
+            "content_type": "application/executable",
+            "updated_at": "2026-11-30T18:15:00Z"
+          },
+          {
+            "name": "Git-2.56.1.2-arm64.exe",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-arm64.exe",
+            "size": 72881112,
+            "download_count": 122300,
+            "content_type": "application/executable",
+            "updated_at": "2026-11-30T18:15:21Z"
+          },
+          {
+            "name": "PortableGit-2.56.1.2-64-bit.7z.exe",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-64-bit.7z.exe",
+            "size": 69576064,
+            "download_count": 350304,
+            "content_type": "application/executable",
+            "updated_at": "2026-11-30T18:15:05Z"
+          },
+          {
+            "name": "PortableGit-2.56.1.2-arm64.7z.exe",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-arm64.7z.exe",
+            "size": 66947504,
+            "download_count": 16401,
+            "content_type": "application/executable",
+            "updated_at": "2026-11-30T18:15:26Z"
           }
         ]
       }
@@ -1455,7 +2208,7 @@
             "name": "peazip-11.5.0.WIN64.exe",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe",
             "size": 11612343,
-            "download_count": 124475,
+            "download_count": 124507,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T08:08:32Z"
           },
@@ -1471,7 +2224,7 @@
             "name": "PeaZip_11.5.0.0_x64__m1xx1d1szsx2y.msix",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/PeaZip_11.5.0.0_x64__m1xx1d1szsx2y.msix",
             "size": 21239491,
-            "download_count": 1170,
+            "download_count": 1175,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-05T08:05:04Z"
           }
@@ -1612,6 +2365,77 @@
       }
     },
     {
+      "id": "nextcloud/android",
+      "name": "Nextcloud",
+      "repo_name": "android",
+      "full_name": "nextcloud/android",
+      "description": "📱 Nextcloud Android app",
+      "url": "https://github.com/nextcloud/android",
+      "homepage": "https://github.com/nextcloud/android?tab=readme-ov-file#nextcloud-android-app-iphone",
+      "icon": "https://avatars.githubusercontent.com/u/19211038?v=4",
+      "author": "nextcloud",
+      "author_url": "https://github.com/nextcloud",
+      "stars": 5816,
+      "forks": 2114,
+      "watchers": 194,
+      "open_issues": 1624,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "hacktoberfest",
+        "java",
+        "kotlin",
+        "mobile",
+        "mobile-app",
+        "nextcloud",
+        "open-source",
+        "opensource"
+      ],
+      "license": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "created_at": "2016-06-06T21:23:36Z",
+      "updated_at": "2026-12-26T13:52:31Z",
+      "pushed_at": "2026-12-26T03:16:51Z",
+      "archived": false,
+      "latest_version": "35.1.1",
+      "release_name": "35.1.1",
+      "release_date": "2026-12-16T13:51:33Z",
+      "release_url": "https://github.com/nextcloud/android/releases/tag/35.1.1",
+      "release_notes": "## 35.1.1 (December 16, 2026)\n\n- Bugfixes and performance improvements\n\nMinimum: NC 23 Server, Android 9 Nougat\n\nFor a full list, please see https://github.com/nextcloud/android/milestone/136",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "nextcloud-files-generic-350010190.apk",
+            "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-generic-350010190.apk",
+            "size": 108763479,
+            "download_count": 6954,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-16T13:51:56Z"
+          },
+          {
+            "name": "nextcloud-files-gplay-350010190.apk",
+            "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-gplay-350010190.apk",
+            "size": 154627812,
+            "download_count": 2215,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-16T13:52:30Z"
+          },
+          {
+            "name": "nextcloud-files-huawei-350010190.apk",
+            "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-huawei-350010190.apk",
+            "size": 152055003,
+            "download_count": 235,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-16T13:53:06Z"
+          }
+        ],
+        "windows": []
+      }
+    },
+    {
       "id": "ip7z/7zip",
       "name": "7-Zip",
       "repo_name": "7zip",
@@ -1657,7 +2481,7 @@
             "name": "7z2606-arm64.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
             "size": 1589681,
-            "download_count": 304582,
+            "download_count": 304611,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:37Z"
           },
@@ -1665,7 +2489,7 @@
             "name": "7z2606-x64.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
             "size": 1659704,
-            "download_count": 8825908,
+            "download_count": 8826874,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:02Z"
           },
@@ -1673,7 +2497,7 @@
             "name": "7z2606-x64.msi",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
             "size": 2003456,
-            "download_count": 3419606,
+            "download_count": 3419883,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-07T11:45:05Z"
           },
@@ -1681,7 +2505,7 @@
             "name": "7z2606.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe",
             "size": 1359350,
-            "download_count": 660454,
+            "download_count": 660511,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:24Z"
           },
@@ -1689,7 +2513,7 @@
             "name": "7z2606.msi",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi",
             "size": 1569792,
-            "download_count": 206390,
+            "download_count": 206409,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-07T11:44:28Z"
           },
@@ -1697,11 +2521,91 @@
             "name": "7zr.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe",
             "size": 600064,
-            "download_count": 416121,
+            "download_count": 416198,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:06Z"
           }
         ]
+      }
+    },
+    {
+      "id": "element-hq/element-x-android",
+      "name": "Element X",
+      "repo_name": "element-x-android",
+      "full_name": "element-hq/element-x-android",
+      "description": "Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose",
+      "url": "https://github.com/element-hq/element-x-android",
+      "homepage": null,
+      "icon": "https://avatars.githubusercontent.com/u/13446337?v=4",
+      "author": "element-hq",
+      "author_url": "https://github.com/element-hq",
+      "stars": 2595,
+      "forks": 773,
+      "watchers": 30,
+      "open_issues": 668,
+      "language": "Kotlin",
+      "topics": [
+        "hacktoberfest",
+        "matrix"
+      ],
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "created_at": "2022-10-06T07:59:24Z",
+      "updated_at": "2026-12-26T13:04:07Z",
+      "pushed_at": "2026-12-26T01:06:49Z",
+      "archived": false,
+      "latest_version": "v26.12.3",
+      "release_name": "Element X Android v26.12.3",
+      "release_date": "2026-12-17T14:15:40Z",
+      "release_url": "https://github.com/element-hq/element-x-android/releases/tag/v26.12.3",
+      "release_notes": "<!-- Release notes generated using configuration in .github/release.yml at v26.12.3 -->\n\n## What's Changed\n### 🧱 Build\n* Let the release script V2 do a beta or a prod release by @bmarty in https://github.com/element-hq/element-x-android/pull/8404\n### 🚧 In development 🚧\n* Add an image markup library by @ganfra in https://github.com/element-hq/element-x-android/pull/8342\n### Dependency upgrades\n* Update dependency io.element.android:element-call-embedded to v0.30.2 by @renovate[bot] in https://github.com/element-hq/element-x-android/pull/8403\n\n\n**Full Changelog**: https://github.com/element-hq/element-x-android/compare/v26.12.2...v26.12.3",
+      "platforms": [
+        "android"
+      ],
+      "downloads": {
+        "android": [
+          {
+            "name": "202612030.apk",
+            "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/202612030.apk",
+            "size": 352720053,
+            "download_count": 980,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-17T14:15:39Z"
+          },
+          {
+            "name": "app-fdroid-arm64-v8a-release-signed.apk",
+            "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-arm64-v8a-release-signed.apk",
+            "size": 122889689,
+            "download_count": 10102,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-17T14:10:14Z"
+          },
+          {
+            "name": "app-fdroid-armeabi-v7a-release-signed.apk",
+            "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-armeabi-v7a-release-signed.apk",
+            "size": 93824505,
+            "download_count": 119,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-17T14:08:49Z"
+          },
+          {
+            "name": "app-fdroid-x86-release-signed.apk",
+            "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86-release-signed.apk",
+            "size": 87880686,
+            "download_count": 100,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-17T14:03:59Z"
+          },
+          {
+            "name": "app-fdroid-x86_64-release-signed.apk",
+            "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86_64-release-signed.apk",
+            "size": 134165929,
+            "download_count": 170,
+            "content_type": "application/vnd.android.package-archive",
+            "updated_at": "2026-12-17T14:08:44Z"
+          }
+        ],
+        "windows": []
       }
     }
   ]
