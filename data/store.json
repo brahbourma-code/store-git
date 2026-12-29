@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:34:27.771250Z",
+  "generated_at": "2026-12-29T14:42:10.836701Z",
   "count": 69,
   "apps": [
     {
@@ -14,10 +14,10 @@
       "icon": "https://avatars.githubusercontent.com/u/79589310?v=4",
       "author": "yt-dlp",
       "author_url": "https://github.com/yt-dlp",
-      "stars": 219179,
-      "forks": 19459,
+      "stars": 219309,
+      "forks": 19472,
       "watchers": 1037,
-      "open_issues": 2763,
+      "open_issues": 2762,
       "language": "Python",
       "topics": [
         "cli",
@@ -31,7 +31,7 @@
       "license": "Unlicense",
       "license_name": "The Unlicense",
       "created_at": "2020-10-26T04:22:55Z",
-      "updated_at": "2026-12-29T01:28:34Z",
+      "updated_at": "2026-12-29T14:25:30Z",
       "pushed_at": "2026-12-26T23:39:35Z",
       "archived": false,
       "latest_version": "2026.12.12",
@@ -49,7 +49,7 @@
             "name": "yt-dlp.exe",
             "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
             "size": 23676803,
-            "download_count": 1488650,
+            "download_count": 1535003,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-13T00:16:37Z"
           },
@@ -57,7 +57,7 @@
             "name": "yt-dlp_arm64.exe",
             "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_arm64.exe",
             "size": 22899179,
-            "download_count": 9672,
+            "download_count": 9999,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-13T00:16:37Z"
           },
@@ -65,7 +65,7 @@
             "name": "yt-dlp_x86.exe",
             "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_x86.exe",
             "size": 18644668,
-            "download_count": 81359,
+            "download_count": 83443,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-13T00:16:44Z"
           }
@@ -84,10 +84,10 @@
       "icon": "https://avatars.githubusercontent.com/u/151674099?v=4",
       "author": "ollama",
       "author_url": "https://github.com/ollama",
-      "stars": 191756,
-      "forks": 19969,
-      "watchers": 1111,
-      "open_issues": 5428,
+      "stars": 191829,
+      "forks": 19989,
+      "watchers": 1110,
+      "open_issues": 5438,
       "language": "Go",
       "topics": [
         "deepseek",
@@ -108,8 +108,8 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2023-06-26T19:39:32Z",
-      "updated_at": "2026-12-29T01:33:36Z",
-      "pushed_at": "2026-12-29T01:20:33Z",
+      "updated_at": "2026-12-29T14:40:31Z",
+      "pushed_at": "2026-12-29T07:52:35Z",
       "archived": false,
       "latest_version": "v0.40.26",
       "release_name": "v0.40.26",
@@ -126,7 +126,7 @@
             "name": "OllamaSetup.exe",
             "url": "https://github.com/ollama/ollama/releases/download/v0.40.26/OllamaSetup.exe",
             "size": 2109369192,
-            "download_count": 936311,
+            "download_count": 1064880,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-24T22:08:44Z"
           }
@@ -145,10 +145,10 @@
       "icon": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "author": "microsoft",
       "author_url": "https://github.com/microsoft",
-      "stars": 143180,
-      "forks": 8813,
+      "stars": 143218,
+      "forks": 8812,
       "watchers": 1272,
-      "open_issues": 6332,
+      "open_issues": 6326,
       "language": "C",
       "topics": [
         "advanced-paste",
@@ -167,14 +167,14 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2019-05-01T17:44:02Z",
-      "updated_at": "2026-12-29T00:57:24Z",
-      "pushed_at": "2026-12-28T23:49:30Z",
+      "updated_at": "2026-12-29T14:39:40Z",
+      "pushed_at": "2026-12-29T14:16:52Z",
       "archived": false,
-      "latest_version": "v0.103.3551",
-      "release_name": "Release v0.103.3551",
-      "release_date": "2026-12-22T08:01:18Z",
-      "release_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551",
-      "release_notes": "![Hero image of what's new in version 0.103](https://github.com/user-attachments/assets/a8a7a07f-d272-4829-bca7-314962178f2c)\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | sha256 hash |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.103.3551.0-x64.exe][ptUserX64] | FA51B2C2760458A2D699C0D80DD3D5024368986C26CDCB00981717F14DED8C60 |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.103.3551.0-arm64.exe][ptUserArm64] | 976045DE8646A46BB04C61320288C0A6B5097618FE8254F06D480321C822CE6A |\r\n| Machine wide - x64 | [PowerToysSetup-0.103.3551.0-x64.exe][ptMachineX64] | 6EC94B191A316722BEB02034FB001B7B6E1304CB77DDFCEAC946708E9336149E |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.103.3551.0-arm64.exe][ptMachineArm64] | 445C98BFDA4B3196CFC21942BC1C1CBC75A9B265B57DF2B044F02E83FD9E155D |\r\n\r\n[ptUserX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe\r\n[ptUserArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe\r\n[ptMachineX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe\r\n[ptMachineArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe\r\n\r\n##\r\n\r\n#### Highlights\r\n\r\nFor 0.103, we've been heads down on **making PowerToys faster** and **fixing crashes and hangs**, and we updated a lot of our infrastructure along the way. Most of this work happens under the hood, but you should feel it: PowerToys now does less work at startup and runs more reliably day to day. There's plenty of new stuff too, including a **Command Palette tray menu**, a redesigned **Performance Monitor**, **Paste as JPG** in Advanced Paste, and a **WinUI 3 Workspaces editor** with a command line to match.\r\n\r\n**⚠️ Important**\r\n\r\n- **Microsoft Store users:** If you installed PowerToys through the Microsoft Store, the 0.103 update might not show up yet. We're working on a fix.\r\n- **Mouse Without Borders:** Update PowerToys on all connected PCs to the same version. This release can't connect to older versions. You can keep your existing pairing key.\r\n\r\n## 🔄 A big reliability push\r\n\r\nA lot of the 276 pull requests in this release went into the parts of PowerToys you don't see: performance, stability, and the infrastructure underneath. Here are the main improvements:\r\n\r\n- **Improved performance:** PowerToys now only loads the utilities you've turned on, so it does less work at startup and in File Explorer's right-click menus.\r\n- **Fewer crashes and hangs:** We fixed more than two dozen crashes and hangs across PowerToys, Settings, Command Palette, and individual utilities.\r\n- **Sturdier command-line tools:** Several of the PowerToys [command-line tools](https://learn.microsoft.com/windows/powertoys/command-line-tools) now report invalid options clearly instead of crashing.\r\n- **Better accessibility:** Settings and Shortcut Guide work better with the keyboard and screen readers.\r\n- **Updated foundations:** PowerToys moved to .NET 11, and more of the suite moved from WPF to WinUI 3.\r\n\r\nWe also worked through the issue backlog and closed hundreds of issues that were already fixed or no longer apply, so it's easier to see what's still open.\r\n\r\nPRs: [#52057](https://github.com/microsoft/PowerToys/pull/52057), [#51433](https://github.com/microsoft/PowerToys/pull/51433), [#51944](https://github.com/microsoft/PowerToys/pull/51944), [#52335](https://github.com/microsoft/PowerToys/pull/52335), [#50948](https://github.com/microsoft/PowerToys/pull/50948), and [#52054](https://github.com/microsoft/PowerToys/pull/52054) (Thanks, [@jiripolasek](https://github.com/jiripolasek), [@MarioHewardt](https://github.com/MarioHewardt), [@Alb11747](https://github.com/Alb11747), and [@snickler](https://github.com/snickler)!)\r\n\r\n## ⚡ Command Palette: improved file search, a tray menu, and a new Performance Monitor\r\n\r\n### Improved file search\r\n\r\nFinding fil",
+      "latest_version": "v0.103.3622",
+      "release_name": "Release v0.103.3622.0",
+      "release_date": "2026-12-29T08:26:51Z",
+      "release_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622",
+      "release_notes": "This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay refresh-rate control by default. See the [v0.103.3551 release notes](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551) for the full list of changes in PowerToys v0.103.\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | sha256 hash |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.103.3622.0-x64.exe][ptUserX64] | `F401C5FBE76AD0CAE0245748773B60F38C0018B258909E068B7BAE5064AFE3D8` |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.103.3622.0-arm64.exe][ptUserArm64] | `88F250CCC2780E9AD062AD4D1BC37F8EC08D1E550DF14F40F0A4FD58102B8EBD` |\r\n| Machine wide - x64 | [PowerToysSetup-0.103.3622.0-x64.exe][ptMachineX64] | `85FD478A7BFE3AA88106881A099EB59895242035DCBA013C0167475CF556B8F7` |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.103.3622.0-arm64.exe][ptMachineArm64] | `0D55902A84F15BBC375022B8DE6170E762B85744FD3B71D2C2F8493B8B86B5FC` |\r\n\r\n## Highlights\r\n\r\n### Mouse Without Borders\r\n\r\n- Fixes unhandled `COMException` and `UnauthorizedAccessException` crashes in `InputInjector` during startup and mouse movement by falling back to `SendInput`, preventing repeated TCP disconnect/reconnect loops, in [#51392](https://github.com/microsoft/PowerToys/pull/51392). Thanks, [@wandugu](https://github.com/wandugu)!\r\n- Resolves canonical target paths during named-pipe peer verification so Mouse Without Borders clipboard sharing and Settings IPC continue working when PowerToys or user profile directories reside under NTFS junctions or symlinks, in [#53114](https://github.com/microsoft/PowerToys/pull/53114).\r\n- Identifies the LocalSystem account using its well-known SID instead of the localized English `\"system\"` string, fixing service-mode launch and user resolution on non-English Windows installations, in [#53164](https://github.com/microsoft/PowerToys/pull/53164).\r\n\r\n### PowerDisplay\r\n\r\n- Disables refresh-rate control by default for newly discovered monitors and existing configurations without an explicit preference, while preserving explicit user opt-ins, in [#53035](https://github.com/microsoft/PowerToys/pull/53035).\r\n\r\n### Development\r\n\r\n- Hardens Mouse Without Borders Windows 11 Sandbox CI setup timeouts and idle-stub cleanup, in [#53206](https://github.com/microsoft/PowerToys/pull/53206).\r\n\r\n[ptUserX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe\r\n[ptUserArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-arm64.exe\r\n[ptMachineX64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-x64.exe\r\n[ptMachineArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-arm64.exe\r\n",
       "platforms": [
         "windows"
       ],
@@ -182,36 +182,36 @@
         "android": [],
         "windows": [
           {
-            "name": "PowerToysSetup-0.103.3551.0-arm64.exe",
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe",
-            "size": 309326536,
-            "download_count": 8691,
+            "name": "PowerToysSetup-0.103.3622.0-arm64.exe",
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-arm64.exe",
+            "size": 309389624,
+            "download_count": 899,
             "content_type": "application/x-msdownload",
-            "updated_at": "2026-12-21T13:06:34Z"
+            "updated_at": "2026-12-29T06:49:44Z"
           },
           {
-            "name": "PowerToysSetup-0.103.3551.0-x64.exe",
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe",
-            "size": 315738496,
-            "download_count": 552088,
+            "name": "PowerToysSetup-0.103.3622.0-x64.exe",
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysSetup-0.103.3622.0-x64.exe",
+            "size": 315723880,
+            "download_count": 32975,
             "content_type": "application/x-msdownload",
-            "updated_at": "2026-12-21T13:06:31Z"
+            "updated_at": "2026-12-29T06:50:05Z"
           },
           {
-            "name": "PowerToysUserSetup-0.103.3551.0-arm64.exe",
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe",
-            "size": 309280656,
-            "download_count": 49963,
+            "name": "PowerToysUserSetup-0.103.3622.0-arm64.exe",
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-arm64.exe",
+            "size": 309351624,
+            "download_count": 4212,
             "content_type": "application/x-msdownload",
-            "updated_at": "2026-12-21T13:06:30Z"
+            "updated_at": "2026-12-29T06:49:35Z"
           },
           {
-            "name": "PowerToysUserSetup-0.103.3551.0-x64.exe",
-            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe",
-            "size": 315693640,
-            "download_count": 918266,
+            "name": "PowerToysUserSetup-0.103.3622.0-x64.exe",
+            "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3622/PowerToysUserSetup-0.103.3622.0-x64.exe",
+            "size": 315682184,
+            "download_count": 46085,
             "content_type": "application/x-msdownload",
-            "updated_at": "2026-12-21T13:06:31Z"
+            "updated_at": "2026-12-29T06:49:44Z"
           }
         ]
       }
@@ -228,10 +228,10 @@
       "icon": "https://avatars.githubusercontent.com/u/71636191?v=4",
       "author": "rustdesk",
       "author_url": "https://github.com/rustdesk",
-      "stars": 138201,
-      "forks": 22861,
+      "stars": 138369,
+      "forks": 22896,
       "watchers": 716,
-      "open_issues": 305,
+      "open_issues": 315,
       "language": "Rust",
       "topics": [
         "android",
@@ -257,8 +257,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2020-09-28T15:36:08Z",
-      "updated_at": "2026-12-29T01:24:17Z",
-      "pushed_at": "2026-12-29T01:07:19Z",
+      "updated_at": "2026-12-29T14:35:45Z",
+      "pushed_at": "2026-12-29T14:04:35Z",
       "archived": false,
       "latest_version": "1.5.5",
       "release_name": "1.5.5",
@@ -275,7 +275,7 @@
             "name": "rustdesk-1.5.5-aarch64-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64-signed.apk",
             "size": 29335738,
-            "download_count": 183136,
+            "download_count": 187994,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:20:31Z"
           },
@@ -283,7 +283,7 @@
             "name": "rustdesk-1.5.5-armv7-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-signed.apk",
             "size": 27734210,
-            "download_count": 29061,
+            "download_count": 29784,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:20:00Z"
           },
@@ -291,7 +291,7 @@
             "name": "rustdesk-1.5.5-universal-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-universal-signed.apk",
             "size": 79135486,
-            "download_count": 192757,
+            "download_count": 197907,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:32:27Z"
           },
@@ -299,7 +299,7 @@
             "name": "rustdesk-1.5.5-x86_64-signed.apk",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-signed.apk",
             "size": 28860590,
-            "download_count": 4270,
+            "download_count": 4397,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-08T12:18:29Z"
           }
@@ -309,7 +309,7 @@
             "name": "rustdesk-1.5.5-aarch64.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe",
             "size": 24368152,
-            "download_count": 32351,
+            "download_count": 33320,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:44Z"
           },
@@ -317,7 +317,7 @@
             "name": "rustdesk-1.5.5-aarch64.msi",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi",
             "size": 24977408,
-            "download_count": 14541,
+            "download_count": 14978,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           },
@@ -325,7 +325,7 @@
             "name": "rustdesk-1.5.5-x86-sciter.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe",
             "size": 13773848,
-            "download_count": 88392,
+            "download_count": 90960,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:44Z"
           },
@@ -333,7 +333,7 @@
             "name": "rustdesk-1.5.5-x86_64.exe",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
             "size": 26389016,
-            "download_count": 1824469,
+            "download_count": 1877548,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           },
@@ -341,7 +341,7 @@
             "name": "rustdesk-1.5.5-x86_64.msi",
             "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi",
             "size": 26865664,
-            "download_count": 755151,
+            "download_count": 777141,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-08T13:12:45Z"
           }
@@ -360,10 +360,10 @@
       "icon": "https://avatars.githubusercontent.com/u/6318500?v=4",
       "author": "godotengine",
       "author_url": "https://github.com/godotengine",
-      "stars": 123100,
-      "forks": 28179,
+      "stars": 123160,
+      "forks": 28195,
       "watchers": 1611,
-      "open_issues": 19402,
+      "open_issues": 19412,
       "language": "C++",
       "topics": [
         "game-development",
@@ -377,7 +377,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2014-01-04T16:05:36Z",
-      "updated_at": "2026-12-29T00:33:40Z",
+      "updated_at": "2026-12-29T14:40:37Z",
       "pushed_at": "2026-12-27T14:14:55Z",
       "archived": false,
       "latest_version": "4.8-stable",
@@ -394,7 +394,7 @@
             "name": "Godot_v4.8-stable_android_debug.perfetto.apk",
             "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_debug.perfetto.apk",
             "size": 124073360,
-            "download_count": 781,
+            "download_count": 801,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-10T19:17:58Z"
           },
@@ -402,7 +402,7 @@
             "name": "Godot_v4.8-stable_android_editor.apk",
             "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
             "size": 627086184,
-            "download_count": 11754,
+            "download_count": 12071,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-10T19:19:55Z"
           },
@@ -410,7 +410,7 @@
             "name": "Godot_v4.8-stable_android_editor_horizonos.apk",
             "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_horizonos.apk",
             "size": 146228037,
-            "download_count": 2798,
+            "download_count": 2873,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-10T19:18:06Z"
           },
@@ -418,7 +418,7 @@
             "name": "Godot_v4.8-stable_android_editor_picoos.apk",
             "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor_picoos.apk",
             "size": 153656790,
-            "download_count": 2758,
+            "download_count": 2832,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-10T19:18:37Z"
           },
@@ -426,7 +426,7 @@
             "name": "Godot_v4.8-stable_android_release.perfetto.apk",
             "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_release.perfetto.apk",
             "size": 105418905,
-            "download_count": 2826,
+            "download_count": 2903,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-10T19:18:15Z"
           }
@@ -446,10 +446,10 @@
       "icon": "https://avatars.githubusercontent.com/u/120677616?v=4",
       "author": "localsend",
       "author_url": "https://github.com/localsend",
-      "stars": 106985,
-      "forks": 6305,
-      "watchers": 432,
-      "open_issues": 1223,
+      "stars": 107147,
+      "forks": 6315,
+      "watchers": 430,
+      "open_issues": 1230,
       "language": "Dart",
       "topics": [
         "dart",
@@ -460,7 +460,7 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "created_at": "2022-12-16T00:46:07Z",
-      "updated_at": "2026-12-29T01:33:45Z",
+      "updated_at": "2026-12-29T14:35:57Z",
       "pushed_at": "2026-12-25T20:56:49Z",
       "archived": false,
       "latest_version": "v1.19.1",
@@ -478,7 +478,7 @@
             "name": "LocalSend-1.19.1-android-arm32v7.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk",
             "size": 39654267,
-            "download_count": 17784,
+            "download_count": 18563,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:35:57Z"
           },
@@ -486,7 +486,7 @@
             "name": "LocalSend-1.19.1-android-arm64v8.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
             "size": 46890169,
-            "download_count": 125867,
+            "download_count": 129672,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:36:00Z"
           },
@@ -494,7 +494,7 @@
             "name": "LocalSend-1.19.1-android-google-play.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk",
             "size": 129141027,
-            "download_count": 16537,
+            "download_count": 17058,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T20:55:33Z"
           },
@@ -502,7 +502,7 @@
             "name": "LocalSend-1.19.1-android-x64.apk",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk",
             "size": 49180014,
-            "download_count": 5398,
+            "download_count": 5617,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-11T15:36:03Z"
           }
@@ -512,7 +512,7 @@
             "name": "LocalSend-1.19.1-windows-x86-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
             "size": 19942288,
-            "download_count": 358371,
+            "download_count": 375819,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:34Z"
           },
@@ -520,7 +520,7 @@
             "name": "LocalSend-CLI-1.19.1-windows-arm-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe",
             "size": 8377568,
-            "download_count": 1979,
+            "download_count": 2058,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:46Z"
           },
@@ -528,7 +528,7 @@
             "name": "LocalSend-CLI-1.19.1-windows-x86-64.exe",
             "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-x86-64.exe",
             "size": 9809640,
-            "download_count": 7436,
+            "download_count": 7734,
             "content_type": "application/vnd.microsoft.portable-executable",
             "updated_at": "2026-12-11T15:36:44Z"
           }
@@ -547,10 +547,10 @@
       "icon": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "author": "microsoft",
       "author_url": "https://github.com/microsoft",
-      "stars": 105802,
-      "forks": 9814,
-      "watchers": 1444,
-      "open_issues": 1808,
+      "stars": 105799,
+      "forks": 9818,
+      "watchers": 1442,
+      "open_issues": 1810,
       "language": "C++",
       "topics": [
         "cmd",
@@ -568,8 +568,8 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2017-08-11T18:38:22Z",
-      "updated_at": "2026-12-29T01:07:38Z",
-      "pushed_at": "2026-12-26T03:04:20Z",
+      "updated_at": "2026-12-29T13:41:46Z",
+      "pushed_at": "2026-12-29T03:04:20Z",
       "archived": false,
       "latest_version": "v1.25.3551.0",
       "release_name": "Windows Terminal v1.25.3551.0",
@@ -586,7 +586,7 @@
             "name": "Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
             "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
             "size": 23815669,
-            "download_count": 566448,
+            "download_count": 620654,
             "content_type": "application/zip",
             "updated_at": "2026-12-22T15:33:11Z"
           }
@@ -605,10 +605,10 @@
       "icon": "https://avatars.githubusercontent.com/u/6471485?v=4",
       "author": "neovim",
       "author_url": "https://github.com/neovim",
-      "stars": 104637,
-      "forks": 7416,
-      "watchers": 1109,
-      "open_issues": 2049,
+      "stars": 104644,
+      "forks": 7418,
+      "watchers": 1102,
+      "open_issues": 2045,
       "language": "Vim Script",
       "topics": [
         "api",
@@ -622,8 +622,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2014-01-31T13:39:22Z",
-      "updated_at": "2026-12-29T01:25:15Z",
-      "pushed_at": "2026-12-29T01:31:50Z",
+      "updated_at": "2026-12-29T13:41:25Z",
+      "pushed_at": "2026-12-29T14:40:13Z",
       "archived": false,
       "latest_version": "v0.13.0",
       "release_name": "Nvim v0.13.0",
@@ -640,7 +640,7 @@
             "name": "nvim-win-arm64.msi",
             "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win-arm64.msi",
             "size": 13491160,
-            "download_count": 1623,
+            "download_count": 1657,
             "content_type": "application/x-msi",
             "updated_at": "2026-12-09T17:42:00Z"
           },
@@ -648,7 +648,7 @@
             "name": "nvim-win64.msi",
             "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.msi",
             "size": 12942297,
-            "download_count": 36240,
+            "download_count": 36989,
             "content_type": "application/x-msi",
             "updated_at": "2026-12-09T17:42:00Z"
           }
@@ -667,10 +667,10 @@
       "icon": "https://avatars.githubusercontent.com/u/79345384?v=4",
       "author": "zed-industries",
       "author_url": "https://github.com/zed-industries",
-      "stars": 97764,
-      "forks": 12280,
+      "stars": 97817,
+      "forks": 12289,
       "watchers": 326,
-      "open_issues": 2874,
+      "open_issues": 2886,
       "language": "Rust",
       "topics": [
         "gpui",
@@ -681,8 +681,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2021-02-20T03:01:06Z",
-      "updated_at": "2026-12-29T01:32:37Z",
-      "pushed_at": "2026-12-29T01:26:37Z",
+      "updated_at": "2026-12-29T14:27:40Z",
+      "pushed_at": "2026-12-29T02:43:49Z",
       "archived": false,
       "latest_version": "v1.33.0",
       "release_name": "v1.33.0",
@@ -699,7 +699,7 @@
             "name": "Zed-aarch64.exe",
             "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe",
             "size": 62748832,
-            "download_count": 3575,
+            "download_count": 3707,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-16T15:59:02Z"
           },
@@ -707,7 +707,7 @@
             "name": "Zed-x86_64.exe",
             "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe",
             "size": 71222488,
-            "download_count": 221713,
+            "download_count": 229365,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-16T15:59:02Z"
           }
@@ -726,10 +726,10 @@
       "icon": "https://avatars.githubusercontent.com/u/7725691?v=4",
       "author": "obsproject",
       "author_url": "https://github.com/obsproject",
-      "stars": 81904,
-      "forks": 11753,
+      "stars": 81948,
+      "forks": 11760,
       "watchers": 1641,
-      "open_issues": 1225,
+      "open_issues": 1226,
       "language": "C",
       "topics": [
         "c",
@@ -747,7 +747,7 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2013-10-01T02:40:31Z",
-      "updated_at": "2026-12-29T01:16:51Z",
+      "updated_at": "2026-12-29T14:18:57Z",
       "pushed_at": "2026-12-24T23:48:12Z",
       "archived": false,
       "latest_version": "33.0.3",
@@ -765,7 +765,7 @@
             "name": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
             "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
             "size": 193809816,
-            "download_count": 750798,
+            "download_count": 759467,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-11-22T01:53:29Z"
           }
@@ -784,10 +784,10 @@
       "icon": "https://avatars.githubusercontent.com/u/161476?v=4",
       "author": "Eugeny",
       "author_url": "https://github.com/Eugeny",
-      "stars": 76002,
+      "stars": 76008,
       "forks": 4415,
       "watchers": 443,
-      "open_issues": 2825,
+      "open_issues": 2824,
       "language": "TypeScript",
       "topics": [
         "serial",
@@ -799,7 +799,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2016-12-23T09:06:10Z",
-      "updated_at": "2026-12-29T01:04:27Z",
+      "updated_at": "2026-12-29T14:30:10Z",
       "pushed_at": "2026-12-23T20:29:12Z",
       "archived": false,
       "latest_version": "v1.0.238",
@@ -817,7 +817,7 @@
             "name": "tabby-1.0.238-setup-arm64.exe",
             "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-arm64.exe",
             "size": 150590024,
-            "download_count": 12305,
+            "download_count": 12375,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-06T20:46:46Z"
           },
@@ -825,7 +825,7 @@
             "name": "tabby-1.0.238-setup-x64.exe",
             "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-x64.exe",
             "size": 169744184,
-            "download_count": 142172,
+            "download_count": 143233,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-06T20:50:48Z"
           }
@@ -844,10 +844,10 @@
       "icon": "https://avatars.githubusercontent.com/u/32987599?v=4",
       "author": "jamiepine",
       "author_url": "https://github.com/jamiepine",
-      "stars": 63977,
-      "forks": 8137,
+      "stars": 64030,
+      "forks": 8140,
       "watchers": 267,
-      "open_issues": 535,
+      "open_issues": 536,
       "language": "Python",
       "topics": [
         "ai",
@@ -862,7 +862,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2026-01-25T12:27:03Z",
-      "updated_at": "2026-12-29T01:30:17Z",
+      "updated_at": "2026-12-29T14:37:52Z",
       "pushed_at": "2026-12-16T05:30:15Z",
       "archived": false,
       "latest_version": "v0.7.3",
@@ -880,7 +880,7 @@
             "name": "Voicebox_0.7.3_x64-setup.exe",
             "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.exe",
             "size": 566493514,
-            "download_count": 12781,
+            "download_count": 13490,
             "content_type": "application/zip",
             "updated_at": "2026-12-10T23:21:30Z"
           },
@@ -888,7 +888,7 @@
             "name": "Voicebox_0.7.3_x64_en-US.msi",
             "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64_en-US.msi",
             "size": 566636544,
-            "download_count": 50432,
+            "download_count": 52982,
             "content_type": "application/zip",
             "updated_at": "2026-12-10T23:20:54Z"
           }
@@ -907,10 +907,10 @@
       "icon": "https://avatars.githubusercontent.com/u/1285584?v=4",
       "author": "laurent22",
       "author_url": "https://github.com/laurent22",
-      "stars": 57871,
-      "forks": 6616,
-      "watchers": 540,
-      "open_issues": 684,
+      "stars": 57878,
+      "forks": 6618,
+      "watchers": 538,
+      "open_issues": 687,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -935,8 +935,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2017-01-16T21:49:41Z",
-      "updated_at": "2026-12-29T01:26:28Z",
-      "pushed_at": "2026-12-28T11:29:08Z",
+      "updated_at": "2026-12-29T14:35:16Z",
+      "pushed_at": "2026-12-29T10:33:31Z",
       "archived": false,
       "latest_version": "v3.7.27",
       "release_name": "v3.7.27",
@@ -953,7 +953,7 @@
             "name": "Joplin-Setup-3.7.27.exe",
             "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe",
             "size": 368936880,
-            "download_count": 70803,
+            "download_count": 73808,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:31Z"
           },
@@ -961,7 +961,7 @@
             "name": "JoplinPortable.exe",
             "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe",
             "size": 368708224,
-            "download_count": 3198,
+            "download_count": 3331,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-20T10:25:28Z"
           }
@@ -980,8 +980,8 @@
       "icon": "https://avatars.githubusercontent.com/u/112148288?v=4",
       "author": "upscayl",
       "author_url": "https://github.com/upscayl",
-      "stars": 55153,
-      "forks": 2955,
+      "stars": 55196,
+      "forks": 2959,
       "watchers": 234,
       "open_issues": 67,
       "language": "TypeScript",
@@ -1001,7 +1001,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2022-07-30T17:19:20Z",
-      "updated_at": "2026-12-29T01:07:58Z",
+      "updated_at": "2026-12-29T14:30:55Z",
       "pushed_at": "2026-12-28T03:20:20Z",
       "archived": false,
       "latest_version": "v2.15.0",
@@ -1019,7 +1019,7 @@
             "name": "upscayl-2.15.0-win.exe",
             "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe",
             "size": 260912662,
-            "download_count": 12163056,
+            "download_count": 12171421,
             "content_type": "application/x-msdownload",
             "updated_at": "2025-01-17T17:22:48Z"
           }
@@ -1038,10 +1038,10 @@
       "icon": "https://avatars.githubusercontent.com/u/187777663?v=4",
       "author": "CherryHQ",
       "author_url": "https://github.com/CherryHQ",
-      "stars": 54909,
-      "forks": 5485,
-      "watchers": 207,
-      "open_issues": 4198,
+      "stars": 54940,
+      "forks": 5495,
+      "watchers": 206,
+      "open_issues": 4291,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1061,8 +1061,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2024-05-24T01:56:26Z",
-      "updated_at": "2026-12-29T01:26:40Z",
-      "pushed_at": "2026-12-29T01:32:30Z",
+      "updated_at": "2026-12-29T14:19:31Z",
+      "pushed_at": "2026-12-29T14:31:40Z",
       "archived": false,
       "latest_version": "v2.2.12",
       "release_name": "v2.2.12",
@@ -1079,7 +1079,7 @@
             "name": "Cherry-Studio-2.2.12-win-arm64-portable.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-portable.exe",
             "size": 299323064,
-            "download_count": 259,
+            "download_count": 302,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:38:09Z"
           },
@@ -1087,7 +1087,7 @@
             "name": "Cherry-Studio-2.2.12-win-arm64-setup.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-setup.exe",
             "size": 299697576,
-            "download_count": 496,
+            "download_count": 625,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:37:56Z"
           },
@@ -1095,7 +1095,7 @@
             "name": "Cherry-Studio-2.2.12-win-x64-portable.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-portable.exe",
             "size": 324353328,
-            "download_count": 3342,
+            "download_count": 4020,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:37:59Z"
           },
@@ -1103,7 +1103,7 @@
             "name": "Cherry-Studio-2.2.12-win-x64-setup.exe",
             "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe",
             "size": 324728208,
-            "download_count": 22968,
+            "download_count": 34044,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-25T12:37:57Z"
           }
@@ -1122,10 +1122,10 @@
       "icon": "https://avatars.githubusercontent.com/u/34743864?v=4",
       "author": "dbeaver",
       "author_url": "https://github.com/dbeaver",
-      "stars": 52833,
-      "forks": 4533,
+      "stars": 52839,
+      "forks": 4532,
       "watchers": 547,
-      "open_issues": 3240,
+      "open_issues": 3244,
       "language": "Java",
       "topics": [
         "ai",
@@ -1150,8 +1150,8 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "created_at": "2015-10-21T08:26:28Z",
-      "updated_at": "2026-12-29T00:47:26Z",
-      "pushed_at": "2026-12-29T00:19:56Z",
+      "updated_at": "2026-12-29T12:05:09Z",
+      "pushed_at": "2026-12-29T14:41:41Z",
       "archived": false,
       "latest_version": "26.3.1",
       "release_name": "26.3.1",
@@ -1168,7 +1168,7 @@
             "name": "dbeaver-ce-26.3.1-windows-aarch64.exe",
             "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.exe",
             "size": 115123112,
-            "download_count": 3498,
+            "download_count": 3776,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T18:46:01Z"
           },
@@ -1176,7 +1176,7 @@
             "name": "dbeaver-ce-26.3.1-windows-x86_64.exe",
             "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
             "size": 119845168,
-            "download_count": 189733,
+            "download_count": 205790,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T18:46:08Z"
           }
@@ -1195,10 +1195,10 @@
       "icon": "https://avatars.githubusercontent.com/u/263316120?v=4",
       "author": "team-spotube",
       "author_url": "https://github.com/team-spotube",
-      "stars": 51622,
-      "forks": 2495,
+      "stars": 51624,
+      "forks": 2492,
       "watchers": 288,
-      "open_issues": 480,
+      "open_issues": 482,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1220,7 +1220,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2021-02-14T03:17:58Z",
-      "updated_at": "2026-12-29T01:31:23Z",
+      "updated_at": "2026-12-29T14:27:53Z",
       "pushed_at": "2026-12-27T10:13:25Z",
       "archived": false,
       "latest_version": "v6.3.0",
@@ -1238,7 +1238,7 @@
             "name": "Spotube-android-all-arch.apk",
             "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk",
             "size": 98132986,
-            "download_count": 18118,
+            "download_count": 20166,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-25T16:42:15Z"
           }
@@ -1248,7 +1248,7 @@
             "name": "Spotube-windows-x86_64-setup.exe",
             "url": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-windows-x86_64-setup.exe",
             "size": 57511788,
-            "download_count": 4107,
+            "download_count": 4705,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-25T16:42:17Z"
           }
@@ -1267,10 +1267,10 @@
       "icon": "https://avatars.githubusercontent.com/u/114530840?v=4",
       "author": "usebruno",
       "author_url": "https://github.com/usebruno",
-      "stars": 49056,
-      "forks": 3312,
+      "stars": 49074,
+      "forks": 3318,
       "watchers": 106,
-      "open_issues": 2058,
+      "open_issues": 2070,
       "language": "JavaScript",
       "topics": [
         "api-client",
@@ -1291,8 +1291,8 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2022-09-27T20:51:45Z",
-      "updated_at": "2026-12-29T01:17:18Z",
-      "pushed_at": "2026-12-28T23:03:42Z",
+      "updated_at": "2026-12-29T14:17:06Z",
+      "pushed_at": "2026-12-29T14:37:08Z",
       "archived": false,
       "latest_version": "v4.4.0",
       "release_name": "v4.4.0",
@@ -1309,7 +1309,7 @@
             "name": "bruno_4.4.0_arm64_win.exe",
             "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.exe",
             "size": 145312152,
-            "download_count": 2768,
+            "download_count": 2821,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-24T17:36:10Z"
           },
@@ -1317,7 +1317,7 @@
             "name": "bruno_4.4.0_arm64_win.msi",
             "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.msi",
             "size": 153071616,
-            "download_count": 1812,
+            "download_count": 1836,
             "content_type": "application/x-msi",
             "updated_at": "2026-11-24T17:36:11Z"
           },
@@ -1325,7 +1325,7 @@
             "name": "bruno_4.4.0_x64_win.exe",
             "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.exe",
             "size": 149932640,
-            "download_count": 505818,
+            "download_count": 511664,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-24T17:36:17Z"
           },
@@ -1333,7 +1333,7 @@
             "name": "bruno_4.4.0_x64_win.msi",
             "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi",
             "size": 157818880,
-            "download_count": 16232,
+            "download_count": 16347,
             "content_type": "application/x-msi",
             "updated_at": "2026-11-24T17:36:20Z"
           }
@@ -1352,10 +1352,10 @@
       "icon": "https://avatars.githubusercontent.com/u/70468694?v=4",
       "author": "siyuan-note",
       "author_url": "https://github.com/siyuan-note",
-      "stars": 47886,
-      "forks": 3194,
+      "stars": 47900,
+      "forks": 3197,
       "watchers": 177,
-      "open_issues": 14,
+      "open_issues": 7,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -1372,8 +1372,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2020-08-30T09:21:35Z",
-      "updated_at": "2026-12-28T23:53:17Z",
-      "pushed_at": "2026-12-28T15:35:03Z",
+      "updated_at": "2026-12-29T11:04:54Z",
+      "pushed_at": "2026-12-29T14:23:15Z",
       "archived": false,
       "latest_version": "v3.9.1",
       "release_name": "v3.9.1",
@@ -1390,7 +1390,7 @@
             "name": "siyuan-3.9.1.apk",
             "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1.apk",
             "size": 130913571,
-            "download_count": 1571,
+            "download_count": 1708,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:53:57Z"
           }
@@ -1400,7 +1400,7 @@
             "name": "siyuan-3.9.1-win-arm64.exe",
             "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win-arm64.exe",
             "size": 238585304,
-            "download_count": 526,
+            "download_count": 572,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T16:51:24Z"
           },
@@ -1408,7 +1408,7 @@
             "name": "siyuan-3.9.1-win.exe",
             "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win.exe",
             "size": 249340896,
-            "download_count": 16161,
+            "download_count": 17712,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T16:52:52Z"
           }
@@ -1427,10 +1427,10 @@
       "icon": "https://avatars.githubusercontent.com/u/3044?v=4",
       "author": "jgm",
       "author_url": "https://github.com/jgm",
-      "stars": 47433,
-      "forks": 4097,
+      "stars": 47441,
+      "forks": 4098,
       "watchers": 525,
-      "open_issues": 1081,
+      "open_issues": 1085,
       "language": "Haskell",
       "topics": [
         "commonmark",
@@ -1446,8 +1446,8 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2010-03-20T20:34:23Z",
-      "updated_at": "2026-12-29T00:03:33Z",
-      "pushed_at": "2026-12-28T15:59:13Z",
+      "updated_at": "2026-12-29T11:40:22Z",
+      "pushed_at": "2026-12-29T07:53:19Z",
       "archived": false,
       "latest_version": "3.15",
       "release_name": "pandoc 3.15",
@@ -1464,7 +1464,7 @@
             "name": "pandoc-3.15-windows-x86_64.msi",
             "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.msi",
             "size": 45932544,
-            "download_count": 81418,
+            "download_count": 84953,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-17T07:25:53Z"
           }
@@ -1483,10 +1483,10 @@
       "icon": "https://avatars.githubusercontent.com/u/102363196?v=4",
       "author": "janhq",
       "author_url": "https://github.com/janhq",
-      "stars": 46941,
-      "forks": 3389,
+      "stars": 46943,
+      "forks": 3392,
       "watchers": 233,
-      "open_issues": 663,
+      "open_issues": 664,
       "language": "Rust",
       "topics": [
         "chatgpt",
@@ -1501,7 +1501,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2023-08-17T02:17:10Z",
-      "updated_at": "2026-12-28T23:53:10Z",
+      "updated_at": "2026-12-29T14:06:54Z",
       "pushed_at": "2026-12-28T08:36:23Z",
       "archived": false,
       "latest_version": "v0.8.8",
@@ -1519,7 +1519,7 @@
             "name": "Jan_0.8.8_arm64-setup.exe",
             "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_arm64-setup.exe",
             "size": 335580368,
-            "download_count": 4803,
+            "download_count": 4833,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-27T02:23:05Z"
           },
@@ -1527,7 +1527,7 @@
             "name": "Jan_0.8.8_x64-setup.exe",
             "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe",
             "size": 571697752,
-            "download_count": 146150,
+            "download_count": 147398,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-27T03:21:44Z"
           }
@@ -1546,10 +1546,10 @@
       "icon": "https://avatars.githubusercontent.com/u/63385289?v=4",
       "author": "logseq",
       "author_url": "https://github.com/logseq",
-      "stars": 46113,
-      "forks": 2944,
-      "watchers": 298,
-      "open_issues": 948,
+      "stars": 46115,
+      "forks": 2945,
+      "watchers": 296,
+      "open_issues": 949,
       "language": "Clojure",
       "topics": [
         "clojure",
@@ -1567,8 +1567,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2020-05-23T00:06:06Z",
-      "updated_at": "2026-12-29T01:30:44Z",
-      "pushed_at": "2026-12-29T01:25:19Z",
+      "updated_at": "2026-12-29T13:41:28Z",
+      "pushed_at": "2026-12-29T14:39:46Z",
       "archived": false,
       "latest_version": "2.0.4",
       "release_name": "Desktop APP 2.0.4 (Beta Testing)",
@@ -1585,7 +1585,7 @@
             "name": "Logseq-android-2.0.4.apk",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-android-2.0.4.apk",
             "size": 44604059,
-            "download_count": 73181,
+            "download_count": 74533,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-04T14:50:24Z"
           }
@@ -1595,7 +1595,7 @@
             "name": "Logseq-win-arm64-2.0.4-nsis.exe",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-arm64-2.0.4-nsis.exe",
             "size": 151987768,
-            "download_count": 1125,
+            "download_count": 1150,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-04T14:50:27Z"
           },
@@ -1603,7 +1603,7 @@
             "name": "Logseq-win-x64-2.0.4-nsis.exe",
             "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe",
             "size": 156858056,
-            "download_count": 31511,
+            "download_count": 31975,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-04T14:50:28Z"
           }
@@ -1622,10 +1622,10 @@
       "icon": "https://avatars.githubusercontent.com/u/2131270?v=4",
       "author": "qbittorrent",
       "author_url": "https://github.com/qbittorrent",
-      "stars": 43224,
-      "forks": 5137,
+      "stars": 43239,
+      "forks": 5139,
       "watchers": 430,
-      "open_issues": 2839,
+      "open_issues": 2844,
       "language": "C++",
       "topics": [
         "bittorrent",
@@ -1638,7 +1638,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2012-02-04T09:37:46Z",
-      "updated_at": "2026-12-29T00:35:41Z",
+      "updated_at": "2026-12-29T14:21:49Z",
       "pushed_at": "2026-12-28T13:18:53Z",
       "archived": false,
       "latest_version": "release-5.3.2",
@@ -1656,7 +1656,7 @@
             "name": "qbittorrent_5.3.2_lt12_x64_setup.exe",
             "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_lt12_x64_setup.exe",
             "size": 43725242,
-            "download_count": 7093,
+            "download_count": 7637,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T19:56:57Z"
           },
@@ -1664,7 +1664,7 @@
             "name": "qbittorrent_5.3.2_x64_setup.exe",
             "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_x64_setup.exe",
             "size": 50744180,
-            "download_count": 41165,
+            "download_count": 45862,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-24T19:57:16Z"
           }
@@ -1683,10 +1683,10 @@
       "icon": "https://avatars.githubusercontent.com/u/5548736?v=4",
       "author": "ShareX",
       "author_url": "https://github.com/ShareX",
-      "stars": 42794,
+      "stars": 42815,
       "forks": 4205,
       "watchers": 554,
-      "open_issues": 443,
+      "open_issues": 446,
       "language": "C#",
       "topics": [
         "avalonia",
@@ -1713,7 +1713,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2013-10-08T23:32:10Z",
-      "updated_at": "2026-12-29T00:40:32Z",
+      "updated_at": "2026-12-29T14:20:28Z",
       "pushed_at": "2026-12-28T23:25:24Z",
       "archived": false,
       "latest_version": "v22.5.0",
@@ -1731,7 +1731,7 @@
             "name": "ShareX-22.5.0-setup-x64.exe",
             "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
             "size": 168213936,
-            "download_count": 707099,
+            "download_count": 715310,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-11-26T18:26:26Z"
           }
@@ -1750,10 +1750,10 @@
       "icon": "https://avatars.githubusercontent.com/u/22159318?v=4",
       "author": "TeamNewPipe",
       "author_url": "https://github.com/TeamNewPipe",
-      "stars": 41691,
-      "forks": 4174,
-      "watchers": 624,
-      "open_issues": 1455,
+      "stars": 41700,
+      "forks": 4177,
+      "watchers": 625,
+      "open_issues": 1458,
       "language": "Java",
       "topics": [
         "4k",
@@ -1771,8 +1771,8 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2015-09-03T23:39:26Z",
-      "updated_at": "2026-12-28T22:44:35Z",
-      "pushed_at": "2026-12-28T20:43:06Z",
+      "updated_at": "2026-12-29T14:34:10Z",
+      "pushed_at": "2026-12-29T14:40:48Z",
       "archived": false,
       "latest_version": "v0.29.3",
       "release_name": "v0.29.3",
@@ -1788,7 +1788,7 @@
             "name": "NewPipe_v0.29.3.apk",
             "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
             "size": 16980865,
-            "download_count": 163404,
+            "download_count": 165031,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-11-10T09:52:01Z"
           },
@@ -1796,7 +1796,7 @@
             "name": "NewPipe_v0.29.3_apksigner31.apk",
             "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3_apksigner31.apk",
             "size": 16980865,
-            "download_count": 9742,
+            "download_count": 9894,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-11-14T20:19:57Z"
           }
@@ -1816,7 +1816,7 @@
       "icon": "https://avatars.githubusercontent.com/u/1206968?v=4",
       "author": "pbatard",
       "author_url": "https://github.com/pbatard",
-      "stars": 38871,
+      "stars": 38881,
       "forks": 3247,
       "watchers": 622,
       "open_issues": 14,
@@ -1846,7 +1846,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2011-11-19T19:12:05Z",
-      "updated_at": "2026-12-29T01:28:18Z",
+      "updated_at": "2026-12-29T13:58:10Z",
       "pushed_at": "2026-12-27T17:43:26Z",
       "archived": false,
       "latest_version": "v4.16",
@@ -1864,7 +1864,7 @@
             "name": "rufus-4.16.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
             "size": 1985016,
-            "download_count": 3335967,
+            "download_count": 3379134,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:02:37Z"
           },
@@ -1872,7 +1872,7 @@
             "name": "rufus-4.16_arm64.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe",
             "size": 5490168,
-            "download_count": 171760,
+            "download_count": 174220,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:02:39Z"
           },
@@ -1880,7 +1880,7 @@
             "name": "rufus-4.16_x86.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe",
             "size": 1929720,
-            "download_count": 258179,
+            "download_count": 261562,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:02:40Z"
           },
@@ -1888,7 +1888,7 @@
             "name": "rufus-4.16p.exe",
             "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16p.exe",
             "size": 1985016,
-            "download_count": 1230871,
+            "download_count": 1248003,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-17T13:03:06Z"
           }
@@ -1907,9 +1907,9 @@
       "icon": "https://avatars.githubusercontent.com/u/40338071?v=4",
       "author": "VSCodium",
       "author_url": "https://github.com/VSCodium",
-      "stars": 34641,
-      "forks": 1975,
-      "watchers": 237,
+      "stars": 34646,
+      "forks": 1977,
+      "watchers": 238,
       "open_issues": 152,
       "language": "Shell",
       "topics": [
@@ -1922,7 +1922,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2018-08-13T14:26:58Z",
-      "updated_at": "2026-12-29T00:59:06Z",
+      "updated_at": "2026-12-29T13:49:27Z",
       "pushed_at": "2026-12-17T00:28:41Z",
       "archived": false,
       "latest_version": "1.143.17232",
@@ -1940,7 +1940,7 @@
             "name": "VSCodium-x64-1.143.17232.msi",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-1.143.17232.msi",
             "size": 186118144,
-            "download_count": 37815,
+            "download_count": 38111,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-28T10:09:19Z"
           },
@@ -1948,7 +1948,7 @@
             "name": "VSCodium-x64-updates-disabled-1.143.17232.msi",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-updates-disabled-1.143.17232.msi",
             "size": 186118144,
-            "download_count": 5218,
+            "download_count": 5249,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-28T10:09:27Z"
           },
@@ -1956,7 +1956,7 @@
             "name": "VSCodiumSetup-arm64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-arm64-1.143.17232.exe",
             "size": 154985064,
-            "download_count": 3531,
+            "download_count": 3559,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:15:46Z"
           },
@@ -1964,7 +1964,7 @@
             "name": "VSCodiumSetup-x64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe",
             "size": 164378472,
-            "download_count": 104025,
+            "download_count": 104663,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:09:35Z"
           },
@@ -1972,7 +1972,7 @@
             "name": "VSCodiumUserSetup-arm64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-arm64-1.143.17232.exe",
             "size": 154985408,
-            "download_count": 4433,
+            "download_count": 4455,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:15:53Z"
           },
@@ -1980,7 +1980,7 @@
             "name": "VSCodiumUserSetup-x64-1.143.17232.exe",
             "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
             "size": 164378936,
-            "download_count": 151606,
+            "download_count": 152349,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-10-28T10:09:41Z"
           }
@@ -1999,10 +1999,10 @@
       "icon": "https://avatars.githubusercontent.com/u/6113871?v=4",
       "author": "telegramdesktop",
       "author_url": "https://github.com/telegramdesktop",
-      "stars": 34067,
-      "forks": 8031,
-      "watchers": 969,
-      "open_issues": 899,
+      "stars": 34071,
+      "forks": 8039,
+      "watchers": 968,
+      "open_issues": 925,
       "language": "C++",
       "topics": [
         "messenger",
@@ -2014,7 +2014,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2014-05-02T12:36:31Z",
-      "updated_at": "2026-12-29T00:59:24Z",
+      "updated_at": "2026-12-29T14:13:07Z",
       "pushed_at": "2026-12-28T12:33:16Z",
       "archived": false,
       "latest_version": "v7.5.4",
@@ -2032,7 +2032,7 @@
             "name": "td-setup-win-arm-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-arm-7.5.4.exe",
             "size": 63815880,
-            "download_count": 2296,
+            "download_count": 2442,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:30:37Z"
           },
@@ -2040,7 +2040,7 @@
             "name": "td-setup-win-x64-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
             "size": 70837512,
-            "download_count": 81086,
+            "download_count": 86207,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:26:56Z"
           },
@@ -2048,7 +2048,7 @@
             "name": "td-setup-win-x86-7.5.4.exe",
             "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x86-7.5.4.exe",
             "size": 64741640,
-            "download_count": 3717,
+            "download_count": 4025,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T10:23:07Z"
           }
@@ -2067,10 +2067,10 @@
       "icon": "https://avatars.githubusercontent.com/u/3957564?v=4",
       "author": "koreader",
       "author_url": "https://github.com/koreader",
-      "stars": 32138,
+      "stars": 32155,
       "forks": 2150,
       "watchers": 348,
-      "open_issues": 1431,
+      "open_issues": 1432,
       "language": "Lua",
       "topics": [
         "cbz",
@@ -2097,8 +2097,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2013-03-24T13:09:42Z",
-      "updated_at": "2026-12-28T23:44:02Z",
-      "pushed_at": "2026-12-29T00:43:00Z",
+      "updated_at": "2026-12-29T14:26:39Z",
+      "pushed_at": "2026-12-29T12:53:08Z",
       "archived": false,
       "latest_version": "v2026.07.1",
       "release_name": "KOReader 2026.07.1",
@@ -2114,7 +2114,7 @@
             "name": "koreader-android-arm-v2026.07.1.apk",
             "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm-v2026.07.1.apk",
             "size": 29085335,
-            "download_count": 65454,
+            "download_count": 65733,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-01T11:07:29Z"
           },
@@ -2122,7 +2122,7 @@
             "name": "koreader-android-arm64-v2026.07.1.apk",
             "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
             "size": 30084751,
-            "download_count": 108602,
+            "download_count": 109079,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-01T11:07:23Z"
           },
@@ -2130,7 +2130,7 @@
             "name": "koreader-android-x86-v2026.07.1.apk",
             "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-x86-v2026.07.1.apk",
             "size": 30674543,
-            "download_count": 12805,
+            "download_count": 12843,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-01T11:07:35Z"
           }
@@ -2150,10 +2150,10 @@
       "icon": "https://avatars.githubusercontent.com/u/22534815?v=4",
       "author": "keepassxreboot",
       "author_url": "https://github.com/keepassxreboot",
-      "stars": 30927,
-      "forks": 2180,
+      "stars": 30940,
+      "forks": 2178,
       "watchers": 276,
-      "open_issues": 1107,
+      "open_issues": 1106,
       "language": "C++",
       "topics": [
         "cross-platform",
@@ -2172,7 +2172,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2016-02-28T15:52:40Z",
-      "updated_at": "2026-12-29T00:04:48Z",
+      "updated_at": "2026-12-29T14:25:15Z",
       "pushed_at": "2026-12-27T14:05:07Z",
       "archived": false,
       "latest_version": "2.8.0",
@@ -2190,7 +2190,7 @@
             "name": "KeePassXC-2.8.0-ARM64.msi",
             "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi",
             "size": 58859520,
-            "download_count": 22929,
+            "download_count": 23108,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-21T15:30:14Z"
           },
@@ -2198,7 +2198,7 @@
             "name": "KeePassXC-2.8.0-x64.msi",
             "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
             "size": 69419008,
-            "download_count": 989312,
+            "download_count": 994803,
             "content_type": "application/octet-stream",
             "updated_at": "2026-10-21T15:30:23Z"
           }
@@ -2217,10 +2217,10 @@
       "icon": "https://avatars.githubusercontent.com/u/1280130?v=4",
       "author": "4ian",
       "author_url": "https://github.com/4ian",
-      "stars": 30691,
+      "stars": 30721,
       "forks": 1762,
       "watchers": 441,
-      "open_issues": 679,
+      "open_issues": 680,
       "language": "JavaScript",
       "topics": [
         "2d-game",
@@ -2246,7 +2246,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2014-06-29T19:58:38Z",
-      "updated_at": "2026-12-28T23:59:20Z",
+      "updated_at": "2026-12-29T14:40:51Z",
       "pushed_at": "2026-12-28T22:43:55Z",
       "archived": false,
       "latest_version": "v5.7.290",
@@ -2264,7 +2264,7 @@
             "name": "GDevelop-5-Setup-5.7.290.exe",
             "url": "https://github.com/4ian/GDevelop/releases/download/v5.7.290/GDevelop-5-Setup-5.7.290.exe",
             "size": 164432424,
-            "download_count": 48437,
+            "download_count": 50722,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-21T10:16:56Z"
           }
@@ -2283,10 +2283,10 @@
       "icon": "https://avatars.githubusercontent.com/u/12589084?v=4",
       "author": "notepad-plus-plus",
       "author_url": "https://github.com/notepad-plus-plus",
-      "stars": 30288,
+      "stars": 30299,
       "forks": 5499,
       "watchers": 662,
-      "open_issues": 2910,
+      "open_issues": 2911,
       "language": "C++",
       "topics": [
         "editor",
@@ -2297,8 +2297,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2015-03-28T00:05:08Z",
-      "updated_at": "2026-12-29T00:16:26Z",
-      "pushed_at": "2026-12-28T12:11:40Z",
+      "updated_at": "2026-12-29T14:10:05Z",
+      "pushed_at": "2026-12-29T10:09:46Z",
       "archived": false,
       "latest_version": "v8.9.9.1",
       "release_name": "Notepad++ release 8.9.9.1",
@@ -2315,7 +2315,7 @@
             "name": "npp.8.9.9.1.Installer.arm64.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.arm64.exe",
             "size": 6717024,
-            "download_count": 100727,
+            "download_count": 101471,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:25Z"
           },
@@ -2323,7 +2323,7 @@
             "name": "npp.8.9.9.1.Installer.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe",
             "size": 6897152,
-            "download_count": 859158,
+            "download_count": 866775,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:28Z"
           },
@@ -2331,7 +2331,7 @@
             "name": "npp.8.9.9.1.Installer.x64.exe",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
             "size": 7048536,
-            "download_count": 5043959,
+            "download_count": 5091896,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-12T01:25:31Z"
           },
@@ -2339,7 +2339,7 @@
             "name": "npp.8.9.9.1.Installer.x64.msi",
             "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.msi",
             "size": 7933952,
-            "download_count": 811397,
+            "download_count": 818844,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-12T01:25:34Z"
           }
@@ -2358,10 +2358,10 @@
       "icon": "https://avatars.githubusercontent.com/u/1308621?v=4",
       "author": "kovidgoyal",
       "author_url": "https://github.com/kovidgoyal",
-      "stars": 26898,
-      "forks": 2832,
+      "stars": 26904,
+      "forks": 2836,
       "watchers": 382,
-      "open_issues": 15,
+      "open_issues": 7,
       "language": "Python",
       "topics": [
         "calibre",
@@ -2378,8 +2378,8 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2013-05-28T10:03:23Z",
-      "updated_at": "2026-12-28T23:47:09Z",
-      "pushed_at": "2026-12-29T01:26:36Z",
+      "updated_at": "2026-12-29T14:08:50Z",
+      "pushed_at": "2026-12-29T14:18:06Z",
       "archived": false,
       "latest_version": "v9.21.0",
       "release_name": "version 9.21.0",
@@ -2396,7 +2396,7 @@
             "name": "calibre-64bit-9.21.0.msi",
             "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-64bit-9.21.0.msi",
             "size": 296878080,
-            "download_count": 152484,
+            "download_count": 158352,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-18T05:08:52Z"
           },
@@ -2404,7 +2404,7 @@
             "name": "calibre-arm64-9.21.0.msi",
             "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-arm64-9.21.0.msi",
             "size": 269778944,
-            "download_count": 5559,
+            "download_count": 5768,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-18T05:09:06Z"
           },
@@ -2412,7 +2412,7 @@
             "name": "calibre-portable-installer-9.21.0.exe",
             "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe",
             "size": 264791304,
-            "download_count": 19843,
+            "download_count": 20885,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-18T05:09:22Z"
           }
@@ -2431,10 +2431,10 @@
       "icon": "https://avatars.githubusercontent.com/u/627269?v=4",
       "author": "HandBrake",
       "author_url": "https://github.com/HandBrake",
-      "stars": 25625,
+      "stars": 25641,
       "forks": 1813,
       "watchers": 301,
-      "open_issues": 310,
+      "open_issues": 309,
       "language": "C",
       "topics": [
         "gplv2",
@@ -2444,8 +2444,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2015-08-22T16:32:28Z",
-      "updated_at": "2026-12-29T01:11:00Z",
-      "pushed_at": "2026-12-28T16:16:49Z",
+      "updated_at": "2026-12-29T13:40:24Z",
+      "pushed_at": "2026-12-29T11:11:19Z",
       "archived": false,
       "latest_version": "1.12.0",
       "release_name": "1.12.0",
@@ -2462,7 +2462,7 @@
             "name": "HandBrake-1.12.0-arm64-Win_GUI.exe",
             "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe",
             "size": 19820264,
-            "download_count": 6426,
+            "download_count": 6785,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T19:00:29Z"
           },
@@ -2470,7 +2470,7 @@
             "name": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
             "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
             "size": 26790128,
-            "download_count": 350291,
+            "download_count": 369107,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-20T19:00:50Z"
           }
@@ -2489,10 +2489,10 @@
       "icon": "https://avatars.githubusercontent.com/u/7454271?v=4",
       "author": "sqlitebrowser",
       "author_url": "https://github.com/sqlitebrowser",
-      "stars": 24954,
-      "forks": 2404,
+      "stars": 24960,
+      "forks": 2406,
       "watchers": 497,
-      "open_issues": 795,
+      "open_issues": 797,
       "language": "C++",
       "topics": [
         "c-plus-plus",
@@ -2506,7 +2506,7 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2014-05-04T01:54:44Z",
-      "updated_at": "2026-12-29T01:20:48Z",
+      "updated_at": "2026-12-29T14:07:11Z",
       "pushed_at": "2026-12-29T00:18:16Z",
       "archived": false,
       "latest_version": "v3.13.1",
@@ -2524,7 +2524,7 @@
             "name": "DB.Browser.for.SQLite-v3.13.1-arm64.msi",
             "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-arm64.msi",
             "size": 19156992,
-            "download_count": 60362,
+            "download_count": 60485,
             "content_type": "application/octet-stream",
             "updated_at": "2026-04-03T11:13:59Z"
           },
@@ -2532,7 +2532,7 @@
             "name": "DB.Browser.for.SQLite-v3.13.1-win32.msi",
             "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win32.msi",
             "size": 17891328,
-            "download_count": 642872,
+            "download_count": 643450,
             "content_type": "application/octet-stream",
             "updated_at": "2024-10-15T07:57:01Z"
           },
@@ -2540,7 +2540,7 @@
             "name": "DB.Browser.for.SQLite-v3.13.1-win64.msi",
             "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.msi",
             "size": 19857408,
-            "download_count": 2903068,
+            "download_count": 2906059,
             "content_type": "application/octet-stream",
             "updated_at": "2024-10-15T07:57:01Z"
           },
@@ -2548,7 +2548,7 @@
             "name": "SQLiteDatabaseBrowserPortable_3.13.1.paf.exe",
             "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/SQLiteDatabaseBrowserPortable_3.13.1.paf.exe",
             "size": 27094952,
-            "download_count": 271315,
+            "download_count": 271530,
             "content_type": "application/octet-stream",
             "updated_at": "2025-05-03T01:31:50Z"
           }
@@ -2567,10 +2567,10 @@
       "icon": "https://avatars.githubusercontent.com/u/12301619?v=4",
       "author": "brave",
       "author_url": "https://github.com/brave",
-      "stars": 24635,
-      "forks": 3336,
+      "stars": 24640,
+      "forks": 3334,
       "watchers": 408,
-      "open_issues": 12347,
+      "open_issues": 12346,
       "language": null,
       "topics": [
         "brave",
@@ -2583,8 +2583,8 @@
       "license": "MPL-2.0",
       "license_name": "Mozilla Public License 2.0",
       "created_at": "2017-11-09T23:44:38Z",
-      "updated_at": "2026-12-29T01:09:21Z",
-      "pushed_at": "2026-12-29T00:03:53Z",
+      "updated_at": "2026-12-29T13:10:35Z",
+      "pushed_at": "2026-12-29T12:33:58Z",
       "archived": false,
       "latest_version": "v1.101.68",
       "release_name": "Release v1.101.68 (Chromium 159.0.8154.113) ",
@@ -2601,7 +2601,7 @@
             "name": "Bravearm64Universal.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/Bravearm64Universal.apk",
             "size": 215286523,
-            "download_count": 26838,
+            "download_count": 28074,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:05Z"
           },
@@ -2609,7 +2609,7 @@
             "name": "BraveMonoarm.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonoarm.apk",
             "size": 233690977,
-            "download_count": 3801,
+            "download_count": 4130,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:39:58Z"
           },
@@ -2617,7 +2617,7 @@
             "name": "BraveMonoarm64.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonoarm64.apk",
             "size": 368929112,
-            "download_count": 6650,
+            "download_count": 6912,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:03Z"
           },
@@ -2625,7 +2625,7 @@
             "name": "BraveMonox64.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonox64.apk",
             "size": 408709348,
-            "download_count": 3294,
+            "download_count": 3540,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:02Z"
           },
@@ -2633,7 +2633,7 @@
             "name": "BraveMonox86.apk",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveMonox86.apk",
             "size": 312747841,
-            "download_count": 1970,
+            "download_count": 2141,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-22T02:40:07Z"
           }
@@ -2643,7 +2643,7 @@
             "name": "BraveBrowserSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserSetup.exe",
             "size": 1276768,
-            "download_count": 517,
+            "download_count": 560,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:31:55Z"
           },
@@ -2651,7 +2651,7 @@
             "name": "BraveBrowserStandaloneSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup.exe",
             "size": 175736160,
-            "download_count": 55806,
+            "download_count": 60220,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:32:05Z"
           },
@@ -2659,7 +2659,7 @@
             "name": "BraveBrowserStandaloneSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup32.exe",
             "size": 157964640,
-            "download_count": 4400,
+            "download_count": 4782,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:27:28Z"
           },
@@ -2667,7 +2667,7 @@
             "name": "BraveBrowserStandaloneSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetupArm64.exe",
             "size": 177564512,
-            "download_count": 3444,
+            "download_count": 3726,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:05:49Z"
           },
@@ -2675,7 +2675,7 @@
             "name": "BraveBrowserStandaloneSilentSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetup.exe",
             "size": 175736160,
-            "download_count": 32417,
+            "download_count": 34964,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:32:06Z"
           },
@@ -2683,7 +2683,7 @@
             "name": "BraveBrowserStandaloneSilentSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetup32.exe",
             "size": 157964640,
-            "download_count": 668,
+            "download_count": 716,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:27:28Z"
           },
@@ -2691,7 +2691,7 @@
             "name": "BraveBrowserStandaloneSilentSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSilentSetupArm64.exe",
             "size": 177544544,
-            "download_count": 735,
+            "download_count": 787,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:05:49Z"
           },
@@ -2699,7 +2699,7 @@
             "name": "BraveOriginSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginSetup.exe",
             "size": 1277280,
-            "download_count": 61,
+            "download_count": 64,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:17:39Z"
           },
@@ -2707,7 +2707,7 @@
             "name": "BraveOriginStandaloneSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSetup.exe",
             "size": 153227616,
-            "download_count": 482,
+            "download_count": 514,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:17:49Z"
           },
@@ -2715,7 +2715,7 @@
             "name": "BraveOriginStandaloneSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSetup32.exe",
             "size": 136796512,
-            "download_count": 142,
+            "download_count": 150,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:12:50Z"
           },
@@ -2723,7 +2723,7 @@
             "name": "BraveOriginStandaloneSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSetupArm64.exe",
             "size": 156213600,
-            "download_count": 129,
+            "download_count": 137,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:01:19Z"
           },
@@ -2731,7 +2731,7 @@
             "name": "BraveOriginStandaloneSilentSetup.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSilentSetup.exe",
             "size": 153229152,
-            "download_count": 306,
+            "download_count": 329,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:17:49Z"
           },
@@ -2739,7 +2739,7 @@
             "name": "BraveOriginStandaloneSilentSetup32.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSilentSetup32.exe",
             "size": 136795488,
-            "download_count": 154,
+            "download_count": 157,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:12:48Z"
           },
@@ -2747,7 +2747,7 @@
             "name": "BraveOriginStandaloneSilentSetupArm64.exe",
             "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveOriginStandaloneSilentSetupArm64.exe",
             "size": 156195168,
-            "download_count": 124,
+            "download_count": 132,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-22T04:01:19Z"
           }
@@ -2766,10 +2766,10 @@
       "icon": "https://avatars.githubusercontent.com/u/17879672?v=4",
       "author": "chidiwilliams",
       "author_url": "https://github.com/chidiwilliams",
-      "stars": 23712,
-      "forks": 1800,
+      "stars": 23718,
+      "forks": 1805,
       "watchers": 122,
-      "open_issues": 29,
+      "open_issues": 33,
       "language": "Python",
       "topics": [
         "whisper"
@@ -2777,8 +2777,8 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2022-09-24T13:43:23Z",
-      "updated_at": "2026-12-29T00:07:10Z",
-      "pushed_at": "2026-12-28T22:29:04Z",
+      "updated_at": "2026-12-29T13:16:30Z",
+      "pushed_at": "2026-12-29T14:07:22Z",
       "archived": false,
       "latest_version": "v1.4.5",
       "release_name": "v1.4.5",
@@ -2795,7 +2795,7 @@
             "name": "Buzz-1.4.5-windows.exe",
             "url": "https://github.com/chidiwilliams/buzz/releases/download/v1.4.5/Buzz-1.4.5-windows.exe",
             "size": 4392262,
-            "download_count": 132350,
+            "download_count": 133190,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-08-23T08:28:53Z"
           }
@@ -2814,10 +2814,10 @@
       "icon": "https://avatars.githubusercontent.com/u/30463115?v=4",
       "author": "ImranR98",
       "author_url": "https://github.com/ImranR98",
-      "stars": 23227,
-      "forks": 797,
-      "watchers": 139,
-      "open_issues": 433,
+      "stars": 23252,
+      "forks": 798,
+      "watchers": 141,
+      "open_issues": 440,
       "language": "Dart",
       "topics": [
         "android",
@@ -2840,7 +2840,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2022-08-11T00:16:36Z",
-      "updated_at": "2026-12-29T01:16:02Z",
+      "updated_at": "2026-12-29T14:41:30Z",
       "pushed_at": "2026-12-23T19:05:21Z",
       "archived": false,
       "latest_version": "v1.7.6",
@@ -2857,7 +2857,7 @@
             "name": "app-arm64-v8a-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
             "size": 34351790,
-            "download_count": 27075,
+            "download_count": 28034,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:40:59Z"
           },
@@ -2865,7 +2865,7 @@
             "name": "app-arm64-v8a-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
             "size": 34351790,
-            "download_count": 210148,
+            "download_count": 215537,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:03Z"
           },
@@ -2873,7 +2873,7 @@
             "name": "app-armeabi-v7a-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-fdroid-release.apk",
             "size": 30710456,
-            "download_count": 2108,
+            "download_count": 2235,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:08Z"
           },
@@ -2881,7 +2881,7 @@
             "name": "app-armeabi-v7a-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-release.apk",
             "size": 30710456,
-            "download_count": 5957,
+            "download_count": 6119,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:10Z"
           },
@@ -2889,7 +2889,7 @@
             "name": "app-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-fdroid-release.apk",
             "size": 93769141,
-            "download_count": 1089,
+            "download_count": 1128,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:16Z"
           },
@@ -2897,7 +2897,7 @@
             "name": "app-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-release.apk",
             "size": 93769141,
-            "download_count": 44172,
+            "download_count": 46168,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:22Z"
           },
@@ -2905,7 +2905,7 @@
             "name": "app-x86_64-fdroid-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-fdroid-release.apk",
             "size": 36555423,
-            "download_count": 315,
+            "download_count": 332,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:25Z"
           },
@@ -2913,7 +2913,7 @@
             "name": "app-x86_64-release.apk",
             "url": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-release.apk",
             "size": 36555423,
-            "download_count": 2243,
+            "download_count": 2337,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T04:41:28Z"
           }
@@ -2933,10 +2933,10 @@
       "icon": "https://avatars.githubusercontent.com/u/13171334?v=4",
       "author": "desktop",
       "author_url": "https://github.com/desktop",
-      "stars": 22307,
-      "forks": 10828,
+      "stars": 22314,
+      "forks": 10827,
       "watchers": 2023,
-      "open_issues": 1163,
+      "open_issues": 1162,
       "language": "TypeScript",
       "topics": [
         "electron",
@@ -2948,7 +2948,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2016-05-11T15:59:00Z",
-      "updated_at": "2026-12-29T00:56:13Z",
+      "updated_at": "2026-12-29T13:08:15Z",
       "pushed_at": "2026-12-28T16:06:28Z",
       "archived": false,
       "latest_version": "release-4.0.1",
@@ -2966,7 +2966,7 @@
             "name": "GitHubDesktopSetup-x64.exe",
             "url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.exe",
             "size": 289211168,
-            "download_count": 23578,
+            "download_count": 25167,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-16T16:49:13Z"
           },
@@ -2974,7 +2974,7 @@
             "name": "GitHubDesktopSetup-x64.msi",
             "url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.msi",
             "size": 289157120,
-            "download_count": 6549,
+            "download_count": 6977,
             "content_type": "application/x-msi",
             "updated_at": "2026-12-16T16:49:15Z"
           }
@@ -2993,10 +2993,10 @@
       "icon": "https://avatars.githubusercontent.com/u/59927747?v=4",
       "author": "simplex-chat",
       "author_url": "https://github.com/simplex-chat",
-      "stars": 19971,
-      "forks": 1292,
+      "stars": 19973,
+      "forks": 1295,
       "watchers": 119,
-      "open_issues": 1099,
+      "open_issues": 1103,
       "language": "Haskell",
       "topics": [
         "chat",
@@ -3012,8 +3012,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2019-12-21T09:50:09Z",
-      "updated_at": "2026-12-28T21:37:45Z",
-      "pushed_at": "2026-12-28T19:36:14Z",
+      "updated_at": "2026-12-29T14:12:15Z",
+      "pushed_at": "2026-12-29T14:19:43Z",
       "archived": false,
       "latest_version": "v7.1.10",
       "release_name": "v7.1.10",
@@ -3030,7 +3030,7 @@
             "name": "simplex-aarch64.apk",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-aarch64.apk",
             "size": 93365929,
-            "download_count": 18559,
+            "download_count": 19087,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T15:22:14Z"
           },
@@ -3038,7 +3038,7 @@
             "name": "simplex-armv7a.apk",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-armv7a.apk",
             "size": 100914869,
-            "download_count": 4294,
+            "download_count": 4514,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T15:23:18Z"
           },
@@ -3046,7 +3046,7 @@
             "name": "simplex.apk",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex.apk",
             "size": 93365929,
-            "download_count": 9945,
+            "download_count": 10486,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-18T15:25:09Z"
           }
@@ -3056,7 +3056,7 @@
             "name": "simplex-desktop-windows-x86_64.msi",
             "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.10/simplex-desktop-windows-x86_64.msi",
             "size": 224739328,
-            "download_count": 11806,
+            "download_count": 12365,
             "content_type": "binary/octet-stream",
             "updated_at": "2026-12-18T16:23:24Z"
           }
@@ -3075,10 +3075,10 @@
       "icon": "https://avatars.githubusercontent.com/u/11648186?v=4",
       "author": "audacity",
       "author_url": "https://github.com/audacity",
-      "stars": 19495,
-      "forks": 2811,
+      "stars": 19503,
+      "forks": 2812,
       "watchers": 268,
-      "open_issues": 2075,
+      "open_issues": 2085,
       "language": "C++",
       "topics": [
         "audio",
@@ -3092,8 +3092,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2015-03-26T10:46:17Z",
-      "updated_at": "2026-12-29T01:25:55Z",
-      "pushed_at": "2026-12-28T14:24:12Z",
+      "updated_at": "2026-12-29T14:12:14Z",
+      "pushed_at": "2026-12-29T09:08:01Z",
       "archived": false,
       "latest_version": "Audacity-4.0.2",
       "release_name": "Audacity 4.0.2",
@@ -3110,7 +3110,7 @@
             "name": "audacity-win-4.0.2-arm64.msi",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
             "size": 38240256,
-            "download_count": 48623,
+            "download_count": 49138,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-02T09:59:05Z"
           },
@@ -3118,7 +3118,7 @@
             "name": "audacity-win-4.0.2-x86_64.msi",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
             "size": 49823744,
-            "download_count": 1408154,
+            "download_count": 1419170,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-02T09:59:31Z"
           }
@@ -3137,10 +3137,10 @@
       "icon": "https://avatars.githubusercontent.com/u/11850518?v=4",
       "author": "cryptomator",
       "author_url": "https://github.com/cryptomator",
-      "stars": 16794,
+      "stars": 16796,
       "forks": 1428,
       "watchers": 172,
-      "open_issues": 267,
+      "open_issues": 268,
       "language": "Java",
       "topics": [
         "cloud-storage",
@@ -3155,7 +3155,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2014-02-02T00:43:47Z",
-      "updated_at": "2026-12-28T23:27:07Z",
+      "updated_at": "2026-12-29T11:41:31Z",
       "pushed_at": "2026-12-23T10:38:31Z",
       "archived": false,
       "latest_version": "1.20.0",
@@ -3173,7 +3173,7 @@
             "name": "Cryptomator-1.20.0-x64.exe",
             "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.exe",
             "size": 54397064,
-            "download_count": 35541,
+            "download_count": 36855,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-17T10:00:44Z"
           },
@@ -3181,7 +3181,7 @@
             "name": "Cryptomator-1.20.0-x64.msi",
             "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
             "size": 53571584,
-            "download_count": 19186,
+            "download_count": 19769,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-17T10:00:44Z"
           }
@@ -3200,10 +3200,10 @@
       "icon": "https://avatars.githubusercontent.com/u/1558770?v=4",
       "author": "mltframework",
       "author_url": "https://github.com/mltframework",
-      "stars": 16082,
-      "forks": 1640,
-      "watchers": 232,
-      "open_issues": 46,
+      "stars": 16095,
+      "forks": 1641,
+      "watchers": 233,
+      "open_issues": 47,
       "language": "C++",
       "topics": [
         "cross-platform",
@@ -3215,7 +3215,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2012-04-23T22:37:04Z",
-      "updated_at": "2026-12-28T19:35:38Z",
+      "updated_at": "2026-12-29T13:23:22Z",
       "pushed_at": "2026-12-28T06:01:51Z",
       "archived": false,
       "latest_version": "v26.11.15",
@@ -3233,7 +3233,7 @@
             "name": "shotcut-win64-26.11.15.exe",
             "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
             "size": 142844056,
-            "download_count": 203355,
+            "download_count": 208049,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T20:08:37Z"
           },
@@ -3241,7 +3241,7 @@
             "name": "shotcut-win_ARM-26.11.15.exe",
             "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win_ARM-26.11.15.exe",
             "size": 118927440,
-            "download_count": 38642,
+            "download_count": 39168,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-16T20:11:27Z"
           }
@@ -3260,8 +3260,8 @@
       "icon": "https://avatars.githubusercontent.com/u/380563?v=4",
       "author": "musescore",
       "author_url": "https://github.com/musescore",
-      "stars": 15710,
-      "forks": 3522,
+      "stars": 15716,
+      "forks": 3524,
       "watchers": 232,
       "open_issues": 4603,
       "language": "C++",
@@ -3275,8 +3275,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2012-05-26T12:46:33Z",
-      "updated_at": "2026-12-29T01:25:53Z",
-      "pushed_at": "2026-12-28T18:31:06Z",
+      "updated_at": "2026-12-29T12:21:28Z",
+      "pushed_at": "2026-12-29T13:23:48Z",
       "archived": false,
       "latest_version": "v4.7.8",
       "release_name": "MuseScore Studio 4.7.8 Release",
@@ -3293,7 +3293,7 @@
             "name": "MuseScore-Studio-4.7.8.261202124-x86_64.msi",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
             "size": 134897664,
-            "download_count": 209122,
+            "download_count": 212401,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-03T11:03:03Z"
           },
@@ -3301,7 +3301,7 @@
             "name": "MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
             "size": 120264376,
-            "download_count": 2361,
+            "download_count": 2418,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-03T11:03:02Z"
           }
@@ -3320,8 +3320,8 @@
       "icon": "https://avatars.githubusercontent.com/u/3008853?v=4",
       "author": "SubtitleEdit",
       "author_url": "https://github.com/SubtitleEdit",
-      "stars": 15490,
-      "forks": 1467,
+      "stars": 15500,
+      "forks": 1469,
       "watchers": 168,
       "open_issues": 136,
       "language": "C#",
@@ -3329,8 +3329,8 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2014-02-03T08:17:41Z",
-      "updated_at": "2026-12-29T01:18:14Z",
-      "pushed_at": "2026-12-28T22:45:15Z",
+      "updated_at": "2026-12-29T13:58:34Z",
+      "pushed_at": "2026-12-29T14:36:07Z",
       "archived": false,
       "latest_version": "v5.5.0",
       "release_name": "Subtitle Edit v5.5.0",
@@ -3347,7 +3347,7 @@
             "name": "SubtitleEdit-Windows-x64-Setup.exe",
             "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-x64-Setup.exe",
             "size": 62678607,
-            "download_count": 61652,
+            "download_count": 64072,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-12-19T13:10:55Z"
           }
@@ -3366,10 +3366,10 @@
       "icon": "https://avatars.githubusercontent.com/u/15187237?v=4",
       "author": "thunderbird",
       "author_url": "https://github.com/thunderbird",
-      "stars": 14471,
-      "forks": 2970,
+      "stars": 14474,
+      "forks": 2971,
       "watchers": 354,
-      "open_issues": 1188,
+      "open_issues": 1194,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -3380,8 +3380,8 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "created_at": "2011-02-04T02:40:00Z",
-      "updated_at": "2026-12-28T21:21:25Z",
-      "pushed_at": "2026-12-23T00:10:29Z",
+      "updated_at": "2026-12-29T09:38:01Z",
+      "pushed_at": "2026-12-29T14:41:00Z",
       "archived": false,
       "latest_version": "K9MAIL_26_1",
       "release_name": "K-9 Mail 26.1",
@@ -3397,7 +3397,7 @@
             "name": "k9mail-26.1.apk",
             "url": "https://github.com/thunderbird/thunderbird-android/releases/download/K9MAIL_26_1/k9mail-26.1.apk",
             "size": 11187465,
-            "download_count": 58334,
+            "download_count": 60044,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-14T16:41:16Z"
           }
@@ -3417,7 +3417,7 @@
       "icon": "https://avatars.githubusercontent.com/u/47433933?v=4",
       "author": "beemdevelopment",
       "author_url": "https://github.com/beemdevelopment",
-      "stars": 13962,
+      "stars": 13964,
       "forks": 660,
       "watchers": 112,
       "open_issues": 137,
@@ -3436,7 +3436,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2016-08-15T19:10:31Z",
-      "updated_at": "2026-12-28T21:04:49Z",
+      "updated_at": "2026-12-29T11:00:52Z",
       "pushed_at": "2026-11-27T12:25:54Z",
       "archived": false,
       "latest_version": "v3.4.3",
@@ -3453,7 +3453,7 @@
             "name": "aegis-v3.4.3.apk",
             "url": "https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk",
             "size": 6881897,
-            "download_count": 75658,
+            "download_count": 75985,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-09-06T10:31:12Z"
           }
@@ -3473,16 +3473,16 @@
       "icon": "https://avatars.githubusercontent.com/u/1561544?v=4",
       "author": "darktable-org",
       "author_url": "https://github.com/darktable-org",
-      "stars": 13866,
+      "stars": 13874,
       "forks": 1576,
-      "watchers": 175,
-      "open_issues": 668,
+      "watchers": 174,
+      "open_issues": 674,
       "language": "C",
       "topics": [],
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2012-03-21T21:53:04Z",
-      "updated_at": "2026-12-29T00:08:51Z",
+      "updated_at": "2026-12-29T14:06:29Z",
       "pushed_at": "2026-12-29T00:39:59Z",
       "archived": false,
       "latest_version": "release-5.8.0",
@@ -3500,7 +3500,7 @@
             "name": "darktable-5.8.0-win64.exe",
             "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe",
             "size": 150672808,
-            "download_count": 38227,
+            "download_count": 40373,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:33Z"
           },
@@ -3508,7 +3508,7 @@
             "name": "darktable-5.8.0-woa64.exe",
             "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-woa64.exe",
             "size": 112021403,
-            "download_count": 2889,
+            "download_count": 3057,
             "content_type": "raw",
             "updated_at": "2026-12-20T17:35:38Z"
           }
@@ -3527,8 +3527,8 @@
       "icon": "https://avatars.githubusercontent.com/u/96022078?v=4",
       "author": "libre-tube",
       "author_url": "https://github.com/libre-tube",
-      "stars": 13250,
-      "forks": 757,
+      "stars": 13256,
+      "forks": 760,
       "watchers": 122,
       "open_issues": 178,
       "language": "Kotlin",
@@ -3544,7 +3544,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2021-12-09T12:31:36Z",
-      "updated_at": "2026-12-29T01:18:46Z",
+      "updated_at": "2026-12-29T13:29:44Z",
       "pushed_at": "2026-12-27T11:59:06Z",
       "archived": false,
       "latest_version": "v32.1",
@@ -3561,7 +3561,7 @@
             "name": "app-release.apk",
             "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.1/app-release.apk",
             "size": 9253519,
-            "download_count": 160220,
+            "download_count": 161034,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-08-20T20:14:35Z"
           }
@@ -3581,7 +3581,7 @@
       "icon": "https://avatars.githubusercontent.com/u/39025047?v=4",
       "author": "LostRuins",
       "author_url": "https://github.com/LostRuins",
-      "stars": 12652,
+      "stars": 12659,
       "forks": 857,
       "watchers": 112,
       "open_issues": 570,
@@ -3601,8 +3601,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2023-03-16T02:07:02Z",
-      "updated_at": "2026-12-29T01:06:56Z",
-      "pushed_at": "2026-12-27T17:14:49Z",
+      "updated_at": "2026-12-29T14:37:51Z",
+      "pushed_at": "2026-12-29T09:23:26Z",
       "archived": false,
       "latest_version": "v1.127.1",
       "release_name": "koboldcpp-1.127.1",
@@ -3619,7 +3619,7 @@
             "name": "koboldcpp-nocuda.exe",
             "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-nocuda.exe",
             "size": 91535700,
-            "download_count": 5876,
+            "download_count": 6372,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-23T15:30:11Z"
           },
@@ -3627,7 +3627,7 @@
             "name": "koboldcpp-oldpc.exe",
             "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp-oldpc.exe",
             "size": 584586961,
-            "download_count": 2387,
+            "download_count": 2580,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-23T15:31:05Z"
           },
@@ -3635,7 +3635,7 @@
             "name": "koboldcpp.exe",
             "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.127.1/koboldcpp.exe",
             "size": 693114647,
-            "download_count": 15659,
+            "download_count": 17049,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-23T15:32:00Z"
           }
@@ -3654,17 +3654,17 @@
       "icon": "https://avatars.githubusercontent.com/u/11278140?v=4",
       "author": "a-ghorbani",
       "author_url": "https://github.com/a-ghorbani",
-      "stars": 10821,
-      "forks": 1389,
+      "stars": 10841,
+      "forks": 1390,
       "watchers": 87,
-      "open_issues": 184,
+      "open_issues": 186,
       "language": "TypeScript",
       "topics": [],
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2024-08-25T08:14:11Z",
-      "updated_at": "2026-12-28T23:53:57Z",
-      "pushed_at": "2026-12-28T23:26:52Z",
+      "updated_at": "2026-12-29T13:52:36Z",
+      "pushed_at": "2026-12-29T02:44:17Z",
       "archived": false,
       "latest_version": "v1.25.1",
       "release_name": "Release v1.25.1",
@@ -3680,7 +3680,7 @@
             "name": "app-prod-release.apk",
             "url": "https://github.com/a-ghorbani/pocketpal-ai/releases/download/v1.25.1/app-prod-release.apk",
             "size": 304898776,
-            "download_count": 52422,
+            "download_count": 53581,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-02T09:53:20Z"
           }
@@ -3703,7 +3703,7 @@
       "stars": 9608,
       "forks": 2897,
       "watchers": 524,
-      "open_issues": 276,
+      "open_issues": 275,
       "language": "C",
       "topics": [
         "hacktoberfest"
@@ -3729,7 +3729,7 @@
             "name": "Git-2.56.1.2-64-bit.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
             "size": 75244576,
-            "download_count": 4345228,
+            "download_count": 4433267,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:00Z"
           },
@@ -3737,7 +3737,7 @@
             "name": "Git-2.56.1.2-arm64.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-arm64.exe",
             "size": 72881112,
-            "download_count": 132584,
+            "download_count": 134968,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:21Z"
           },
@@ -3745,7 +3745,7 @@
             "name": "PortableGit-2.56.1.2-64-bit.7z.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-64-bit.7z.exe",
             "size": 69576064,
-            "download_count": 379350,
+            "download_count": 387923,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:05Z"
           },
@@ -3753,7 +3753,7 @@
             "name": "PortableGit-2.56.1.2-arm64.7z.exe",
             "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-arm64.7z.exe",
             "size": 66947504,
-            "download_count": 17895,
+            "download_count": 18447,
             "content_type": "application/executable",
             "updated_at": "2026-11-30T18:15:26Z"
           }
@@ -3773,9 +3773,9 @@
       "author": "WinMerge",
       "author_url": "https://github.com/WinMerge",
       "stars": 9561,
-      "forks": 1053,
+      "forks": 1052,
       "watchers": 103,
-      "open_issues": 505,
+      "open_issues": 502,
       "language": "C++",
       "topics": [
         "c-plus-plus",
@@ -3802,8 +3802,8 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2014-11-11T16:38:42Z",
-      "updated_at": "2026-12-28T18:20:06Z",
-      "pushed_at": "2026-12-28T13:49:10Z",
+      "updated_at": "2026-12-29T11:42:40Z",
+      "pushed_at": "2026-12-29T12:38:28Z",
       "archived": false,
       "latest_version": "v2.16.60.2",
       "release_name": "v2.16.60.2 (2026.11)",
@@ -3820,7 +3820,7 @@
             "name": "WinMerge-2.16.60.2-ARM64-Setup.exe",
             "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-ARM64-Setup.exe",
             "size": 19498720,
-            "download_count": 7201,
+            "download_count": 7326,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-27T13:50:07Z"
           },
@@ -3828,7 +3828,7 @@
             "name": "WinMerge-2.16.60.2-Setup.exe",
             "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-Setup.exe",
             "size": 17653536,
-            "download_count": 50146,
+            "download_count": 50649,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-27T13:50:58Z"
           },
@@ -3836,7 +3836,7 @@
             "name": "WinMerge-2.16.60.2-x64-PerUser-Setup.exe",
             "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-PerUser-Setup.exe",
             "size": 18728640,
-            "download_count": 43287,
+            "download_count": 43733,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-27T13:50:24Z"
           },
@@ -3844,7 +3844,7 @@
             "name": "WinMerge-2.16.60.2-x64-Setup.exe",
             "url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
             "size": 18728120,
-            "download_count": 192011,
+            "download_count": 193557,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-27T13:50:42Z"
           }
@@ -3863,7 +3863,7 @@
       "icon": "https://avatars.githubusercontent.com/u/139045726?v=4",
       "author": "pinokiocomputer",
       "author_url": "https://github.com/pinokiocomputer",
-      "stars": 8516,
+      "stars": 8517,
       "forks": 866,
       "watchers": 113,
       "open_issues": 481,
@@ -3872,7 +3872,7 @@
       "license": "MIT",
       "license_name": "MIT License",
       "created_at": "2023-07-09T10:02:41Z",
-      "updated_at": "2026-12-28T12:22:41Z",
+      "updated_at": "2026-12-29T06:13:34Z",
       "pushed_at": "2026-11-25T20:43:46Z",
       "archived": false,
       "latest_version": "v8.4.1",
@@ -3890,7 +3890,7 @@
             "name": "Pinokio.exe",
             "url": "https://github.com/pinokiocomputer/pinokio/releases/download/v8.4.1/Pinokio.exe",
             "size": 156466920,
-            "download_count": 146623,
+            "download_count": 148284,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-24T00:00:23Z"
           }
@@ -3909,8 +3909,8 @@
       "icon": "https://avatars.githubusercontent.com/u/479850?v=4",
       "author": "peazip",
       "author_url": "https://github.com/peazip",
-      "stars": 8373,
-      "forks": 439,
+      "stars": 8378,
+      "forks": 438,
       "watchers": 87,
       "open_issues": 17,
       "language": "Pascal",
@@ -3929,7 +3929,7 @@
       "license": "LGPL-3.0",
       "license_name": "GNU Lesser General Public License v3.0",
       "created_at": "2010-11-13T08:47:03Z",
-      "updated_at": "2026-12-28T23:44:18Z",
+      "updated_at": "2026-12-29T14:01:10Z",
       "pushed_at": "2026-12-23T17:03:02Z",
       "archived": false,
       "latest_version": "11.5.0",
@@ -3947,7 +3947,7 @@
             "name": "peazip-11.5.0.WIN64.exe",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WIN64.exe",
             "size": 11612343,
-            "download_count": 134263,
+            "download_count": 136609,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T08:08:32Z"
           },
@@ -3955,7 +3955,7 @@
             "name": "peazip-11.5.0.WINDOWS.exe",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/peazip-11.5.0.WINDOWS.exe",
             "size": 8717317,
-            "download_count": 14499,
+            "download_count": 14768,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-05T08:04:51Z"
           },
@@ -3963,7 +3963,7 @@
             "name": "PeaZip_11.5.0.0_x64__m1xx1d1szsx2y.msix",
             "url": "https://github.com/peazip/PeaZip/releases/download/11.5.0/PeaZip_11.5.0.0_x64__m1xx1d1szsx2y.msix",
             "size": 21239491,
-            "download_count": 1289,
+            "download_count": 1312,
             "content_type": "application/octet-stream",
             "updated_at": "2026-12-05T08:05:04Z"
           }
@@ -3982,10 +3982,10 @@
       "icon": "https://avatars.githubusercontent.com/u/129859460?v=4",
       "author": "podman-desktop",
       "author_url": "https://github.com/podman-desktop",
-      "stars": 8304,
-      "forks": 610,
+      "stars": 8306,
+      "forks": 611,
       "watchers": 54,
-      "open_issues": 869,
+      "open_issues": 870,
       "language": "TypeScript",
       "topics": [
         "container",
@@ -4002,8 +4002,8 @@
       "license": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "created_at": "2022-03-03T18:45:51Z",
-      "updated_at": "2026-12-28T20:53:34Z",
-      "pushed_at": "2026-12-28T21:44:48Z",
+      "updated_at": "2026-12-29T12:12:36Z",
+      "pushed_at": "2026-12-29T07:43:45Z",
       "archived": false,
       "latest_version": "v1.31.0",
       "release_name": "v1.31.0",
@@ -4020,7 +4020,7 @@
             "name": "podman-desktop-1.31.0-arm64.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.exe",
             "size": 158903200,
-            "download_count": 412,
+            "download_count": 417,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:55:29Z"
           },
@@ -4028,7 +4028,7 @@
             "name": "podman-desktop-1.31.0-setup-arm64.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-arm64.exe",
             "size": 159180496,
-            "download_count": 1506,
+            "download_count": 1525,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:56:23Z"
           },
@@ -4036,7 +4036,7 @@
             "name": "podman-desktop-1.31.0-setup-x64.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-x64.exe",
             "size": 166615536,
-            "download_count": 78698,
+            "download_count": 79390,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:56:24Z"
           },
@@ -4044,7 +4044,7 @@
             "name": "podman-desktop-1.31.0-setup.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup.exe",
             "size": 325097760,
-            "download_count": 14238,
+            "download_count": 14392,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:56:30Z"
           },
@@ -4052,7 +4052,7 @@
             "name": "podman-desktop-1.31.0-x64.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.exe",
             "size": 166337816,
-            "download_count": 966,
+            "download_count": 979,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:55:31Z"
           },
@@ -4060,7 +4060,7 @@
             "name": "podman-desktop-1.31.0.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0.exe",
             "size": 324820272,
-            "download_count": 1657,
+            "download_count": 1674,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:55:40Z"
           },
@@ -4076,7 +4076,7 @@
             "name": "podman-desktop-airgap-1.31.0-setup-arm64.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-arm64.exe",
             "size": 399653952,
-            "download_count": 164,
+            "download_count": 167,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:59:20Z"
           },
@@ -4084,7 +4084,7 @@
             "name": "podman-desktop-airgap-1.31.0-setup-x64.exe",
             "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-x64.exe",
             "size": 421906104,
-            "download_count": 806,
+            "download_count": 817,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-18T20:59:17Z"
           },
@@ -4127,10 +4127,10 @@
       "icon": "https://avatars.githubusercontent.com/u/22522604?v=4",
       "author": "Kunzisoft",
       "author_url": "https://github.com/Kunzisoft",
-      "stars": 8004,
+      "stars": 8010,
       "forks": 480,
       "watchers": 99,
-      "open_issues": 592,
+      "open_issues": 593,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -4152,7 +4152,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2017-10-17T09:08:57Z",
-      "updated_at": "2026-12-28T22:59:57Z",
+      "updated_at": "2026-12-29T09:07:02Z",
       "pushed_at": "2026-12-24T16:37:07Z",
       "archived": false,
       "latest_version": "4.6.3",
@@ -4169,7 +4169,7 @@
             "name": "KeePassDX-4.6.3-free.apk",
             "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-free.apk",
             "size": 16381366,
-            "download_count": 4196,
+            "download_count": 4501,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:42:55Z"
           },
@@ -4177,7 +4177,7 @@
             "name": "KeePassDX-4.6.3-libre.apk",
             "url": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-libre.apk",
             "size": 16374273,
-            "download_count": 11226,
+            "download_count": 11848,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-24T16:43:11Z"
           }
@@ -4197,10 +4197,10 @@
       "icon": "https://avatars.githubusercontent.com/u/16214005?v=4",
       "author": "espeak-ng",
       "author_url": "https://github.com/espeak-ng",
-      "stars": 7145,
-      "forks": 1400,
+      "stars": 7146,
+      "forks": 1401,
       "watchers": 111,
-      "open_issues": 783,
+      "open_issues": 785,
       "language": "C",
       "topics": [
         "android",
@@ -4212,7 +4212,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2015-12-08T20:42:42Z",
-      "updated_at": "2026-12-28T21:35:28Z",
+      "updated_at": "2026-12-29T06:05:00Z",
       "pushed_at": "2026-12-27T12:50:37Z",
       "archived": false,
       "latest_version": "1.52.0",
@@ -4230,7 +4230,7 @@
             "name": "espeak-1.52.0-signed.apk",
             "url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-1.52.0-signed.apk",
             "size": 10446659,
-            "download_count": 38062,
+            "download_count": 38168,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2024-12-12T13:46:54Z"
           }
@@ -4240,7 +4240,7 @@
             "name": "espeak-ng.msi",
             "url": "https://github.com/espeak-ng/espeak-ng/releases/download/1.52.0/espeak-ng.msi",
             "size": 12765862,
-            "download_count": 379907,
+            "download_count": 380986,
             "content_type": "application/octet-stream",
             "updated_at": "2025-01-04T14:33:04Z"
           }
@@ -4259,7 +4259,7 @@
       "icon": "https://avatars.githubusercontent.com/u/12887734?v=4",
       "author": "Sigil-Ebook",
       "author_url": "https://github.com/Sigil-Ebook",
-      "stars": 7120,
+      "stars": 7121,
       "forks": 637,
       "watchers": 243,
       "open_issues": 3,
@@ -4268,7 +4268,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2013-09-15T15:41:20Z",
-      "updated_at": "2026-12-29T00:25:26Z",
+      "updated_at": "2026-12-29T04:52:00Z",
       "pushed_at": "2026-12-25T18:01:58Z",
       "archived": false,
       "latest_version": "2.8.7",
@@ -4286,7 +4286,7 @@
             "name": "Sigil-2.8.7-Windows-x64-Setup.exe",
             "url": "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.7/Sigil-2.8.7-Windows-x64-Setup.exe",
             "size": 150256944,
-            "download_count": 11573,
+            "download_count": 12022,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-18T15:10:06Z"
           }
@@ -4305,10 +4305,10 @@
       "icon": "https://avatars.githubusercontent.com/u/5551888?v=4",
       "author": "OpenShot",
       "author_url": "https://github.com/OpenShot",
-      "stars": 6999,
-      "forks": 892,
+      "stars": 7001,
+      "forks": 894,
       "watchers": 107,
-      "open_issues": 339,
+      "open_issues": 341,
       "language": "Python",
       "topics": [
         "c-plus-plus",
@@ -4324,8 +4324,8 @@
       "license": null,
       "license_name": "Other",
       "created_at": "2015-06-01T08:39:27Z",
-      "updated_at": "2026-12-28T20:19:41Z",
-      "pushed_at": "2026-12-28T23:58:29Z",
+      "updated_at": "2026-12-29T03:15:09Z",
+      "pushed_at": "2026-12-29T02:12:41Z",
       "archived": false,
       "latest_version": "v4.3.0",
       "release_name": "",
@@ -4342,7 +4342,7 @@
             "name": "OpenShot-v4.3.0-x86.exe",
             "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86.exe",
             "size": 245048400,
-            "download_count": 5035,
+            "download_count": 5190,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-12T18:24:11Z"
           },
@@ -4350,7 +4350,7 @@
             "name": "OpenShot-v4.3.0-x86_64.exe",
             "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.exe",
             "size": 249810272,
-            "download_count": 98826,
+            "download_count": 101541,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-12-12T18:37:52Z"
           }
@@ -4369,7 +4369,7 @@
       "icon": "https://avatars.githubusercontent.com/u/111189700?v=4",
       "author": "chaiNNer-org",
       "author_url": "https://github.com/chaiNNer-org",
-      "stars": 6266,
+      "stars": 6267,
       "forks": 390,
       "watchers": 69,
       "open_issues": 305,
@@ -4378,7 +4378,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2021-09-07T22:58:14Z",
-      "updated_at": "2026-12-28T04:58:17Z",
+      "updated_at": "2026-12-29T13:14:15Z",
       "pushed_at": "2026-11-13T00:06:22Z",
       "archived": false,
       "latest_version": "v0.26.1",
@@ -4396,7 +4396,7 @@
             "name": "chaiNNer-0.26.1-windows-setup.exe",
             "url": "https://github.com/chaiNNer-org/chaiNNer/releases/download/v0.26.1/chaiNNer-0.26.1-windows-setup.exe",
             "size": 157438976,
-            "download_count": 13713,
+            "download_count": 13833,
             "content_type": "application/x-msdos-program",
             "updated_at": "2026-10-27T19:15:41Z"
           }
@@ -4415,7 +4415,7 @@
       "icon": "https://avatars.githubusercontent.com/u/45698031?v=4",
       "author": "jellyfin",
       "author_url": "https://github.com/jellyfin",
-      "stars": 6234,
+      "stars": 6235,
       "forks": 622,
       "watchers": 40,
       "open_issues": 388,
@@ -4427,7 +4427,7 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2021-04-04T06:49:48Z",
-      "updated_at": "2026-12-28T23:46:48Z",
+      "updated_at": "2026-12-29T03:19:49Z",
       "pushed_at": "2026-12-20T15:47:45Z",
       "archived": false,
       "latest_version": "v1.12.0",
@@ -4445,7 +4445,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x64-legacy.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64-legacy.exe",
             "size": 156340696,
-            "download_count": 70655,
+            "download_count": 70686,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-20T15:20:55Z"
           },
@@ -4453,7 +4453,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x64.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x64.exe",
             "size": 156347542,
-            "download_count": 689756,
+            "download_count": 690146,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-19T21:37:10Z"
           },
@@ -4461,7 +4461,7 @@
             "name": "JellyfinMediaPlayer-1.12.0-windows-x86.exe",
             "url": "https://github.com/jellyfin/jellyfin-desktop/releases/download/v1.12.0/JellyfinMediaPlayer-1.12.0-windows-x86.exe",
             "size": 119882064,
-            "download_count": 51881,
+            "download_count": 51909,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2025-03-19T21:37:40Z"
           }
@@ -4480,10 +4480,10 @@
       "icon": "https://avatars.githubusercontent.com/u/19211038?v=4",
       "author": "nextcloud",
       "author_url": "https://github.com/nextcloud",
-      "stars": 5818,
-      "forks": 2116,
+      "stars": 5819,
+      "forks": 2115,
       "watchers": 195,
-      "open_issues": 1631,
+      "open_issues": 1634,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -4499,8 +4499,8 @@
       "license": "GPL-2.0",
       "license_name": "GNU General Public License v2.0",
       "created_at": "2016-06-06T21:23:36Z",
-      "updated_at": "2026-12-28T06:12:04Z",
-      "pushed_at": "2026-12-28T17:53:37Z",
+      "updated_at": "2026-12-29T13:16:02Z",
+      "pushed_at": "2026-12-29T14:24:04Z",
       "archived": false,
       "latest_version": "35.1.1",
       "release_name": "35.1.1",
@@ -4516,7 +4516,7 @@
             "name": "nextcloud-files-generic-350010190.apk",
             "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-generic-350010190.apk",
             "size": 108763479,
-            "download_count": 7548,
+            "download_count": 7651,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-16T13:51:56Z"
           },
@@ -4524,7 +4524,7 @@
             "name": "nextcloud-files-gplay-350010190.apk",
             "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-gplay-350010190.apk",
             "size": 154627812,
-            "download_count": 2402,
+            "download_count": 2430,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-16T13:52:30Z"
           },
@@ -4532,7 +4532,7 @@
             "name": "nextcloud-files-huawei-350010190.apk",
             "url": "https://github.com/nextcloud/android/releases/download/35.1.1/nextcloud-files-huawei-350010190.apk",
             "size": 152055003,
-            "download_count": 255,
+            "download_count": 259,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-16T13:53:06Z"
           }
@@ -4552,7 +4552,7 @@
       "icon": "https://avatars.githubusercontent.com/u/87184205?v=4",
       "author": "ip7z",
       "author_url": "https://github.com/ip7z",
-      "stars": 4924,
+      "stars": 4932,
       "forks": 565,
       "watchers": 56,
       "open_issues": 250,
@@ -4561,7 +4561,7 @@
       "license": null,
       "license_name": null,
       "created_at": "2022-03-05T12:25:21Z",
-      "updated_at": "2026-12-29T00:31:25Z",
+      "updated_at": "2026-12-29T11:32:16Z",
       "pushed_at": "2026-11-07T11:22:53Z",
       "archived": false,
       "latest_version": "26.06",
@@ -4579,7 +4579,7 @@
             "name": "7z2606-arm.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe",
             "size": 1662427,
-            "download_count": 6601,
+            "download_count": 6684,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:33Z"
           },
@@ -4587,7 +4587,7 @@
             "name": "7z2606-arm64.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
             "size": 1589681,
-            "download_count": 322442,
+            "download_count": 328802,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:37Z"
           },
@@ -4595,7 +4595,7 @@
             "name": "7z2606-x64.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
             "size": 1659704,
-            "download_count": 9164043,
+            "download_count": 9258331,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:02Z"
           },
@@ -4603,7 +4603,7 @@
             "name": "7z2606-x64.msi",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
             "size": 2003456,
-            "download_count": 3526109,
+            "download_count": 3558032,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-07T11:45:05Z"
           },
@@ -4611,7 +4611,7 @@
             "name": "7z2606.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe",
             "size": 1359350,
-            "download_count": 682856,
+            "download_count": 689492,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:44:24Z"
           },
@@ -4619,7 +4619,7 @@
             "name": "7z2606.msi",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi",
             "size": 1569792,
-            "download_count": 211383,
+            "download_count": 212851,
             "content_type": "application/octet-stream",
             "updated_at": "2026-11-07T11:44:28Z"
           },
@@ -4627,7 +4627,7 @@
             "name": "7zr.exe",
             "url": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe",
             "size": 600064,
-            "download_count": 447107,
+            "download_count": 455692,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-07T11:45:06Z"
           }
@@ -4646,10 +4646,10 @@
       "icon": "https://avatars.githubusercontent.com/u/379109?v=4",
       "author": "arduino",
       "author_url": "https://github.com/arduino",
-      "stars": 3546,
-      "forks": 687,
-      "watchers": 87,
-      "open_issues": 659,
+      "stars": 3545,
+      "forks": 688,
+      "watchers": 86,
+      "open_issues": 660,
       "language": "TypeScript",
       "topics": [
         "arduino",
@@ -4658,7 +4658,7 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2021-02-08T10:43:01Z",
-      "updated_at": "2026-12-29T00:56:05Z",
+      "updated_at": "2026-12-29T12:40:10Z",
       "pushed_at": "2026-12-24T10:16:06Z",
       "archived": false,
       "latest_version": "2.3.11",
@@ -4676,7 +4676,7 @@
             "name": "arduino-ide_2.3.11_Windows_64bit.exe",
             "url": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.exe",
             "size": 160327776,
-            "download_count": 116198,
+            "download_count": 117084,
             "content_type": "binary/octet-stream",
             "updated_at": "2026-11-12T15:28:41Z"
           },
@@ -4684,7 +4684,7 @@
             "name": "arduino-ide_2.3.11_Windows_64bit.msi",
             "url": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.msi",
             "size": 169410560,
-            "download_count": 53266,
+            "download_count": 53727,
             "content_type": "binary/octet-stream",
             "updated_at": "2026-11-12T15:28:35Z"
           }
@@ -4703,8 +4703,8 @@
       "icon": "https://avatars.githubusercontent.com/u/216394744?v=4",
       "author": "saga-soft",
       "author_url": "https://github.com/saga-soft",
-      "stars": 3301,
-      "forks": 235,
+      "stars": 3302,
+      "forks": 236,
       "watchers": 30,
       "open_issues": 96,
       "language": "Python",
@@ -4722,7 +4722,7 @@
       "license": "GPL-3.0",
       "license_name": "GNU General Public License v3.0",
       "created_at": "2018-09-22T15:40:59Z",
-      "updated_at": "2026-12-28T14:50:24Z",
+      "updated_at": "2026-12-29T14:37:35Z",
       "pushed_at": "2026-12-22T10:16:49Z",
       "archived": false,
       "latest_version": "v26.3",
@@ -4740,7 +4740,7 @@
             "name": "novelwriter-26.3-amd64-setup.exe",
             "url": "https://github.com/saga-soft/novelWriter/releases/download/v26.3/novelwriter-26.3-amd64-setup.exe",
             "size": 101862880,
-            "download_count": 4544,
+            "download_count": 4628,
             "content_type": "application/x-msdownload",
             "updated_at": "2026-11-30T17:14:45Z"
           }
@@ -4759,7 +4759,7 @@
       "icon": "https://avatars.githubusercontent.com/u/13446337?v=4",
       "author": "element-hq",
       "author_url": "https://github.com/element-hq",
-      "stars": 2594,
+      "stars": 2597,
       "forks": 780,
       "watchers": 29,
       "open_issues": 657,
@@ -4771,8 +4771,8 @@
       "license": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "created_at": "2022-10-06T07:59:24Z",
-      "updated_at": "2026-12-28T15:36:28Z",
-      "pushed_at": "2026-12-28T17:54:20Z",
+      "updated_at": "2026-12-29T10:44:16Z",
+      "pushed_at": "2026-12-29T13:00:48Z",
       "archived": false,
       "latest_version": "v26.12.3",
       "release_name": "Element X Android v26.12.3",
@@ -4788,7 +4788,7 @@
             "name": "202612030.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/202612030.apk",
             "size": 352720053,
-            "download_count": 1155,
+            "download_count": 1184,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:15:39Z"
           },
@@ -4796,7 +4796,7 @@
             "name": "app-fdroid-arm64-v8a-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-arm64-v8a-release-signed.apk",
             "size": 122889689,
-            "download_count": 11362,
+            "download_count": 11608,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:10:14Z"
           },
@@ -4804,7 +4804,7 @@
             "name": "app-fdroid-armeabi-v7a-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-armeabi-v7a-release-signed.apk",
             "size": 93824505,
-            "download_count": 169,
+            "download_count": 181,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:08:49Z"
           },
@@ -4812,7 +4812,7 @@
             "name": "app-fdroid-x86-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86-release-signed.apk",
             "size": 87880686,
-            "download_count": 148,
+            "download_count": 158,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:03:59Z"
           },
@@ -4820,7 +4820,7 @@
             "name": "app-fdroid-x86_64-release-signed.apk",
             "url": "https://github.com/element-hq/element-x-android/releases/download/v26.12.3/app-fdroid-x86_64-release-signed.apk",
             "size": 134165929,
-            "download_count": 246,
+            "download_count": 266,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2026-12-17T14:08:44Z"
           }
@@ -4883,7 +4883,7 @@
             "name": "VidCutter-6.0.5.1-setup-win64.exe",
             "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
             "size": 183704872,
-            "download_count": 222494,
+            "download_count": 222585,
             "content_type": "application/x-ms-dos-executable",
             "updated_at": "2021-06-16T07:43:30Z"
           }
@@ -4931,7 +4931,7 @@
             "name": "app-release.apk",
             "url": "https://github.com/devhyper/open-video-editor/releases/download/v1.1.3/app-release.apk",
             "size": 61564699,
-            "download_count": 12959,
+            "download_count": 12978,
             "content_type": "application/vnd.android.package-archive",
             "updated_at": "2024-09-02T21:48:01Z"
           }
